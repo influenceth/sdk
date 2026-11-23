@@ -1,3 +1,4 @@
+import Logistics from './lib/logistics.js';
 import ColonizationMission from './lib/colonizationMission.js';
 import MissionObservation from './lib/missionObservation.js';
 import Constants from './constants.js';
@@ -91,6 +92,7 @@ export {
   Exchange,
   Extractor,
   Inventory,
+  Logistics,
   Lot,
   Mission,
   MissionObservation,

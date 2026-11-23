@@ -3817,5 +3817,49 @@
         "kind": "data"
       }
     ]
+  },
+  "DeliveryReturnStarted": {
+    "type": "event",
+    "name": "DeliveryReturnStarted",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "delivery",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "finish_time",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller",
+        "type": "core::starknet::contract_address::ContractAddress",
+        "kind": "data"
+      }
+    ]
+  },
+  "InventoryAccountingMarked": {
+    "type": "event",
+    "name": "InventoryAccountingMarked",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "component",
+        "type": "core::felt252",
+        "kind": "data"
+      },
+      {
+        "name": "path",
+        "type": "core::array::Span::<core::felt252>",
+        "kind": "data"
+      }
+    ]
   }
 }

@@ -2725,5 +2725,103 @@
       }
     ],
     "state_mutability": "view"
+  },
+  "ConfigureInventory": {
+    "type": "function",
+    "name": "ConfigureInventory",
+    "inputs": [
+      {
+        "name": "expected_delivery_id",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "updates",
+        "type": "core::array::Span::<influence::systems::logistics::InventorySystemUpdate>"
+      }
+    ],
+    "outputs": [],
+    "state_mutability": "external"
+  },
+  "PreviewLogistics": {
+    "type": "function",
+    "name": "PreviewLogistics",
+    "inputs": [
+      {
+        "name": "entity",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "slot",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "products",
+        "type": "core::array::Span::<influence::common::types::inventory_item::InventoryItem>"
+      },
+      {
+        "name": "incoming",
+        "type": "core::bool"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "(core::integer::u64, core::integer::u64, core::integer::u64)"
+      }
+    ],
+    "state_mutability": "view"
+  },
+  "BeginLogistics": {
+    "type": "function",
+    "name": "BeginLogistics",
+    "inputs": [
+      {
+        "name": "max_delay",
+        "type": "core::integer::u64"
+      }
+    ],
+    "outputs": [],
+    "state_mutability": "external"
+  },
+  "EndLogistics": {
+    "type": "function",
+    "name": "EndLogistics",
+    "inputs": [],
+    "outputs": [],
+    "state_mutability": "external"
+  },
+  "ReadInventoryConfiguration": {
+    "type": "function",
+    "name": "ReadInventoryConfiguration",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "(core::bool, core::integer::u64, core::integer::u64, core::integer::u64)"
+      }
+    ],
+    "state_mutability": "view"
+  },
+  "ReadLogisticsAccounting": {
+    "type": "function",
+    "name": "ReadLogisticsAccounting",
+    "inputs": [
+      {
+        "name": "component",
+        "type": "core::felt252"
+      },
+      {
+        "name": "path",
+        "type": "core::array::Span::<core::felt252>"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "core::bool"
+      }
+    ],
+    "state_mutability": "view"
   }
 }

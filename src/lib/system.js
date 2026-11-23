@@ -1,5 +1,5 @@
 // TODO: replace with types ABI and starknetjs
-import { CallData, ec, uint256 } from 'starknet';
+import { CallData, ec, uint256, shortString } from 'starknet';
 import SystemData from '../contracts/starknet_systems.json' with { type: 'json' };
 
 const parseCairoType = (cairoType) => {
@@ -12,14 +12,13 @@ const parseCairoType = (cairoType) => {
   }
 
   let type;
+  if (cairoType.startsWith('(') && cairoType.endsWith(')')) return { type: 'Raw' };
+  if (cairoType === 'influence::systems::logistics::InventorySystemUpdate') return { type: 'InventorySystemUpdate' };
   if (cairoType === 'influence::common::missions::Assignment') return { type: 'MissionAssignment' };
   if (cairoType === 'core::integer::u32') return { type: 'Number' };
   // Structured view outputs are decoded with their generated ABIs.
-  if (cairoType === '(core::bool, core::bool, core::bool, core::felt252)') return { type: 'Raw' };
   if (['influence::components::prospecting_campaign::ProspectingCampaign',
-    'influence::components::prospecting_core::ProspectingCore',
-    '(core::integer::u128, core::integer::u16)',
-    '(cubit::f64::types::fixed::Fixed, cubit::f64::types::fixed::Fixed, cubit::f64::types::fixed::Fixed)'].includes(cairoType)) return { type: 'Raw' };
+    'influence::components::prospecting_core::ProspectingCore'].includes(cairoType)) return { type: 'Raw' };
   if (['influence::common::types::entity::Entity'].includes(cairoType)) type = 'Entity';
   else if (['core::starknet::contract_address::ContractAddress'].includes(cairoType)) type = 'ContractAddress';
   else if (['core::integer::u64', 'core::integer::u128'].includes(cairoType)) type = 'BigNumber';
@@ -63,6 +62,8 @@ const formatCalldataValue = (type, value) => {
     return value;
   } else if (type === 'Entity') {
     return [value.label, value.id];
+  } else if (type === 'InventorySystemUpdate') {
+    return [shortString.encodeShortString(value.name), value.class_hash];
   } else if (type === 'MissionAssignment') {
     return [value.campaign, value.subject.label, value.subject.id, value.mission];
   } else if (type === 'Number') {
@@ -116,7 +117,7 @@ const formatSystemCalldata = (name, vars, limitToVars = false) => {
         if (Array.isArray(formattedVar)) parts = formattedVar;
         else if (typeof formattedVar === 'object') parts = Object.values(formattedVar);
         else parts = [formattedVar];
-        
+
         parts.forEach((val) => acc.push(val));
       } catch (e) {
         console.error(`${name} could not be formatted`, vars[name], e);
@@ -131,7 +132,7 @@ const getFormattedCall = (contractAddress, entrypoint, calldata) => ({
   entrypoint,
   calldata: CallData.compile(
     calldata.map((entry) => {
-      const { value, type } = typeof entry === 'object' && entry.hasOwnProperty('value')
+      const { value, type } = typeof entry === 'object' && Object.prototype.hasOwnProperty.call(entry, 'value')
         ? entry
         : { value: entry };
       return formatCalldataValue(type || 'Raw', value);

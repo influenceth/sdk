@@ -5118,6 +5118,17 @@
   ],
   "TypeComponent": [
     {
+      "type": "function",
+      "name": "inventory_version",
+      "inputs": [],
+      "outputs": [
+        {
+          "type": "core::integer::u64"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
       "type": "struct",
       "name": "core::array::Span::<core::felt252>",
       "members": [
@@ -5126,6 +5137,168 @@
           "type": "@core::array::Array::<core::felt252>"
         }
       ]
+    },
+    {
+      "type": "struct",
+      "name": "influence::components::logistics_product::LogisticsProduct",
+      "members": [
+        {
+          "name": "incoming",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "escrow",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getLogisticsProduct",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::logistics_product::LogisticsProduct"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "struct",
+      "name": "influence::components::inventory_logistics::InventoryLogistics",
+      "members": [
+        {
+          "name": "incoming_mass",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "incoming_volume",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "escrow_mass",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "escrow_volume",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "handling_ready_at",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "incoming_operations",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getInventoryLogistics",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::inventory_logistics::InventoryLogistics"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "enum",
+      "name": "core::bool",
+      "variants": [
+        {
+          "name": "False",
+          "type": "()"
+        },
+        {
+          "name": "True",
+          "type": "()"
+        }
+      ]
+    },
+    {
+      "type": "struct",
+      "name": "influence::components::logistics_approval::LogisticsApproval",
+      "members": [
+        {
+          "name": "transaction_hash",
+          "type": "core::felt252"
+        },
+        {
+          "name": "account",
+          "type": "core::starknet::contract_address::ContractAddress"
+        },
+        {
+          "name": "max_delay",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "delay",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "active",
+          "type": "core::bool"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getLogisticsApproval",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::logistics_approval::LogisticsApproval"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "struct",
+      "name": "influence::components::pending_food::PendingFood",
+      "members": [
+        {
+          "name": "effective_at",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "previous_last_fed",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getPendingFood",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::pending_food::PendingFood"
+        }
+      ],
+      "state_mutability": "view"
     },
     {
       "type": "struct",
@@ -5224,20 +5397,6 @@
         }
       ],
       "state_mutability": "view"
-    },
-    {
-      "type": "enum",
-      "name": "core::bool",
-      "variants": [
-        {
-          "name": "False",
-          "type": "()"
-        },
-        {
-          "name": "True",
-          "type": "()"
-        }
-      ]
     },
     {
       "type": "struct",

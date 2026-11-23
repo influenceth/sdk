@@ -1,6 +1,6 @@
 {
   "name": "@influenceth/sdk",
-  "version": "2.9.0-rc.2",
+  "version": "2.9.0-rc.3",
   "description": "Influence SDK",
   "type": "module",
   "engines": {
@@ -25,7 +25,9 @@
     "./contracts/abis": "./src/contracts/starknet_abis.json",
     "./contracts/systems": "./src/contracts/starknet_systems.json",
     "./contracts/events": "./src/contracts/starknet_events.json",
-    "./contracts/types": "./src/contracts/starknet_types.json"
+    "./contracts/types": "./src/contracts/starknet_types.json",
+    "./inventory/artifacts": "./src/contracts/inventory/manifest.json",
+    "./inventory/contracts": "./src/contracts/inventory/contracts.json"
   },
   "browser": {
     "crypto": false
@@ -41,7 +43,9 @@
     "src/contracts/starknet_abis.json",
     "src/contracts/starknet_systems.json",
     "src/contracts/starknet_events.json",
-    "src/contracts/starknet_types.json"
+    "src/contracts/starknet_types.json",
+    "src/contracts/inventory/*.json",
+    "docs/inventory.md"
   ],
   "scripts": {
     "build": "rollup --config ./rollup.config.js",
@@ -58,7 +62,9 @@
     "test:prospecting-build": "node src/scripts/testProspectingBuild.mjs",
     "export-prospecting-gameplay": "node ./src/scripts/exportProspectingGameplay.js",
     "export-prospecting-proof": "node ./src/scripts/exportProspectingProof.js",
-    "export-prospecting-sandbox": "node ./src/scripts/exportProspectingArtifacts.js"
+    "export-prospecting-sandbox": "node ./src/scripts/exportProspectingArtifacts.js",
+    "export-inventory": "node src/scripts/exportInventory.js",
+    "test:inventory": "NODE_ENV=test mocha test/lib/logistics.spec.js"
   },
   "repository": {
     "type": "git",

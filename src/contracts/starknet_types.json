@@ -1286,5 +1286,113 @@
         "type": "@core::array::Array::<core::starknet::contract_address::ContractAddress>"
       }
     ]
+  },
+  "influence::systems::logistics::InventorySystemUpdate": {
+    "type": "struct",
+    "name": "influence::systems::logistics::InventorySystemUpdate",
+    "members": [
+      {
+        "name": "name",
+        "type": "core::felt252"
+      },
+      {
+        "name": "class_hash",
+        "type": "core::starknet::class_hash::ClassHash"
+      }
+    ]
+  },
+  "core::array::Span::<influence::systems::logistics::InventorySystemUpdate>": {
+    "type": "struct",
+    "name": "core::array::Span::<influence::systems::logistics::InventorySystemUpdate>",
+    "members": [
+      {
+        "name": "snapshot",
+        "type": "@core::array::Array::<influence::systems::logistics::InventorySystemUpdate>"
+      }
+    ]
+  },
+  "influence::components::logistics_product::LogisticsProduct": {
+    "type": "struct",
+    "name": "influence::components::logistics_product::LogisticsProduct",
+    "members": [
+      {
+        "name": "incoming",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "escrow",
+        "type": "core::integer::u64"
+      }
+    ]
+  },
+  "influence::components::inventory_logistics::InventoryLogistics": {
+    "type": "struct",
+    "name": "influence::components::inventory_logistics::InventoryLogistics",
+    "members": [
+      {
+        "name": "incoming_mass",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "incoming_volume",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "escrow_mass",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "escrow_volume",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "handling_ready_at",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "incoming_operations",
+        "type": "core::integer::u64"
+      }
+    ]
+  },
+  "influence::components::logistics_approval::LogisticsApproval": {
+    "type": "struct",
+    "name": "influence::components::logistics_approval::LogisticsApproval",
+    "members": [
+      {
+        "name": "transaction_hash",
+        "type": "core::felt252"
+      },
+      {
+        "name": "account",
+        "type": "core::starknet::contract_address::ContractAddress"
+      },
+      {
+        "name": "max_delay",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "delay",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "active",
+        "type": "core::bool"
+      }
+    ]
+  },
+  "influence::components::pending_food::PendingFood": {
+    "type": "struct",
+    "name": "influence::components::pending_food::PendingFood",
+    "members": [
+      {
+        "name": "effective_at",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "previous_last_fed",
+        "type": "core::integer::u64"
+      }
+    ]
   }
 }
