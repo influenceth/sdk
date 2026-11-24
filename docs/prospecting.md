@@ -108,9 +108,10 @@ for private-record lookup.
 `ORIGIN_PERMISSION` reuses `USE_LOT`; `SAMPLE_COST` is one existing core drill.
 Current origin permission is required for new samples, not for finalizing existing
 evidence after revocation. Lateral targets need no surface permission. The 24-hour
-replacement deadline starts from the last sample's scheduled ready time, or creation
+replacement deadline starts from the last sample's commitment time, or creation
 when empty, and is not accelerated. Expiry alone does not invalidate a campaign;
-replacement must change the active ID. Cancellation retains the deadline.
+replacement must change the active ID. Handling and drilling completion do not extend
+the deadline. Cancellation retains the deadline.
 
 Local simulation records keep schema 1 for recovery compatibility. Chain records
 use schema 2 because a pending commitment may have no randomness or receipt yet.

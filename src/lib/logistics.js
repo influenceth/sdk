@@ -85,14 +85,15 @@ function isFlightReady ({ inventory, logistics = {}, capacity, now }) {
     integer(inventory.volume, 'volume') <= integer(capacity.volume, 'capacity.volume') &&
     integer(inventory.reservedMass ?? 0, 'reservedMass') === 0n &&
     integer(inventory.reservedVolume ?? 0, 'reservedVolume') === 0n &&
+    integer(logistics.openBuyOrders ?? 0, 'openBuyOrders') === 0n &&
     integer(logistics.incomingOperations ?? 0, 'incomingOperations') === 0n &&
     integer(logistics.escrowMass ?? 0, 'escrowMass') === 0n &&
     integer(logistics.escrowVolume ?? 0, 'escrowVolume') === 0n &&
     integer(logistics.handlingReadyAt ?? 0, 'handlingReadyAt') <= integer(now, 'now');
 }
 
-function getCapacity ({ inventoryType, bonuses = {} }) {
-  const type = Inventory.getType(inventoryType, bonuses);
+function getCapacity ({ inventoryType, bonuses }) {
+  const type = Inventory.getType(inventoryType, { mass: bonuses?.mass ?? 1, volume: bonuses?.volume ?? 1 });
   if (!type) throw new RangeError('invalid inventory type');
   return {
     mass: type.massConstraint === Infinity ? MAX_TOTAL : integer(type.massConstraint, 'mass capacity'),

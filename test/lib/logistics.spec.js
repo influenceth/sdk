@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { expect } from 'chai';
 import Logistics from '../../src/lib/logistics.js';
 import System from '../../src/lib/system.js';
@@ -41,10 +42,19 @@ describe('Inventory logistics', function () {
   it('permits stationary overfill but blocks flight, pending work and legacy obligations', function () {
     const base={inventory:{mass:100,volume:100},capacity:{mass:100,volume:100},now:1000};
     expect(Logistics.isFlightReady(base)).to.equal(true);
-    for (const patch of [{inventory:{mass:101,volume:100}},{logistics:{incomingOperations:1}},
+    for (const patch of [{inventory:{mass:101,volume:100}},{logistics:{incomingOperations:1}},{logistics:{openBuyOrders:1}},
       {logistics:{escrowMass:1}},{logistics:{handlingReadyAt:1001}},{inventory:{mass:100,volume:100,reservedMass:1}}]) {
       expect(Logistics.isFlightReady({...base,...patch})).to.equal(false);
     }
+  });
+  it('keeps buy-order restrictions out of projected occupancy and handling', function () {
+    const inventory = { mass: 0, volume: 0 };
+    const logistics = { openBuyOrders: 3 };
+    expect(Logistics.getProjectedOccupancy({ inventory, logistics })).to.deep.equal({ mass: 0n, volume: 0n });
+    const quote = Logistics.getQuote({ inventory, logistics, capacity: { mass: 100, volume: 100 },
+      contents: { mass: 100, volume: 100 }, direction: 'incoming', now: 1000 });
+    expect(quote.work).to.equal(0n);
+    expect(quote.delay).to.equal(0n);
   });
   it('uses existing capacity modifiers and finite technical bounds for construction sites', function () {
     const capacity = Logistics.getCapacity({inventoryType: 15, bonuses: {mass:1.25, volume:1}});
@@ -92,4 +102,38 @@ describe('Inventory logistics', function () {
       100n, 1n, BigInt(shortString.encodeShortString('BeginLogistics')), 0x123n
     ]);
   });
+  it('uses neutral modifiers for omitted and partially supplied capacity bonuses', function () {
+    expect(Logistics.getCapacity({ inventoryType: 15 })).to.deep.equal({ mass: 50000000n, volume: 125000000n });
+    expect(Logistics.getCapacity({ inventoryType: 15, bonuses: { mass: 1.25 } }))
+      .to.deep.equal({ mass: 62500000n, volume: 125000000n });
+    expect(Logistics.getCapacity({ inventoryType: 15, bonuses: { volume: 1.5 } }))
+      .to.deep.equal({ mass: 50000000n, volume: 187500000n });
+  });
+
+  it('retains both volume and legacy-volume reservations as independent movement limits', function () {
+    const base = { inventory: { mass: 1, volume: 2 }, capacity: { mass: 10, volume: 1 }, now: 100 };
+    expect(Logistics.isFlightReady(base)).to.equal(false);
+    expect(Logistics.isFlightReady({ ...base, inventory: { mass: 1, volume: 1, reservedVolume: 1 } })).to.equal(false);
+    expect(Logistics.isFlightReady({ ...base, inventory: { mass: 1, volume: 1 },
+      logistics: { handlingReadyAt: 100 } })).to.equal(true);
+  });
+
+  it('enforces the finish bound on accumulated waiting and return journeys', function () {
+    expect(() => Logistics.getSchedule({ now: 1, readyAt: Logistics.MAX_FINISH, work: 1 })).to.throw('logistics finish exceeded');
+    expect(() => Logistics.getReturnCompletion({ now: 0, outwardCompletion: Logistics.MAX_FINISH,
+      returnTravel: 1, originDelay: 0 })).to.throw('logistics finish exceeded');
+    expect(Logistics.getReturnCompletion({ now: 0, outwardCompletion: Logistics.MAX_FINISH,
+      returnTravel: 0, originDelay: 0 })).to.equal(Logistics.MAX_FINISH);
+  });
+
+  it('keeps shared contract hashes identical in inventory and prospecting deployment manifests', function () {
+    const inventory = JSON.parse(readFileSync(new URL('../../src/contracts/inventory/manifest.json', import.meta.url)));
+    const prospecting = JSON.parse(readFileSync(new URL('../../src/contracts/prospecting/gameplay-manifest.json', import.meta.url)));
+    for (const [name, contract] of Object.entries(prospecting.contracts)) {
+      if (!inventory.contracts[name]) continue;
+      expect(inventory.contracts[name].classHash, name).to.equal(contract.classHash);
+      expect(inventory.contracts[name].artifactSha256, name).to.equal(contract.artifactSha256);
+    }
+  });
+
 });

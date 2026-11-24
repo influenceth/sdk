@@ -2643,6 +2643,10 @@
         {
           "name": "incoming_operations",
           "type": "core::integer::u64"
+        },
+        {
+          "name": "open_buy_orders",
+          "type": "core::integer::u64"
         }
       ]
     },

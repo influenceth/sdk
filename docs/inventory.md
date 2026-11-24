@@ -69,3 +69,5 @@ handling, and creates no delivery or recoverable storage. Use the existing Syste
 binding, wrapped with `Logistics.getCalls` when approving handling. The existing
 `DeliveryDumped` event identifies the destroyed goods. Orbital storage is deferred
 and would use a separate transfer action, rather than changing jettison semantics.
+
+Open v2 buy orders count as inventory obligations without reserving mass, volume, or handling. Partial fills retain the restriction; cancellation or final fill releases it. Resulting deliveries retain their own incoming-operation restriction until received. Legacy buy orders continue to use their original reservations.

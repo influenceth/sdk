@@ -92,17 +92,25 @@ describe('Prospecting SDK', function () {
     expect(Prospecting.assertChainTranscript(record, campaign, [{ ...core, random: 0 }], { pendingRandomness: input.randomness[0] }).sampleCount).to.equal(1);
     expect(() => Prospecting.assertChainTranscript(record, campaign, [{ ...core, random: 0 }])).to.throw();
   });
+  it('measures replacement from commitment even when work finishes after the deadline', function () {
+    expect(Prospecting.getReplacementDeadline({ createdAt: 100 })).to.equal(86500);
+    expect(Prospecting.getReplacementDeadline({ createdAt: 100, lastSampleCommittedAt: 200 })).to.equal(86600);
+    const schedule = Prospecting.getSampleSchedule({ now: 200, crewReadyAt: 30 * 86400, commitBlock: 300 });
+    expect(schedule.readyAt).to.be.greaterThan(schedule.replaceableAt);
+    expect(schedule.replaceableAt).to.equal(86600);
+    expect(Prospecting.canReplace({ status: 'SAMPLE_PENDING', replaceableAt: schedule.replaceableAt }, 86600)).to.equal(true);
+  });
   it('uses real-time inactivity, lazy replacement and RUNNING slots regardless of collection time', function () {
     const schedule = Prospecting.getSampleSchedule({ now: 100, crewReadyAt: 200, commitBlock: 300, outboundSeconds: 10, timeAcceleration: 24 });
     expect(schedule.readyAt).to.equal(3810);
     expect(schedule.crewReadyAt).to.equal(3820);
-    expect(schedule.replaceableAt).to.equal(90210);
+    expect(schedule.replaceableAt).to.equal(86500);
     expect(schedule.randomnessAvailableBlock).to.equal('312');
     const stored = { id: 1, count: 0, pending: true, closed: false };
     expect(Prospecting.getCampaignReadiness({ campaign: stored, pendingCore: { ready: 3810, target: 302 }, now: 3810, blockNumber: 312 }).status).to.equal('ACTIVE_READY');
-    const campaign = { id: 1, status: 'ACTIVE_READY', sampleCount: 1, replaceableAt: 90210 };
-    expect(Prospecting.canReplace(campaign, 90209)).to.equal(false);
-    expect(Prospecting.canReplace(campaign, 90210)).to.equal(true);
+    const campaign = { id: 1, status: 'ACTIVE_READY', sampleCount: 1, replaceableAt: 86500 };
+    expect(Prospecting.canReplace(campaign, 86499)).to.equal(false);
+    expect(Prospecting.canReplace(campaign, 86500)).to.equal(true);
     expect(Prospecting.getFinalizeDisabledReason({ campaign, activeCampaignId: 1, productiveSection: true })).to.equal(null);
     expect(Prospecting.getFinalizeDisabledReason({ campaign, activeCampaignId: 2, productiveSection: true })).to.include('replaced');
     expect(Prospecting.getSampleDisabledReason({

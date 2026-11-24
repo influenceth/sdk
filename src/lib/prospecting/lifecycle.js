@@ -10,8 +10,8 @@ export const STATUSES = Object.freeze({
   REPLACED: 'REPLACED'
 });
 const seconds = (value) => integer(value, 0, Number.MAX_SAFE_INTEGER, 'timestamp');
-export function getReplacementDeadline ({ createdAt, lastSampleReadyAt }) {
-  return seconds(lastSampleReadyAt === undefined ? createdAt : lastSampleReadyAt) + Config.REPLACEMENT_DELAY_SECONDS;
+export function getReplacementDeadline ({ createdAt, lastSampleCommittedAt }) {
+  return seconds(lastSampleCommittedAt === undefined ? createdAt : lastSampleCommittedAt) + Config.REPLACEMENT_DELAY_SECONDS;
 }
 export function canReplace (campaign, now) {
   return !['FINALIZED', 'REPLACED'].includes(campaign.status) && seconds(now) >= seconds(campaign.replaceableAt);
@@ -53,7 +53,7 @@ export function getSampleSchedule ({
     readyAt,
     crewReadyAt: readyAt + seconds(returnSeconds),
     drillSeconds,
-    replaceableAt: readyAt + Config.REPLACEMENT_DELAY_SECONDS,
+    replaceableAt: getReplacementDeadline({ createdAt: now }),
     targetBlock: targetBlock.toString(),
     randomnessAvailableBlock: (targetBlock + BigInt(Config.BLOCK_HASH_AVAILABILITY_DELAY)).toString()
   };
