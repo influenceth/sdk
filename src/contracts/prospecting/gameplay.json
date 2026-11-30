@@ -2588,6 +2588,138 @@
     },
     {
       "type": "struct",
+      "name": "influence::components::building_modules::BuildingModules",
+      "members": [
+        {
+          "name": "version",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "nonce",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getBuildingModules",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::building_modules::BuildingModules"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "enum",
+      "name": "core::bool",
+      "variants": [
+        {
+          "name": "False",
+          "type": "()"
+        },
+        {
+          "name": "True",
+          "type": "()"
+        }
+      ]
+    },
+    {
+      "type": "struct",
+      "name": "influence::components::building_module::BuildingModule",
+      "members": [
+        {
+          "name": "module_type",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "recipe_version",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "virtual",
+          "type": "core::bool"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getBuildingModule",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::building_module::BuildingModule"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "struct",
+      "name": "influence::components::module_installation::ModuleInstallation",
+      "members": [
+        {
+          "name": "operation_id",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "slot",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "module_type",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "recipe_version",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "finish_time",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "arrival_time",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "asteroid",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "lot",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getModuleInstallation",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::module_installation::ModuleInstallation"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "struct",
       "name": "influence::components::logistics_product::LogisticsProduct",
       "members": [
         {
@@ -2665,20 +2797,6 @@
         }
       ],
       "state_mutability": "view"
-    },
-    {
-      "type": "enum",
-      "name": "core::bool",
-      "variants": [
-        {
-          "name": "False",
-          "type": "()"
-        },
-        {
-          "name": "True",
-          "type": "()"
-        }
-      ]
     },
     {
       "type": "struct",

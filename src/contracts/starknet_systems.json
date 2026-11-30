@@ -1548,12 +1548,8 @@
         "type": "core::integer::u64"
       },
       {
-        "name": "origin",
-        "type": "influence::common::types::entity::Entity"
-      },
-      {
-        "name": "origin_slot",
-        "type": "core::integer::u64"
+        "name": "sources",
+        "type": "core::array::Span::<influence::common::source_allocations::SourceAllocation>"
       },
       {
         "name": "caller_crew",
@@ -1664,12 +1660,8 @@
         "type": "cubit::f64::types::fixed::Fixed"
       },
       {
-        "name": "origin",
-        "type": "influence::common::types::entity::Entity"
-      },
-      {
-        "name": "origin_slot",
-        "type": "core::integer::u64"
+        "name": "sources",
+        "type": "core::array::Span::<influence::common::source_allocations::SourceAllocation>"
       },
       {
         "name": "destination",
@@ -2820,6 +2812,126 @@
     "outputs": [
       {
         "type": "core::bool"
+      }
+    ],
+    "state_mutability": "view"
+  },
+  "ModuleInstallStart": {
+    "type": "function",
+    "name": "ModuleInstallStart",
+    "inputs": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "slot",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "module_type",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "sources",
+        "type": "core::array::Span::<influence::common::source_allocations::SourceAllocation>"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity"
+      }
+    ],
+    "outputs": [],
+    "state_mutability": "external"
+  },
+  "ModuleInstallFinish": {
+    "type": "function",
+    "name": "ModuleInstallFinish",
+    "inputs": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "operation_id",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity"
+      }
+    ],
+    "outputs": [],
+    "state_mutability": "external"
+  },
+  "ModuleInstallCancel": {
+    "type": "function",
+    "name": "ModuleInstallCancel",
+    "inputs": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "operation_id",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "destination",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "destination_slot",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity"
+      }
+    ],
+    "outputs": [],
+    "state_mutability": "external"
+  },
+  "ModuleDismantle": {
+    "type": "function",
+    "name": "ModuleDismantle",
+    "inputs": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "slot",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "destination",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "destination_slot",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity"
+      }
+    ],
+    "outputs": [],
+    "state_mutability": "external"
+  },
+  "ReadBuildingModules": {
+    "type": "function",
+    "name": "ReadBuildingModules",
+    "inputs": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "(core::bool, core::array::Span::<influence::components::building_module::BuildingModule>, core::option::Option::<influence::components::module_installation::ModuleInstallation>)"
       }
     ],
     "state_mutability": "view"

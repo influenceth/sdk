@@ -3861,5 +3861,237 @@
         "kind": "data"
       }
     ]
+  },
+  "ModuleInstallationStarted": {
+    "type": "event",
+    "name": "ModuleInstallationStarted",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "installation",
+        "type": "influence::components::module_installation::ModuleInstallation",
+        "kind": "data"
+      },
+      {
+        "name": "sources",
+        "type": "core::array::Span::<influence::common::source_allocations::SourceAllocation>",
+        "kind": "data"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller",
+        "type": "core::starknet::contract_address::ContractAddress",
+        "kind": "data"
+      }
+    ]
+  },
+  "BuildingModuleInstalled": {
+    "type": "event",
+    "name": "BuildingModuleInstalled",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "installation",
+        "type": "influence::components::module_installation::ModuleInstallation",
+        "kind": "data"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller",
+        "type": "core::starknet::contract_address::ContractAddress",
+        "kind": "data"
+      }
+    ]
+  },
+  "ModuleInstallationCancelled": {
+    "type": "event",
+    "name": "ModuleInstallationCancelled",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "operation_id",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "recovery",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller",
+        "type": "core::starknet::contract_address::ContractAddress",
+        "kind": "data"
+      }
+    ]
+  },
+  "BuildingModuleDismantled": {
+    "type": "event",
+    "name": "BuildingModuleDismantled",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "building",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "slot",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "recovery",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller",
+        "type": "core::starknet::contract_address::ContractAddress",
+        "kind": "data"
+      }
+    ]
+  },
+  "ShipAssemblyStartedV2": {
+    "type": "event",
+    "name": "ShipAssemblyStartedV2",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "ship",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "ship_type",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "dry_dock",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "dry_dock_slot",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "sources",
+        "type": "core::array::Span::<influence::common::source_allocations::SourceAllocation>",
+        "kind": "data"
+      },
+      {
+        "name": "finish_time",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller",
+        "type": "core::starknet::contract_address::ContractAddress",
+        "kind": "data"
+      }
+    ]
+  },
+  "MaterialProcessingStartedV2": {
+    "type": "event",
+    "name": "MaterialProcessingStartedV2",
+    "kind": "struct",
+    "members": [
+      {
+        "name": "processor",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "processor_slot",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "process",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "inputs",
+        "type": "core::array::Span::<influence::common::types::inventory_item::InventoryItem>",
+        "kind": "data"
+      },
+      {
+        "name": "sources",
+        "type": "core::array::Span::<influence::common::source_allocations::SourceAllocation>",
+        "kind": "data"
+      },
+      {
+        "name": "outputs",
+        "type": "core::array::Span::<influence::common::types::inventory_item::InventoryItem>",
+        "kind": "data"
+      },
+      {
+        "name": "destination",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "destination_slot",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "finish_time",
+        "type": "core::integer::u64",
+        "kind": "data"
+      },
+      {
+        "name": "caller_crew",
+        "type": "influence::common::types::entity::Entity",
+        "kind": "data"
+      },
+      {
+        "name": "caller",
+        "type": "core::starknet::contract_address::ContractAddress",
+        "kind": "data"
+      }
+    ]
   }
 }

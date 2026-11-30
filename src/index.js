@@ -11,6 +11,7 @@ import Assets from './lib/assets.js';
 import Authorization from './lib/authorization.js';
 import Asteroid from './lib/asteroid.js';
 import Building from './lib/building.js';
+import BuildingModule from './lib/buildingModule.js';
 import Crew from './lib/crew.js';
 import Crewmate from './lib/crewmate.js';
 import Delivery from './lib/delivery.js';
@@ -82,6 +83,7 @@ export {
   Authorization,
   Asteroid,
   Building,
+  BuildingModule,
   Crew,
   Crewmate,
   Delivery,
@@ -117,3 +119,5 @@ export { ethereumAddresses, ethereumContracts, starknetAddresses, starknetContra
 export const ADALIA_MASS = Constants.ADALIA_MASS;
 export const GM_ADALIA = Constants.GM_ADALIA;
 export const SIMPLEX_POLY_FIT = Constants.SIMPLEX_POLY_FIT;
+
+export { default as SourceAllocation } from './lib/sourceAllocation.js';

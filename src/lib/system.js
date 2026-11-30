@@ -1,9 +1,11 @@
 // TODO: replace with types ABI and starknetjs
 import { CallData, ec, uint256, shortString } from 'starknet';
+import SourceAllocation from './sourceAllocation.js';
 import SystemData from '../contracts/starknet_systems.json' with { type: 'json' };
 
 const parseCairoType = (cairoType) => {
-  const [match, matchGroup] = cairoType.match(/core::array::Span::<(.+)>/) || [];
+  if (cairoType.startsWith('(') && cairoType.endsWith(')')) return { type: 'Raw' };
+  const [match, matchGroup] = cairoType.match(/^core::array::Span::<(.+)>$/) || [];
   if (match) {
     return {
       ...parseCairoType(matchGroup),
@@ -12,7 +14,7 @@ const parseCairoType = (cairoType) => {
   }
 
   let type;
-  if (cairoType.startsWith('(') && cairoType.endsWith(')')) return { type: 'Raw' };
+  if (cairoType === 'influence::common::source_allocations::SourceAllocation') return { type: 'SourceAllocation' };
   if (cairoType === 'influence::systems::logistics::InventorySystemUpdate') return { type: 'InventorySystemUpdate' };
   if (cairoType === 'influence::common::missions::Assignment') return { type: 'MissionAssignment' };
   if (cairoType === 'core::integer::u32') return { type: 'Number' };
@@ -62,6 +64,8 @@ const formatCalldataValue = (type, value) => {
     return value;
   } else if (type === 'Entity') {
     return [value.label, value.id];
+  } else if (type === 'SourceAllocation') {
+    return SourceAllocation.format(value);
   } else if (type === 'InventorySystemUpdate') {
     return [shortString.encodeShortString(value.name), value.class_hash];
   } else if (type === 'MissionAssignment') {
@@ -109,6 +113,7 @@ const formatSystemCalldata = (name, vars, limitToVars = false) => {
     ? system.inputs.filter(({ name }) => limitToVars.includes(name))
     : system.inputs;
   return inputs.reduce((acc, { name, type, isArray }) => {
+    if (type === 'SourceAllocation') SourceAllocation.validate(vars[name]);
     if (isArray) acc.push(vars[name]?.length || 0);
     (isArray ? vars[name] : [vars[name]]).forEach((v) => {
       const formattedVar = formatCalldataValue(type, v);

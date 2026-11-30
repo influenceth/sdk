@@ -1398,5 +1398,141 @@
         "type": "core::integer::u64"
       }
     ]
+  },
+  "core::bool": {
+    "type": "enum",
+    "name": "core::bool",
+    "variants": [
+      {
+        "name": "False",
+        "type": "()"
+      },
+      {
+        "name": "True",
+        "type": "()"
+      }
+    ]
+  },
+  "influence::components::building_modules::BuildingModules": {
+    "type": "struct",
+    "name": "influence::components::building_modules::BuildingModules",
+    "members": [
+      {
+        "name": "version",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "nonce",
+        "type": "core::integer::u64"
+      }
+    ]
+  },
+  "influence::components::building_module::BuildingModule": {
+    "type": "struct",
+    "name": "influence::components::building_module::BuildingModule",
+    "members": [
+      {
+        "name": "module_type",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "recipe_version",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "virtual",
+        "type": "core::bool"
+      }
+    ]
+  },
+  "influence::components::module_installation::ModuleInstallation": {
+    "type": "struct",
+    "name": "influence::components::module_installation::ModuleInstallation",
+    "members": [
+      {
+        "name": "operation_id",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "slot",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "module_type",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "recipe_version",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "finish_time",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "arrival_time",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "asteroid",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "lot",
+        "type": "core::integer::u64"
+      }
+    ]
+  },
+  "influence::common::source_allocations::SourceAllocation": {
+    "type": "struct",
+    "name": "influence::common::source_allocations::SourceAllocation",
+    "members": [
+      {
+        "name": "inventory",
+        "type": "influence::common::types::entity::Entity"
+      },
+      {
+        "name": "slot",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "items",
+        "type": "core::array::Span::<influence::common::types::inventory_item::InventoryItem>"
+      }
+    ]
+  },
+  "core::array::Span::<influence::common::source_allocations::SourceAllocation>": {
+    "type": "struct",
+    "name": "core::array::Span::<influence::common::source_allocations::SourceAllocation>",
+    "members": [
+      {
+        "name": "snapshot",
+        "type": "@core::array::Array::<influence::common::source_allocations::SourceAllocation>"
+      }
+    ]
+  },
+  "core::array::Span::<influence::components::building_module::BuildingModule>": {
+    "type": "struct",
+    "name": "core::array::Span::<influence::components::building_module::BuildingModule>",
+    "members": [
+      {
+        "name": "snapshot",
+        "type": "@core::array::Array::<influence::components::building_module::BuildingModule>"
+      }
+    ]
+  },
+  "core::option::Option::<influence::components::module_installation::ModuleInstallation>": {
+    "type": "enum",
+    "name": "core::option::Option::<influence::components::module_installation::ModuleInstallation>",
+    "variants": [
+      {
+        "name": "Some",
+        "type": "influence::components::module_installation::ModuleInstallation"
+      },
+      {
+        "name": "None",
+        "type": "()"
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "@influenceth/sdk",
-  "version": "2.9.0-rc.4",
+  "version": "2.9.0-rc.5",
   "description": "Influence SDK",
   "type": "module",
   "engines": {
@@ -27,7 +27,9 @@
     "./contracts/events": "./src/contracts/starknet_events.json",
     "./contracts/types": "./src/contracts/starknet_types.json",
     "./inventory/artifacts": "./src/contracts/inventory/manifest.json",
-    "./inventory/contracts": "./src/contracts/inventory/contracts.json"
+    "./inventory/contracts": "./src/contracts/inventory/contracts.json",
+    "./building-modules/artifacts": "./src/contracts/buildingModules/manifest.json",
+    "./building-modules/contracts": "./src/contracts/buildingModules/contracts.json"
   },
   "browser": {
     "crypto": false
@@ -45,7 +47,9 @@
     "src/contracts/starknet_events.json",
     "src/contracts/starknet_types.json",
     "src/contracts/inventory/*.json",
-    "docs/inventory.md"
+    "docs/inventory.md",
+    "docs/building-modules.md",
+    "src/contracts/buildingModules/*.json"
   ],
   "scripts": {
     "build": "rollup --config ./rollup.config.js",
@@ -64,7 +68,8 @@
     "export-prospecting-proof": "node ./src/scripts/exportProspectingProof.js",
     "export-prospecting-sandbox": "node ./src/scripts/exportProspectingArtifacts.js",
     "export-inventory": "node src/scripts/exportInventory.js",
-    "test:inventory": "NODE_ENV=test mocha test/lib/logistics.spec.js"
+    "test:inventory": "NODE_ENV=test mocha test/lib/logistics.spec.js",
+    "export-building-modules": "node src/scripts/exportBuildingModules.js"
   },
   "repository": {
     "type": "git",

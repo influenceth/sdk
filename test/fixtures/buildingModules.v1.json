@@ -1,0 +1,759 @@
+{
+  "source": "Finalized 2026-11-26 implementation handoff; independent regression fixture",
+  "catalog": [
+    {
+      "key": "WAREHOUSE",
+      "slots": 2,
+      "thirds": false,
+      "processorTypes": null,
+      "restorationCount": 1,
+      "original": {
+        "i": 300,
+        "name": "Warehouse Construction",
+        "processorType": 0,
+        "setupTime": 1728000,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 400000,
+          "69": 350000,
+          "70": 200000
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 200000,
+        "69": 175000,
+        "70": 100000
+      },
+      "baseGameSeconds": 864000,
+      "modules": [
+        {
+          "key": "CAPACITY",
+          "max": 2,
+          "inputs": {
+            "44": 200000,
+            "69": 175000,
+            "70": 100000
+          },
+          "installationGameSeconds": 864000
+        }
+      ]
+    },
+    {
+      "key": "EXTRACTOR",
+      "slots": 2,
+      "thirds": true,
+      "processorTypes": [],
+      "restorationCount": 1,
+      "original": {
+        "i": 301,
+        "name": "Extractor Construction",
+        "processorType": 0,
+        "setupTime": 2073600,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 250000,
+          "69": 300000,
+          "125": 3000,
+          "237": 1,
+          "243": 6
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 162500,
+        "69": 195000,
+        "125": 1950,
+        "237": 1,
+        "243": 4
+      },
+      "baseGameSeconds": 1347840,
+      "modules": [
+        {
+          "key": "EFFICIENCY",
+          "max": 2,
+          "inputs": {
+            "44": 87500,
+            "69": 105000,
+            "125": 1050,
+            "243": 2
+          },
+          "installationGameSeconds": 725760
+        },
+        {
+          "key": "LINE",
+          "max": 2,
+          "inputs": {
+            "44": 300000,
+            "69": 220000,
+            "70": 60000,
+            "97": 10000,
+            "132": 2000,
+            "145": 16,
+            "169": 2000,
+            "206": 80,
+            "209": 24,
+            "213": 20,
+            "215": 12,
+            "243": 8
+          },
+          "installationGameSeconds": 1244160,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "REFINERY",
+      "slots": 2,
+      "thirds": true,
+      "processorTypes": [
+        1
+      ],
+      "restorationCount": 1,
+      "original": {
+        "i": 302,
+        "name": "Refinery Construction",
+        "processorType": 0,
+        "setupTime": 4147200,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 600000,
+          "69": 300000,
+          "70": 200000,
+          "104": 2,
+          "237": 12,
+          "238": 2,
+          "240": 2,
+          "243": 16,
+          "244": 4
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 360000,
+        "69": 180000,
+        "70": 120000,
+        "104": 1,
+        "237": 7,
+        "238": 1,
+        "240": 1,
+        "243": 10,
+        "244": 2
+      },
+      "baseGameSeconds": 2488320,
+      "modules": [
+        {
+          "key": "EFFICIENCY",
+          "max": 2,
+          "inputs": {
+            "44": 240000,
+            "69": 120000,
+            "70": 80000,
+            "104": 1,
+            "237": 5,
+            "238": 1,
+            "240": 1,
+            "243": 6,
+            "244": 2
+          },
+          "installationGameSeconds": 1658880
+        },
+        {
+          "key": "LINE",
+          "max": 2,
+          "inputs": {
+            "44": 800000,
+            "69": 320000,
+            "97": 20000,
+            "121": 2500,
+            "133": 12,
+            "145": 24,
+            "149": 16,
+            "172": 80000,
+            "209": 160,
+            "213": 50,
+            "221": 48,
+            "243": 20
+          },
+          "installationGameSeconds": 2488320,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        },
+        {
+          "key": "CHANGEOVER",
+          "max": 1,
+          "inputs": {
+            "68": 800,
+            "97": 4000,
+            "121": 2000,
+            "149": 3,
+            "172": 12000,
+            "209": 80,
+            "213": 11,
+            "221": 16
+          },
+          "installationGameSeconds": 622080,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "BIOREACTOR",
+      "slots": 2,
+      "thirds": true,
+      "processorTypes": [
+        3
+      ],
+      "restorationCount": 1,
+      "original": {
+        "i": 303,
+        "name": "Bioreactor Construction",
+        "processorType": 0,
+        "setupTime": 3456000,
+        "recipeTime": 0,
+        "inputs": {
+          "24": 1400000,
+          "41": 300000,
+          "44": 500000,
+          "56": 300000,
+          "69": 100000,
+          "70": 300000,
+          "74": 25000,
+          "180": 125000,
+          "237": 16,
+          "238": 12,
+          "240": 3,
+          "243": 8
+        },
+        "outputs": {}
+      },
+      "base": {
+        "24": 840000,
+        "41": 180000,
+        "44": 300000,
+        "56": 180000,
+        "69": 60000,
+        "70": 180000,
+        "74": 15000,
+        "180": 75000,
+        "237": 10,
+        "238": 7,
+        "240": 2,
+        "243": 5
+      },
+      "baseGameSeconds": 2073600,
+      "modules": [
+        {
+          "key": "EFFICIENCY",
+          "max": 2,
+          "inputs": {
+            "24": 560000,
+            "41": 120000,
+            "44": 200000,
+            "56": 120000,
+            "69": 40000,
+            "70": 120000,
+            "74": 10000,
+            "180": 50000,
+            "237": 6,
+            "238": 5,
+            "240": 1,
+            "243": 3
+          },
+          "installationGameSeconds": 1382400
+        },
+        {
+          "key": "LINE",
+          "max": 2,
+          "inputs": {
+            "24": 1680000,
+            "41": 300000,
+            "44": 600000,
+            "56": 360000,
+            "70": 540000,
+            "131": 12000,
+            "149": 16,
+            "172": 30000,
+            "180": 150000,
+            "209": 120,
+            "221": 48,
+            "243": 12
+          },
+          "installationGameSeconds": 2073600,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        },
+        {
+          "key": "CHANGEOVER",
+          "max": 1,
+          "inputs": {
+            "24": 6000,
+            "42": 2000,
+            "121": 1000,
+            "131": 2000,
+            "172": 8000,
+            "209": 60,
+            "213": 20,
+            "221": 24
+          },
+          "installationGameSeconds": 518400,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "FACTORY",
+      "slots": 2,
+      "thirds": false,
+      "processorTypes": [
+        2
+      ],
+      "restorationCount": 1,
+      "original": {
+        "i": 304,
+        "name": "Factory Construction",
+        "processorType": 0,
+        "setupTime": 5184000,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 900000,
+          "69": 1100000,
+          "70": 700000,
+          "237": 4,
+          "238": 40,
+          "240": 8,
+          "243": 20,
+          "244": 6
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 450000,
+        "69": 550000,
+        "70": 350000,
+        "237": 2,
+        "238": 20,
+        "240": 4,
+        "243": 10,
+        "244": 3
+      },
+      "baseGameSeconds": 2592000,
+      "modules": [
+        {
+          "key": "EFFICIENCY",
+          "max": 2,
+          "inputs": {
+            "44": 450000,
+            "69": 550000,
+            "70": 350000,
+            "237": 2,
+            "238": 20,
+            "240": 4,
+            "243": 10,
+            "244": 3
+          },
+          "installationGameSeconds": 2592000
+        },
+        {
+          "key": "LINE",
+          "max": 2,
+          "inputs": {
+            "44": 1080000,
+            "68": 2000,
+            "69": 1100000,
+            "70": 700000,
+            "97": 15000,
+            "145": 80,
+            "173": 100,
+            "186": 200,
+            "206": 400,
+            "213": 100,
+            "215": 120,
+            "243": 24
+          },
+          "installationGameSeconds": 3110400,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        },
+        {
+          "key": "CHANGEOVER",
+          "max": 1,
+          "inputs": {
+            "68": 500,
+            "122": 8000,
+            "132": 1500,
+            "145": 12,
+            "173": 8,
+            "186": 20,
+            "206": 80,
+            "213": 12,
+            "215": 12
+          },
+          "installationGameSeconds": 777600,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "SHIPYARD",
+      "slots": 2,
+      "thirds": false,
+      "processorTypes": [
+        4,
+        5
+      ],
+      "restorationCount": 1,
+      "original": {
+        "i": 305,
+        "name": "Shipyard Construction",
+        "processorType": 0,
+        "setupTime": 9331200,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 1500000,
+          "69": 2000000,
+          "70": 1000000,
+          "237": 8,
+          "238": 60,
+          "240": 10,
+          "243": 24,
+          "244": 6
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 750000,
+        "69": 1000000,
+        "70": 500000,
+        "237": 4,
+        "238": 30,
+        "240": 5,
+        "243": 12,
+        "244": 3
+      },
+      "baseGameSeconds": 4665600,
+      "modules": [
+        {
+          "key": "EFFICIENCY",
+          "max": 2,
+          "inputs": {
+            "44": 750000,
+            "69": 1000000,
+            "70": 500000,
+            "237": 4,
+            "238": 30,
+            "240": 5,
+            "243": 12,
+            "244": 3
+          },
+          "installationGameSeconds": 4665600
+        },
+        {
+          "key": "ASSEMBLY_LINE",
+          "max": 2,
+          "inputs": {
+            "44": 1800000,
+            "69": 2050000,
+            "70": 1000000,
+            "133": 12,
+            "145": 100,
+            "173": 160,
+            "186": 400,
+            "206": 600,
+            "213": 160,
+            "215": 180,
+            "243": 30,
+            "244": 8
+          },
+          "installationGameSeconds": 5598720,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        },
+        {
+          "key": "DRY_DOCK",
+          "max": 2,
+          "inputs": {
+            "44": 1800000,
+            "68": 4000,
+            "69": 2180000,
+            "70": 1000000,
+            "101": 200000,
+            "133": 24,
+            "145": 120,
+            "147": 60,
+            "173": 80,
+            "210": 12,
+            "243": 24,
+            "244": 12
+          },
+          "installationGameSeconds": 5598720,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        },
+        {
+          "key": "CHANGEOVER",
+          "max": 1,
+          "inputs": {
+            "68": 1000,
+            "101": 8000,
+            "133": 4,
+            "145": 24,
+            "173": 58,
+            "186": 40,
+            "206": 120,
+            "213": 60,
+            "215": 24
+          },
+          "installationGameSeconds": 2332800,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "SPACEPORT",
+      "slots": 5,
+      "thirds": false,
+      "processorTypes": null,
+      "restorationCount": 4,
+      "original": {
+        "i": 306,
+        "name": "Spaceport Construction",
+        "processorType": 0,
+        "setupTime": 9331200,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 3000000,
+          "69": 1600000,
+          "70": 2500000,
+          "101": 200000,
+          "237": 50,
+          "238": 180,
+          "240": 40,
+          "243": 150,
+          "244": 60
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 600000,
+        "69": 320000,
+        "70": 500000,
+        "101": 40000,
+        "237": 10,
+        "238": 36,
+        "240": 8,
+        "243": 30,
+        "244": 12
+      },
+      "baseGameSeconds": 1866240,
+      "modules": [
+        {
+          "key": "CAPACITY",
+          "max": 5,
+          "inputs": {
+            "44": 600000,
+            "69": 320000,
+            "70": 500000,
+            "101": 40000,
+            "237": 10,
+            "238": 36,
+            "240": 8,
+            "243": 30,
+            "244": 12
+          },
+          "installationGameSeconds": 1866240
+        },
+        {
+          "key": "TRAFFIC_CONTROL",
+          "max": 1,
+          "inputs": {
+            "68": 3000,
+            "147": 60,
+            "157": 60,
+            "158": 120,
+            "173": 20,
+            "210": 24,
+            "213": 63
+          },
+          "installationGameSeconds": 933120,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "MARKETPLACE",
+      "slots": 4,
+      "thirds": false,
+      "processorTypes": null,
+      "restorationCount": 3,
+      "original": {
+        "i": 307,
+        "name": "Marketplace Construction",
+        "processorType": 0,
+        "setupTime": 10368000,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 3000000,
+          "69": 2500000,
+          "70": 3000000,
+          "101": 500000,
+          "133": 6,
+          "235": 80,
+          "240": 160,
+          "243": 60,
+          "244": 40
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 750000,
+        "69": 625000,
+        "70": 750000,
+        "101": 125000,
+        "133": 3,
+        "235": 20,
+        "240": 40,
+        "243": 15,
+        "244": 10
+      },
+      "baseGameSeconds": 2592000,
+      "modules": [
+        {
+          "key": "CAPACITY",
+          "max": 4,
+          "inputs": {
+            "44": 750000,
+            "69": 625000,
+            "70": 750000,
+            "101": 125000,
+            "133": 1,
+            "235": 20,
+            "240": 40,
+            "243": 15,
+            "244": 10
+          },
+          "installationGameSeconds": 2592000
+        }
+      ]
+    },
+    {
+      "key": "HABITAT",
+      "slots": 4,
+      "thirds": false,
+      "processorTypes": null,
+      "restorationCount": 3,
+      "original": {
+        "i": 308,
+        "name": "Habitat Construction",
+        "processorType": 0,
+        "setupTime": 14515200,
+        "recipeTime": 0,
+        "inputs": {
+          "24": 300000,
+          "44": 5000000,
+          "56": 200000,
+          "69": 4000000,
+          "70": 5000000,
+          "101": 1000000,
+          "133": 12,
+          "235": 240,
+          "240": 200,
+          "243": 240,
+          "244": 320
+        },
+        "outputs": {}
+      },
+      "base": {
+        "24": 75000,
+        "44": 1250000,
+        "56": 50000,
+        "69": 1000000,
+        "70": 1250000,
+        "101": 250000,
+        "133": 3,
+        "235": 60,
+        "240": 50,
+        "243": 60,
+        "244": 80
+      },
+      "baseGameSeconds": 3628800,
+      "modules": [
+        {
+          "key": "CAPACITY",
+          "max": 4,
+          "inputs": {
+            "24": 75000,
+            "44": 1250000,
+            "56": 50000,
+            "69": 1000000,
+            "70": 1250000,
+            "101": 250000,
+            "133": 3,
+            "235": 60,
+            "240": 50,
+            "243": 60,
+            "244": 80
+          },
+          "installationGameSeconds": 3628800
+        },
+        {
+          "key": "COMMUNAL_FACILITIES",
+          "max": 1,
+          "inputs": {
+            "24": 80000,
+            "42": 20000,
+            "56": 40000,
+            "74": 30000,
+            "131": 12000,
+            "149": 93,
+            "157": 40,
+            "209": 24,
+            "213": 20,
+            "221": 32
+          },
+          "installationGameSeconds": 1451520,
+          "recipeVersion": "modules-v1-calibrated-2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "TANK_FARM",
+      "slots": 2,
+      "thirds": false,
+      "processorTypes": null,
+      "restorationCount": 1,
+      "original": {
+        "i": 309,
+        "name": "Tank Farm Construction",
+        "processorType": 0,
+        "setupTime": 3110400,
+        "recipeTime": 0,
+        "inputs": {
+          "44": 200000,
+          "69": 50000,
+          "70": 50000,
+          "171": 200000,
+          "237": 2
+        },
+        "outputs": {}
+      },
+      "base": {
+        "44": 100000,
+        "69": 25000,
+        "70": 25000,
+        "171": 100000,
+        "237": 1
+      },
+      "baseGameSeconds": 1555200,
+      "modules": [
+        {
+          "key": "CAPACITY",
+          "max": 2,
+          "inputs": {
+            "44": 100000,
+            "69": 25000,
+            "70": 25000,
+            "171": 100000,
+            "237": 1
+          },
+          "installationGameSeconds": 1555200
+        }
+      ]
+    }
+  ]
+}
