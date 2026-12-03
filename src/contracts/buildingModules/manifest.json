@@ -37,794 +37,794 @@
     "ConfigureProspecting": {
       "artifact": "target/dev/contract_ConfigureProspecting.contract_class.json",
       "abi": "target/building-modules/ConfigureProspecting.json",
-      "artifactSha256": "b61c5bba2f7556ace0f58c234ee581b16e0dacd303cfd7c231dac764f8e6d636",
-      "classHash": "0x34f55e1afba0574b103c8447b079d20bddca7c26220fa405aa75ae8a6078f08"
+      "artifactSha256": "0f0a8682b44007c43626fcc575f533de2ed744aeb9e18f3e78d1a1db14759af0",
+      "classHash": "0x44474ceb3223ffefdf13fdedbe7d7e216fdc3d8256593af108c6d53f38013b8"
     },
     "ProspectingStart": {
       "artifact": "target/dev/contract_ProspectingStart.contract_class.json",
       "abi": "target/building-modules/ProspectingStart.json",
-      "artifactSha256": "f890f685e4a7d8c9d2b4accb916b51eb3894083ee9c6be3dea65a907ebd0d3b2",
-      "classHash": "0x5c65c965e495319f627d765a822482a4500f08dd84c0c0edde9534e4528eecd"
+      "artifactSha256": "c9ff1b8ff3068a2bdff18cbdd955cb601f5b786c05ae812064dfbf6b1aecb29f",
+      "classHash": "0x977edeaf58187ece84e3a39db1cf48415ffa983db6c828a8691e28bc8fc306"
     },
     "ProspectingSample": {
       "artifact": "target/dev/contract_ProspectingSample.contract_class.json",
       "abi": "target/building-modules/ProspectingSample.json",
-      "artifactSha256": "e80e64af70c3c84d1b22ebbd9a090f1503c3439cacce75bdb5e929f3b51cc9eb",
-      "classHash": "0x525080b30f53f2a899c32a86af132c1275c59ae99b92f46f5bc689c9239b3dc"
+      "artifactSha256": "e88a1e87e69d017a4fa0c4ce729ef46563c359dc8024d4085aa3b467a60d2e36",
+      "classHash": "0x43f20e61c0301a745fb70cfb695d5bf956c357d92289e6eac2f3dc55f42b46d"
     },
     "ProspectingFinalize": {
       "artifact": "target/dev/contract_ProspectingFinalize.contract_class.json",
       "abi": "target/building-modules/ProspectingFinalize.json",
-      "artifactSha256": "7e39402edbb61611bb9883c32c8c7456760b266b6eabfade8c3884b40383437f",
-      "classHash": "0x42bf2f760270e3ab43a85b0654aa0ec9b0459b1c7f144da88848afcaffc2d7b"
+      "artifactSha256": "329c0b4e3870a92620489d2b7541474bebf095b785077d7ecb726378e7287ce6",
+      "classHash": "0x36b826c877d2f11b95d7c93cdcaf771dc1279bc5444acafcb7a7eae9a7113a0"
     },
     "ProspectingAbandon": {
       "artifact": "target/dev/contract_ProspectingAbandon.contract_class.json",
       "abi": "target/building-modules/ProspectingAbandon.json",
-      "artifactSha256": "c50604c03896be60a5a0b034de28cb2745e005fff24893554ecb78d81942072d",
-      "classHash": "0x3dd1f6b4fd1438e064483a6f15e5e08d66904cbf384ec71f9c4a23f5d0f8020"
+      "artifactSha256": "a8a18c285660e94c99a4c5ad409606a51c36ef861b5051da3f2402618cfe7247",
+      "classHash": "0x6921007a4a262a351a49087777adaaef8d600e526b4f7383db17df6a1916faa"
     },
     "ReadProspectingCampaign": {
       "artifact": "target/dev/contract_ReadProspectingCampaign.contract_class.json",
       "abi": "target/building-modules/ReadProspectingCampaign.json",
-      "artifactSha256": "d0f4660f1288bb136a4ef25420d3cb14fa187c1228e02d9b3b38bc8550f43ef9",
-      "classHash": "0x2f10ca15878d2cb33cdc551b42aac765de96a9f103fed3c054bded9ce33d4c4"
+      "artifactSha256": "ea2e68d9b353c9c8d713805f9431aacfad906861cf724864c08513e4fe56d141",
+      "classHash": "0x5896970f2fcd3f2e073eaf768490a4c11a202b937b63e897f3632e16bcdf08e"
     },
     "ReadProspectingSample": {
       "artifact": "target/dev/contract_ReadProspectingSample.contract_class.json",
       "abi": "target/building-modules/ReadProspectingSample.json",
-      "artifactSha256": "f158282878707abf6bd2dc821df66082df3fd2f08a42a59938ddf3ce6f36c117",
-      "classHash": "0x6695e8697c4c986aaa1023f4d5711653c9d2c1e34e249e49347aecb189b5fff"
+      "artifactSha256": "df50a0ecb5e2329eb43835331bfeb0ff50228ea1e8a068be92f106a4211e2945",
+      "classHash": "0x393264e0aededc264047f3b3e7bcca5a8b59dd00b535016fe099042700b1e2e"
     },
     "ReadProspectingRandomness": {
       "artifact": "target/dev/contract_ReadProspectingRandomness.contract_class.json",
       "abi": "target/building-modules/ReadProspectingRandomness.json",
-      "artifactSha256": "27f406f9f34c76ee65a3dc1e6dad175ddf9de8d271123b731a93bc7adb4a32aa",
-      "classHash": "0x721ed91b4cc8d10c6074364cd632f63cee77587cc2131feb71a11765351bc32"
+      "artifactSha256": "d6d9d38ba57e9c6c0604c99ba401a292f44363c86ff2e9d66c55404d0c8ee695",
+      "classHash": "0x7e607a20982cb89f124ae4a5c04cecd6bb3c738e3e55f28232dd194b649e244"
     },
     "ReadProspectingOrigin": {
       "artifact": "target/dev/contract_ReadProspectingOrigin.contract_class.json",
       "abi": "target/building-modules/ReadProspectingOrigin.json",
-      "artifactSha256": "711052751ae8e5fc2407770234e1adee2d1ef925dc503a6355e919a1fe8af731",
-      "classHash": "0x4acb756c72306e9b8ef357cda985e0773ea75e6d630df7f54eb9258884bd586"
+      "artifactSha256": "76b75fc6746bfe9513370e6fcc9504dbcaec7a56a7dede9b74d63a74e2777b75",
+      "classHash": "0x1e927165eeffdfd2a26f25657498fabe3196f211b0cfcae0bc04dc4e48465c9"
     },
     "PreviewProspectingSample": {
       "artifact": "target/dev/contract_PreviewProspectingSample.contract_class.json",
       "abi": "target/building-modules/PreviewProspectingSample.json",
-      "artifactSha256": "75bdf5f7bc331635588e0684498a5cade5ea15eacfa4211294b80c7cbc4a5ff4",
-      "classHash": "0x3e55fc5af9800bffb4200db5449679a0ca1b25be0947040311291ff9908e017"
+      "artifactSha256": "7856d9363e3b1a6731575574fa6f3aef041a046e9b93421f9413a2b490a3d788",
+      "classHash": "0x3b93def8d87963eae297ba8128d15d9fb613e922dae67659c930d92ffa49318"
     },
     "BaselineExtractResourceStart": {
       "artifact": "target/dev/contract_BaselineExtractResourceStart.contract_class.json",
       "abi": "target/building-modules/BaselineExtractResourceStart.json",
-      "artifactSha256": "6c8f82d7ad23b928bb273cb45bc9c3f32dfb49c0dd79ba70e3f1da9dee4800cf",
-      "classHash": "0x374adf919867036c42597965fc91dd36e6c4fa4247c3756ec2bcfb24980dfbd"
+      "artifactSha256": "8b9e4d9f89a78c15ece9eadcb297f9607366bd7b8e9563fc426ecbc4ed01d5d8",
+      "classHash": "0x4b17d76fb47e0efe46dacdb74627587ebfd101cb6d22c5ffc7517186d98e3a3"
     },
     "Abundance": {
       "artifact": "target/dev/contract_Abundance.contract_class.json",
       "abi": "target/building-modules/Abundance.json",
-      "artifactSha256": "c1da4ed10d5f9cb47cccb68349c7a163a5325cbcb16f8819784559bdef9a93fb",
-      "classHash": "0x476d47d540f435ab1b40a16aa768b8d51acf58d15911fd132260f5d23a9cac1"
+      "artifactSha256": "016498fad9fc4e2e33ebffd66520a81d0b4358e803adfe796d4cf272bf602698",
+      "classHash": "0x287794661a4d019c72f3a2893f3eede26f6eedc558bb892986184ac9b7bca6a"
     },
     "TypeComponent": {
       "artifact": "target/dev/contract_TypeComponent.contract_class.json",
       "abi": "target/building-modules/TypeComponent.json",
-      "artifactSha256": "96576f5d91f10722132cd34d85a1e625b9f8d3094cfab4088c4e9a07c11715bc",
-      "classHash": "0x67d19601b244af208088f04bce149ed21a0dc47d28120bf1ff7826817adf1df"
+      "artifactSha256": "59a3354bca065b80f2299fe3275af997c1e29fad1aedae28032182be3a366e51",
+      "classHash": "0x3589d6847267ad168e6a14a180b9da752c14094b2e85b6daa324bd560382254"
     },
     "ConfigureInventory": {
       "artifact": "target/dev/contract_ConfigureInventory.contract_class.json",
       "abi": "target/building-modules/ConfigureInventory.json",
-      "artifactSha256": "c96e2ce8836d33c4705c9a95d5ac09ce994cad3806d7b5faf39bdb5a9bf070a1",
-      "classHash": "0x66c084a45a074bf0677b071b2441f06bd3da6ade75e684fe45b07396d059de2"
+      "artifactSha256": "10c7e389e507b0fbe14842192eda7948ac286a15d05d6630af43db1fd6e55a67",
+      "classHash": "0x75bbe3c128774a87a9c0fc693b87d1e5d12a69848e2e120bf1431f55619cd14"
     },
     "BeginLogistics": {
       "artifact": "target/dev/contract_BeginLogistics.contract_class.json",
       "abi": "target/building-modules/BeginLogistics.json",
-      "artifactSha256": "98f32c75156f7b7441e3e57bb4f6d4f5a92bcdea8ffe631f6ec2b5ef07636e30",
-      "classHash": "0x589c2746eb8ac36ab99b0976a98fb39df42a48871c37ade6ffc8d5df5635832"
+      "artifactSha256": "e763a6145551171b283e4f25ff5995e0691de03536dd21b1605e8623b4673fb2",
+      "classHash": "0x28fca8877863a09bc17e43944ccc9166490ef2a572b42ccee35b20ce666e464"
     },
     "EndLogistics": {
       "artifact": "target/dev/contract_EndLogistics.contract_class.json",
       "abi": "target/building-modules/EndLogistics.json",
-      "artifactSha256": "f54c7306554f5c052e70c1f5effd52aeea7850a1420164b9a8c590b6e6466f7f",
-      "classHash": "0x6f322626416ebba0e8f32ea16951940700235048821c926d55b4d4744e9b75"
+      "artifactSha256": "94090cd7183ce9307cbfeb2ff3138bb050329ce398f0a3114e98837f94231210",
+      "classHash": "0x375a7dc58d64837948ecf520c8326dab562f9c4f5c136e58e52f639471aafd2"
     },
     "PreviewLogistics": {
       "artifact": "target/dev/contract_PreviewLogistics.contract_class.json",
       "abi": "target/building-modules/PreviewLogistics.json",
-      "artifactSha256": "6063a7033f80416a59c82dc1a5fa32678cfe3306df1f737cfb1cfe481365c8c4",
-      "classHash": "0x323e99fe1772e01ee053a4df814503c6f4425609a93ff78bfba7d2d9297ce74"
+      "artifactSha256": "5a7a1b5dfbfec9d6c79777aa1cbd23ab46ed2864e41c4526da9bedb6b2cbf684",
+      "classHash": "0x2b92f23b0d4ec013d13d106606550d687389ae193506edfad3d46e63afa7f10"
     },
     "ReadInventoryConfiguration": {
       "artifact": "target/dev/contract_ReadInventoryConfiguration.contract_class.json",
       "abi": "target/building-modules/ReadInventoryConfiguration.json",
-      "artifactSha256": "2e7373ebe0d28764a7cc99de1848269af398e1eb0acf8c43a675e35fae147eb6",
-      "classHash": "0x788bb92b553e183ef72c8456d585c9de4ab867b048afc774eb721cf449cd560"
+      "artifactSha256": "fb6d3582e1f1b77ba9ce5c61f4b33f25dbc1e21112cc561288a51fe7fa76819e",
+      "classHash": "0xb668471c463f2670730ffdf8e711f6df3f5ef5d4f7277affb22ffb0675dad3"
     },
     "ReadLogisticsAccounting": {
       "artifact": "target/dev/contract_ReadLogisticsAccounting.contract_class.json",
       "abi": "target/building-modules/ReadLogisticsAccounting.json",
-      "artifactSha256": "e16894e5280ec3f272e1d65456fa72fb496fd2017e3d71d1df428a9a6bc0d0d6",
-      "classHash": "0x7e7a44fdb033c4b7c341cfd43c6c78994210652d76f175fdaf85f9690e8dee"
+      "artifactSha256": "f91d7d98ca579110aeb933e478dbee6687048d797714a02240f85e639e2a18d8",
+      "classHash": "0x10b444adf8099f50b5e268513606701c1d60244119cd04cdf962b23e61d2210"
     },
     "ModuleInstallStart": {
       "artifact": "target/dev/contract_ModuleInstallStart.contract_class.json",
       "abi": "target/building-modules/ModuleInstallStart.json",
-      "artifactSha256": "acb9cd3f416fb16ef7b7c87ac4f38e05b0fb317fe73ae204553f8e526301e251",
-      "classHash": "0x7e9e42b0c4ec331729dddb146c532bb76e42b0a54849ae8216b7d156261c656"
+      "artifactSha256": "da02937974c6eabf76f9dac924fc0cff5807cd298fe789401e3a4015ccb8540d",
+      "classHash": "0x2bd44084a5430066adfc2a01d349ac5e07e53d995452fab74d700949cca33d5"
     },
     "ModuleInstallFinish": {
       "artifact": "target/dev/contract_ModuleInstallFinish.contract_class.json",
       "abi": "target/building-modules/ModuleInstallFinish.json",
-      "artifactSha256": "bada9873b906e3c7eb026e68189472080d99237d6062abce4a72a7dc0f083dd5",
-      "classHash": "0x19681acb2d40e08f657d0bfce9e7a6dfabc326dbfd9ed34940318741af3123c"
+      "artifactSha256": "d4a4e7d5f65d7468de1925f303c0b2104a1ef562e91142851007f96bc911d72d",
+      "classHash": "0x3048ba39e60ab2673a25c1de83c303f70b91827758923109689c79bcf657ca6"
     },
     "ModuleInstallCancel": {
       "artifact": "target/dev/contract_ModuleInstallCancel.contract_class.json",
       "abi": "target/building-modules/ModuleInstallCancel.json",
-      "artifactSha256": "84c22b4be310ef349e5e5bb57a5cf497cef9936822cf8b9a21216a3648ec23a4",
-      "classHash": "0x36271c11540338ddfed35e9a955c98254c17a0e7deaf57ff9bffa78c9319bcc"
+      "artifactSha256": "b1807dd8e2ccaa9522613b4e8be8cea3446d3d43edaeb5cf96e2082aca09d922",
+      "classHash": "0x58a3d24eb8f03220bc6c2cba9ed08b48b309a77d7a93acd5ad2fa239f07f479"
     },
     "ModuleDismantle": {
       "artifact": "target/dev/contract_ModuleDismantle.contract_class.json",
       "abi": "target/building-modules/ModuleDismantle.json",
-      "artifactSha256": "976147dd6e6034c5a90f972871620e9a72f5ccef790f06c0809b1af6a4dee990",
-      "classHash": "0x3e2b38fb41a5e2642d9ffa2e08b6d287f7a97fd58232a30c2267e5aa099b158"
+      "artifactSha256": "b33bc5b215415956338b422aec8c384653be8371cbca86a17b705d2ef80e5f7b",
+      "classHash": "0x71432b1f13cf273870b6dfb099f9f4dde821d69e98c79476baa38a3d0877a9f"
     },
     "ReadBuildingModules": {
       "artifact": "target/dev/contract_ReadBuildingModules.contract_class.json",
       "abi": "target/building-modules/ReadBuildingModules.json",
-      "artifactSha256": "850a687bf22abe9af2db506c365317a92d28cdf387e2a21996244b9cea66b1a3",
-      "classHash": "0x6ce30fbd15b4d88c8393f04217c66c1fb65fb2013cc0b269849d53a6cf06a08"
+      "artifactSha256": "5befcc84206ffd2cb1d39419861ed03ff9b2f67968f047b6bf4b6f08249d1780",
+      "classHash": "0x210077bb0ddab0f7064b4b81c69684767c9d7ce6256d03dd482d1a93a68ab22"
     },
     "AcceptContractAgreement": {
       "artifact": "target/dev/contract_AcceptContractAgreement.contract_class.json",
       "abi": "target/building-modules/AcceptContractAgreement.json",
-      "artifactSha256": "694888c9b097e0d66a37f59063458ad4e983e6d008f25a902c30f18bf3eeed24",
-      "classHash": "0x1005ee6241b849a4b0b8f188d09c5cab5398247ee1c02ef1b3ac8337cb62701"
+      "artifactSha256": "5206be2f71d9c109de78bdba0f3f55f4083818763f94620eeb414ef8daade99f",
+      "classHash": "0x535edb3c3c7d40edec97a5fd664d21bad02ba6898c21ce387a43ab468a86ebe"
     },
     "AcceptPrepaidMerkleAgreement": {
       "artifact": "target/dev/contract_AcceptPrepaidMerkleAgreement.contract_class.json",
       "abi": "target/building-modules/AcceptPrepaidMerkleAgreement.json",
-      "artifactSha256": "63d403d592475ff44c5c0d4614aa28fd5c315e3402823d11d436f061921f813f",
-      "classHash": "0x38d26036668aa8ae51c89c5f3b1493bbcf8f34b6fb66b30292fd0bd5e0ee782"
+      "artifactSha256": "eff83bfdfb6a668f0da7bacefc9d1d08c6728969f8df86da2618093bfed960d4",
+      "classHash": "0x71c3a35a77f61fb738ab1f46ec887a6643b279a904c963c95475ac697304c01"
     },
     "AcceptPrepaidAgreement": {
       "artifact": "target/dev/contract_AcceptPrepaidAgreement.contract_class.json",
       "abi": "target/building-modules/AcceptPrepaidAgreement.json",
-      "artifactSha256": "c8444035bdddb671e2425cb43c9ab0197c0717b95d86729d5bc1fb996406a87b",
-      "classHash": "0x5a176e1e90c32cfeb0136e605ccc39841ed25e754ea420fc4dace47d6a30533"
+      "artifactSha256": "7fb5023b38239a933ec95e66ff79f9ae1a8a03d46a520c23eff7a124f0731cf3",
+      "classHash": "0x5f6a9477a61f90242ccc2c1c00b5ef56830183ff23e79b3e613662eeef0f44e"
     },
     "ExtendPrepaidAgreement": {
       "artifact": "target/dev/contract_ExtendPrepaidAgreement.contract_class.json",
       "abi": "target/building-modules/ExtendPrepaidAgreement.json",
-      "artifactSha256": "cc84da085b10b0523f0d86f1f07f107c76c58d3a4146cdbfed563633c802a851",
-      "classHash": "0x59e8b56b427fd3a4bbc3ef21d881dd1afff7ec62c5b9894c3b8110434b6f984"
+      "artifactSha256": "6ff5dc0aed6704b220c1c71a679320e244a75e37929fb893ca4f924b74eff7db",
+      "classHash": "0x4221c1b7d4e8f5e7d68efe12d6ea8f2b211f4044096de2328f3b2c5e27f8d7d"
     },
     "CancelPrepaidAgreement": {
       "artifact": "target/dev/contract_CancelPrepaidAgreement.contract_class.json",
       "abi": "target/building-modules/CancelPrepaidAgreement.json",
-      "artifactSha256": "f21b10c8af98e6b09eca5976d828d184466f4c2fe377468267a138166e2d1668",
-      "classHash": "0x26404060ceb6c169dc7949d93d7f0931cc934e38d6fe677f107f384dc785db2"
+      "artifactSha256": "decadcde6a0da6d253546400f23930a7a8393d4810f5700f4b98734a52ff6ecd",
+      "classHash": "0x44ee1a96d81f4d49eeddf4ad26477d66944b65675a1c62be435305b683b0adc"
     },
     "ConfigurePrepaidAuction": {
       "artifact": "target/dev/contract_ConfigurePrepaidAuction.contract_class.json",
       "abi": "target/building-modules/ConfigurePrepaidAuction.json",
-      "artifactSha256": "7a66fdd0db753e3ebe861101fc0845fee87f5e03067a0efe8866e7b618de5c55",
-      "classHash": "0x356476cd388994abd06e2245689b3eff6d360321a90c5307e9ab94849635c90"
+      "artifactSha256": "1bb0eaf78c2577d9f1ec2e8c5048f13a9913c9e8f0fc66c762802c49d6c7982f",
+      "classHash": "0x51f67063a4ac8b23783e079c98fda25a5ce58e042a021dd078d0b002dd69eeb"
     },
     "StartPrepaidAgreementAuction": {
       "artifact": "target/dev/contract_StartPrepaidAgreementAuction.contract_class.json",
       "abi": "target/building-modules/StartPrepaidAgreementAuction.json",
-      "artifactSha256": "6025f99dbdee098a966764a079b8984af4a0a49cfb0dd29013cf7e0b64f91eae",
-      "classHash": "0x36398a06f6981ffec5c37a4daf559579ed4d732c4685df9a237df67d4a92d75"
+      "artifactSha256": "6ab6476db053f1e50d681867f035c8ef2b9c2088f549003159ba49fc037b229f",
+      "classHash": "0x7d6a6797295525396933d572f642d928a7cddb5d6780be3cd784092fa67bb7"
     },
     "CancelPrepaidAgreementAuction": {
       "artifact": "target/dev/contract_CancelPrepaidAgreementAuction.contract_class.json",
       "abi": "target/building-modules/CancelPrepaidAgreementAuction.json",
-      "artifactSha256": "440d8b3af841dacfbe8128f6120d58ad9a5d1f14010757b523982a424133bebe",
-      "classHash": "0x4e9c74ff06b4e1fe8a3ce150b26639226ad5bcd66e10c8eff39f63ca2281aa"
+      "artifactSha256": "cc878919c819354ff8a038a77be012e4171e66a4b40596a1b02f4c58747ae577",
+      "classHash": "0x6a1c91e12b8f8be9f89002d8e13eb92383cc063c38b7348fbe18e74526e0c31"
     },
     "RemoveFromWhitelist": {
       "artifact": "target/dev/contract_RemoveFromWhitelist.contract_class.json",
       "abi": "target/building-modules/RemoveFromWhitelist.json",
-      "artifactSha256": "7d4ee24a127a0c9693b81dd89010d532451579e9c258bdaa09060145239cc6c8",
-      "classHash": "0x5721723a100eea1e7733c41da47995adc4ca8398fe01caecfe220b9c8e0eb75"
+      "artifactSha256": "6b6d6bf633f82060455551d6d9f83305345a408fa510dbbbd397bd837a34bded",
+      "classHash": "0x6be7510c900632120ca9c18ed99575cdd75a018769dc1219d03c4a516c8f838"
     },
     "RemoveAccountFromWhitelist": {
       "artifact": "target/dev/contract_RemoveAccountFromWhitelist.contract_class.json",
       "abi": "target/building-modules/RemoveAccountFromWhitelist.json",
-      "artifactSha256": "a95a160f7c2f761064193e938ba23a0e67c27e76bc04972ba47e376fa691f286",
-      "classHash": "0x8e69c3a36116bbd169de2ed30dc96ad3dcdf6a2ef4d6de9a33e919c4033140"
+      "artifactSha256": "ca6f1d9645dd767584281f408021247e5faf972aa7176e86cef492fb5b7a1832",
+      "classHash": "0x718b72b3b9841be51eda40db2f2b9f30599b0feb32283e02bb19375040cb4b"
     },
     "TransferPrepaidAgreement": {
       "artifact": "target/dev/contract_TransferPrepaidAgreement.contract_class.json",
       "abi": "target/building-modules/TransferPrepaidAgreement.json",
-      "artifactSha256": "d8f767a930f6743957e3ec65ff18bb540fb8000f096615696adb7f5fbb7444e9",
-      "classHash": "0x6b20fdbe9d9ce6e9cbd266163f6708e92261da0f78fcc191b64ed3b73e30dcb"
+      "artifactSha256": "5b1a4485b84767c9c9c83c63b7ab99373a6aa2604465ab4b229a525b6253a3ff",
+      "classHash": "0x570cac5ebd79be030c956c2d0be484ec282c49a3b4e92ce1d3133a73b7809b3"
     },
     "Whitelist": {
       "artifact": "target/dev/contract_Whitelist.contract_class.json",
       "abi": "target/building-modules/Whitelist.json",
-      "artifactSha256": "8dd2766a47f813f96d3d14fe91fd23d8059b707aaf4315438e31fc24f580a641",
-      "classHash": "0x5d74154915003c2fb27c9deb7150dba68b48d4620f86b1a2ef352f84a0d0b5e"
+      "artifactSha256": "8708158cb885ac8316a2bd170ee1defdc1e05c29fcec7efd5ef9a2d01293557d",
+      "classHash": "0x5aec188282ac5052c45bc3aba49f263fac2a0c10d16a6c3fcfd4fbdef436bd"
     },
     "WhitelistAccount": {
       "artifact": "target/dev/contract_WhitelistAccount.contract_class.json",
       "abi": "target/building-modules/WhitelistAccount.json",
-      "artifactSha256": "3025e00a95fef11d86220da72e16feb103971deb472b411d55a6fac3eab30933",
-      "classHash": "0x4550161b4711b8470ae457ccd601e571fd4bd3f1e79fc0582710696a0d28e60"
+      "artifactSha256": "0b3c8ccee2bce3ef761f3f27eb65f2f89c476e0fb3d02767eacfd55459bc3a28",
+      "classHash": "0x1c3c96636fcabeb1a5835cf7b340ee8aed04195de7323bf4c1c74a1da3817f3"
     },
     "RegisterMissionCampaign": {
       "artifact": "target/dev/contract_RegisterMissionCampaign.contract_class.json",
       "abi": "target/building-modules/RegisterMissionCampaign.json",
-      "artifactSha256": "3f65d87c4976f351226a45da4fde2b485b8f922a736676304de8527895b84701",
-      "classHash": "0x41504cc4349c79fbe5f96b87ded6c29c782ff825b12251f2c1c1b1596982f80"
+      "artifactSha256": "5b0fb32557aa5e3c0fa45c80fb1d81f1331fa3725141dfe54da9e8d91bb57662",
+      "classHash": "0x4131160700da7926243ed136538cf2d81e90001b779140ea8afb2541462b007"
     },
     "AcceptMission": {
       "artifact": "target/dev/contract_AcceptMission.contract_class.json",
       "abi": "target/building-modules/AcceptMission.json",
-      "artifactSha256": "45718d43f5a9aafc4b9fa2e1e7eea4aad911ddf9c131285c38f3292cada00113",
-      "classHash": "0x3f7cae49bd1ac824a661179adf7313c2433e7606fa49c6309e3760d35435247"
+      "artifactSha256": "33bcb2ca456a41af6d91287b44367dfe6d3b0e955e62f76f023cc5fc53313b2b",
+      "classHash": "0x51e6cd80e7a758b200942f88c43a5936bc2a32f630c726a9b1828c45ac0af87"
     },
     "MissionObserver": {
       "artifact": "target/dev/contract_MissionObserver.contract_class.json",
       "abi": "target/building-modules/MissionObserver.json",
-      "artifactSha256": "9691ae96a9d90c7465676d84f0c7caefece6231755bcdfd4a246a44c6c89e1a8",
-      "classHash": "0x3fbeb44fd115f23f66917c14964ff18f3e78c783f6083924f4c95b801ae4fc8"
+      "artifactSha256": "bb938e301c986eb2d25045fd458d6f3a3bf536a3bc61b199bdcc8da72c8d02a8",
+      "classHash": "0x58af985bc533dcd069c6ff648a562c1a3b5e7026351ee036104db93c4f4b2f6"
     },
     "MigrateStarterObserver": {
       "artifact": "target/dev/contract_MigrateStarterObserver.contract_class.json",
       "abi": "target/building-modules/MigrateStarterObserver.json",
-      "artifactSha256": "888d9df1c60f7c620d9f9eb6fe9460a1530498a9b4d1ff83b872128459b2f04b",
-      "classHash": "0x172cc057affa442dcb9a755098ebc9277c7ead7388f4346893d97183b5a7bb2"
+      "artifactSha256": "8298e6487897dd0b7367e7a7938ee72378cfbac478586bc805abdbc47c2c3a09",
+      "classHash": "0x5948c2ac6dfbb6d5d59a9338fd0ac26b87592f0479a947dbdb69e70cb0e820d"
     },
     "UpgradeMissionCampaign": {
       "artifact": "target/dev/contract_UpgradeMissionCampaign.contract_class.json",
       "abi": "target/building-modules/UpgradeMissionCampaign.json",
-      "artifactSha256": "0735809721bb7eeafc5ef761321e259659b00ccf252266b5a9e423624bf3db3f",
-      "classHash": "0x6b2195229db4e09b6a9975fc983bb36627a668263eeec60bdb3044b45b0097d"
+      "artifactSha256": "fc757d48f7235d0273829d0dda516b4c222368458c6e06dc1f9a3ed631c34ce4",
+      "classHash": "0x21ca18b5d750b0e88989be267ad07a8b71e47c37784d3615039e1c8ad5b2500"
     },
     "MissionValidate": {
       "artifact": "target/dev/contract_MissionValidate.contract_class.json",
       "abi": "target/building-modules/MissionValidate.json",
-      "artifactSha256": "7bda7f1af7b62fac0b1686928b1064182481d3b81d2bc96215c052d283e0d3ae",
-      "classHash": "0x6de91427e2535f4a06a7673b51100eb428756d7f702619e183ea095919f1869"
+      "artifactSha256": "8f5f19a62734fe89b7848c6188763b2e221be57e1409ee80f9f9d689c0d281ee",
+      "classHash": "0x6e20caf8c2332c6deae2b655094ae852c742ea243ee6dddf7af7c7c01174d33"
     },
     "ClaimMissionReward": {
       "artifact": "target/dev/contract_ClaimMissionReward.contract_class.json",
       "abi": "target/building-modules/ClaimMissionReward.json",
-      "artifactSha256": "f352a680d84b82bef03d58da7ddaa60e16571bbd57b8d03df529f498dcbb1337",
-      "classHash": "0x3bb03f1942419628c76767ded22bcb18143b89977e1fbb47278db686657be5b"
+      "artifactSha256": "69b0e12fe87eb510c8303efa258c2c2ec3dbdb11a71563a8bab3b4cd47e52535",
+      "classHash": "0x2860aad7ecdc859724f354b7c6c11f0e079a8c2569d7439b20a12f837e85369"
     },
     "ReadMissionState": {
       "artifact": "target/dev/contract_ReadMissionState.contract_class.json",
       "abi": "target/building-modules/ReadMissionState.json",
-      "artifactSha256": "612d1af73fa39e80a374ba3dd5f6dbc35ed4ce5c0b16f3332e49d7a19b990edf",
-      "classHash": "0x3a826cd382d5211a8bbd7ce818ab676dbf759b4036cd36e5a437faccdd9175"
+      "artifactSha256": "cb1d598cc7a892dc4e35f0d1f38dafdbdf3187c4eef4d8aa962039ba07dca486",
+      "classHash": "0x307a434518bdf1ac4270825b711fc00909ca15a3855292e034a815e4dcef5ba"
     },
     "ConfigureStarterMissions": {
       "artifact": "target/dev/contract_ConfigureStarterMissions.contract_class.json",
       "abi": "target/building-modules/ConfigureStarterMissions.json",
-      "artifactSha256": "9666ff26d036643b78cde65949d2c40158d7ade8aab7cb9695c81f0c9630f066",
-      "classHash": "0x1277c5735bfde8ccb7add06fbc92559a0f8e84c7c3e106f311f78a816fc12a2"
+      "artifactSha256": "60b34ec301b0e56d360772b26a3f5d1218164310f908751017ebcf1b142a5b56",
+      "classHash": "0x14010b9188312f7734fdc4e133a3b449fb47fd5b105ec419103b33fc9ce67a"
     },
     "StarterMissionCampaign": {
       "artifact": "target/dev/contract_StarterMissionCampaign.contract_class.json",
       "abi": "target/building-modules/StarterMissionCampaign.json",
-      "artifactSha256": "a7f8ee688f5f672bf394228f8154d9f0065469bca23f21e7c09b32d17433bf9b",
-      "classHash": "0xc15a6543bdeb54dc5bc555a3357923c0d917909f1dad779cb82626de8c51ce"
+      "artifactSha256": "7f4a818fec0aff2afb6190ee5d48e7a986531373bcadfef752dafd2a98ad438b",
+      "classHash": "0x12701095ab33dd88b7c1dcefb6588486cf29555a695c1504fe37f56ee77ce53"
     },
     "ConfigureColonizationMissions": {
       "artifact": "target/dev/contract_ConfigureColonizationMissions.contract_class.json",
       "abi": "target/building-modules/ConfigureColonizationMissions.json",
-      "artifactSha256": "424bf3727c74e42b40035dd4f74b4b8c0ee10c7809b9e85400251c8c35715e94",
-      "classHash": "0x4896b4610c6cf1848b6675908882d13d565f5af73a30874f9280ee87b0a7c3a"
+      "artifactSha256": "ab699801206e4abd273e18e78de0b45af41fe26d6bb5abb70fe20abcb2de6865",
+      "classHash": "0x78d38f156f4b85080ec00998f4e02954d8ebfdac059d3b6c9c88e3e9d71a25a"
     },
     "ColonizationMissionCampaign": {
       "artifact": "target/dev/contract_ColonizationMissionCampaign.contract_class.json",
       "abi": "target/building-modules/ColonizationMissionCampaign.json",
-      "artifactSha256": "94db48c1bf8afcbc9efe86f6d204af35a46f18e33ffb8faa1b81af51d6687178",
-      "classHash": "0x5e4efb70fc48b73167ad57f20d079b76717a0a1ce1e5916134aa58da1a2ca0a"
+      "artifactSha256": "0cac86df3770a30800faa660ef5965515178ca08d65a7428020d9f9b71941054",
+      "classHash": "0x252375e4b022d150675bc52aec05bff67b9920f7ad91a3dc8e872542e976b60"
     },
     "ConstructionAbandon": {
       "artifact": "target/dev/contract_ConstructionAbandon.contract_class.json",
       "abi": "target/building-modules/ConstructionAbandon.json",
-      "artifactSha256": "19f9072de508a227fdb8a3c1c8e4ce545a74ad40f158dcacff7c7240d55abdfc",
-      "classHash": "0x47bb446b6fd0243b66d65d6c2243e22db41323c8117b81fba329bcd468ccf9e"
+      "artifactSha256": "84c2f9f33098b9d41bbebe3e09336f25811b16efef55dd62a85f789601d5a8bc",
+      "classHash": "0x7360076583a003675314056e593bb9f8255fd97e5528a2ef8b20eb91877f156"
     },
     "ConstructionDeconstruct": {
       "artifact": "target/dev/contract_ConstructionDeconstruct.contract_class.json",
       "abi": "target/building-modules/ConstructionDeconstruct.json",
-      "artifactSha256": "e4c811c3a02cdaf2f0ed8b778ba31246100eb5c4918377f5cd0d9ce6b5555dfe",
-      "classHash": "0x662ee604428e0c58ac2631ebdf294a7b891d2eabb52034b54082f437ea2e48c"
+      "artifactSha256": "f5d51cc9a1bd7729fc7fda2aa30a8d8812fec83cd4b8536fc0060d24245791fb",
+      "classHash": "0x5fe5907dfadcc0bd2ac2890cad687af78a2715be22fea4c8eb7cef1466991dc"
     },
     "ConstructionFinish": {
       "artifact": "target/dev/contract_ConstructionFinish.contract_class.json",
       "abi": "target/building-modules/ConstructionFinish.json",
-      "artifactSha256": "c16c7d0e3d3240782c4585703401b81d4c0cbeccd3ef400856754822294aafd9",
-      "classHash": "0x7c022c74e2b9986b38b0e625179e6c79a34331ba15c3e1cbee91d77a4b989d"
+      "artifactSha256": "44772eae942a820a90ba546b291c639bf15e831ae1b96df483a1505b3720063e",
+      "classHash": "0x5814acd2bcc56ff97176de59af31fdabf1d769457c555f0e9a4c29e2a305425"
     },
     "ConstructionPlan": {
       "artifact": "target/dev/contract_ConstructionPlan.contract_class.json",
       "abi": "target/building-modules/ConstructionPlan.json",
-      "artifactSha256": "1511a6dc02b019902d6f14040194712a9177feaf4f98ce1d180a4e6b624e7a3a",
-      "classHash": "0x7389f1934ddfc65336fbd6839778011372f98efd8c8fa03c04eb117cb770293"
+      "artifactSha256": "471426b59b4fcd1e07a1043e857318cb346777e606eb92d8cd38075554dcc74e",
+      "classHash": "0x10939ff526f782d10bb8301da011c0ebe6957b1bfda882039294c722143d973"
     },
     "ConstructionStart": {
       "artifact": "target/dev/contract_ConstructionStart.contract_class.json",
       "abi": "target/building-modules/ConstructionStart.json",
-      "artifactSha256": "e42b47beb00f62a7934f3c4d89c9d8f3969d8cad132c84a6fa76a6dee3f6569e",
-      "classHash": "0x49077f52bc3ac422006995b7bf03e426762ee73ee69c3ee80e9cebb0b106f3"
+      "artifactSha256": "3594bad92143f0379ebd2a0b4a1a7f0b7868d12c4538886ef2e9783c500d525f",
+      "classHash": "0x1fb8c704f6c4f5e6af027cee8feb2cfd93fc0b0de47c0032423b82f669f3e45"
     },
     "CommandeerShip": {
       "artifact": "target/dev/contract_CommandeerShip.contract_class.json",
       "abi": "target/building-modules/CommandeerShip.json",
-      "artifactSha256": "7885e432e34532fe29c5d510f29d3a5766039f274b34f9c962b6456e1dc2fccf",
-      "classHash": "0x1241c0bfdfee6481cc66416dff0b81a1e048e1f6dc427cc55b532ff1ceb287"
+      "artifactSha256": "23c1930e37670b9f021a8eeed3ddf9ceb75a1b1f6e0a057c8d3bbe4d95967dd5",
+      "classHash": "0x62fda77daec8f48d1d8b1c4d1a215740ed70317cd6a7098756d39312a5f7ffe"
     },
     "ManageAsteroid": {
       "artifact": "target/dev/contract_ManageAsteroid.contract_class.json",
       "abi": "target/building-modules/ManageAsteroid.json",
-      "artifactSha256": "359b06280c1f2349fd20275848da5beab9e70aeb8a59fb76cdfcc042e6ad0599",
-      "classHash": "0x30877eb0d5b4b0b7a6c07e909f190a4b192fbb5cc47f7c8f249b4853b849bc5"
+      "artifactSha256": "0e15f34df119ae732023cff9e7b76d28793bbe0e20ac9fd5c23638a546515451",
+      "classHash": "0x70019bee8f1cedebb84fc12d71110b5133f10d329540782c141ff0911c6dc8b"
     },
     "RepossessBuilding": {
       "artifact": "target/dev/contract_RepossessBuilding.contract_class.json",
       "abi": "target/building-modules/RepossessBuilding.json",
-      "artifactSha256": "1c2cfab826134692b20d5f7fa62125f8ede1424b180f31f7d566aa16861a3d58",
-      "classHash": "0x1f27cf64d93077fda7997a1b73f2938e29674f23626876bfb4b70db51668a1c"
+      "artifactSha256": "3b51444fdce7baa56ebac1f8858c9f18ba73cd1fc469fed06a6d9d9c33d9109c",
+      "classHash": "0x41217a77a2bf001bb2f60a1c30f0d37f2a51bf5577412109e8f61480071484"
     },
     "ArrangeCrew": {
       "artifact": "target/dev/contract_ArrangeCrew.contract_class.json",
       "abi": "target/building-modules/ArrangeCrew.json",
-      "artifactSha256": "0d71c101d021bb99324c3625764fde28f30b75461885b9ccc40374173805b221",
-      "classHash": "0x34fdb6c072e31b323a5203b3e2f21af4702eefc72a8d3a20ec2a0a9ebdf69b3"
+      "artifactSha256": "8c65a73a26cdf278363ccb7dee4bf74efe04eef86fce753a89d23f4c76bac6e4",
+      "classHash": "0x6adc9aaeb2e1ec3f0cf44d427aeec1115fcd97fc36a74e31551ce9665ae7dfd"
     },
     "DelegateCrew": {
       "artifact": "target/dev/contract_DelegateCrew.contract_class.json",
       "abi": "target/building-modules/DelegateCrew.json",
-      "artifactSha256": "f5b605083107fb52106cceb32aee05818c8c9e74a673272baa9b07d5238a72f3",
-      "classHash": "0x2581417254fb7f5797955fd0f90739d6d2b79130dc8152ce8c9a94350baf886"
+      "artifactSha256": "8d4ced82161f5534429b78bf4d0a75b0ae5b77f3b8b74af96c22adc4c255514e",
+      "classHash": "0x3c7012afbcb142f17e48d047468534a53e2f28f78277601b7282dad664fc423"
     },
     "EjectCrew": {
       "artifact": "target/dev/contract_EjectCrew.contract_class.json",
       "abi": "target/building-modules/EjectCrew.json",
-      "artifactSha256": "5d65e96a07e307f17159d6a06d7212abd68c512b4b795086c4449910ac4b754a",
-      "classHash": "0x6c7baeafdf613c9211726a827baa54640ad7d700465c79b7cdc7b4dc34cea34"
+      "artifactSha256": "293be0c4313791d60168c83146887e7d2003d44479d2ed216523878f94f75211",
+      "classHash": "0x21a8f7857a4bd762845959e8feeb825af0cf44fa25fe89efdc71600435e291a"
     },
     "ExchangeCrew": {
       "artifact": "target/dev/contract_ExchangeCrew.contract_class.json",
       "abi": "target/building-modules/ExchangeCrew.json",
-      "artifactSha256": "fa0505f6c39b1a2be87fae78f25074e7a1075f990f2c62658dfcb8182d049df6",
-      "classHash": "0x6b9cc19262b0f8f0d79e88f3444e134c683f603fbc880b7d868166c9aa6c122"
+      "artifactSha256": "648bf690ad5d947ceee201cc14ade0adcfae2698fdfa5c47f7674bae2f6f3718",
+      "classHash": "0x1b1faf31ec06add2b80414b0a24e4dad0e3e81d40c94fdcdaed94cf74eee916"
     },
     "InitializeArvadian": {
       "artifact": "target/dev/contract_InitializeArvadian.contract_class.json",
       "abi": "target/building-modules/InitializeArvadian.json",
-      "artifactSha256": "bbea29e48ffcbba58705723b0107328bec50b9d5210f3feca1abf52284360abd",
-      "classHash": "0x5a9d8bc530178d3891dd9fcfc1faa37d5ab07bdb905379a08bc3ef34e5d710f"
+      "artifactSha256": "82fc9a9716bbe850d6b6344087adec0800057e0b399cbe4d49635b8f08cc46ab",
+      "classHash": "0x46b879a36b726866d0b5eab18a5dc5b879b65b3cb6345a15ce36d68f9c3fac3"
     },
     "RecruitAdalian": {
       "artifact": "target/dev/contract_RecruitAdalian.contract_class.json",
       "abi": "target/building-modules/RecruitAdalian.json",
-      "artifactSha256": "d72cb87d090af3d1b9d29be1fafb3c99491d3c34e83bede436e9c38d27f7f1ad",
-      "classHash": "0xce10036419c27d67e0377e940adc9d5439376916eba5c2195bf51bf6f50e67"
+      "artifactSha256": "e03b321c62a600fbeecd005b87acd07c4de173dbfe8c19143096d01b789b5cbd",
+      "classHash": "0x76f816eab98119d28efe605840dc3c52ec06628a50b74f5cb77a913ae48128e"
     },
     "ResupplyFood": {
       "artifact": "target/dev/contract_ResupplyFood.contract_class.json",
       "abi": "target/building-modules/ResupplyFood.json",
-      "artifactSha256": "d0744ae5e86483d44a2e9a2312db73fa35eec368ee3f6d143d5684b45d979627",
-      "classHash": "0x25353e010abcbc12efa9ca72d977eaf86c049562b32e46b21dd0b5e6adddc14"
+      "artifactSha256": "b00bb929016e9504033109165152235d5d1956529f742bc9d4e26ced108d4aab",
+      "classHash": "0x185bad24e4473ddbd9b11b3ac13fb61d5071f940e0f94f14ca46b010e94a5c2"
     },
     "ResupplyFoodFromExchange": {
       "artifact": "target/dev/contract_ResupplyFoodFromExchange.contract_class.json",
       "abi": "target/building-modules/ResupplyFoodFromExchange.json",
-      "artifactSha256": "daef0ab70195f96d4afd1fb0f4ba270e9b55fa54a04fd56d66f8164c2eedb216",
-      "classHash": "0x7555186a372e2d3d6d4534220aadad6f8a75772fd4920f4c1c6f2ab2adc96dd"
+      "artifactSha256": "a15af06f28dd1d53cc7fedfefd9837f4779aea81193710c52c335bc710f128fc",
+      "classHash": "0x1c1e5545c67fe4e2c16b65f3e031318a18fac16396692bb3e3b316d823e347b"
     },
     "StationCrew": {
       "artifact": "target/dev/contract_StationCrew.contract_class.json",
       "abi": "target/building-modules/StationCrew.json",
-      "artifactSha256": "f0e08430c73f47397cb2df818e70015106b1a57ee876ea0ce7102170cac51828",
-      "classHash": "0x731c4de25b14a926e9e28e5159fe5b296595754b61352adb9c95e575495fb9c"
+      "artifactSha256": "83b4190e61da075ec37c766f11555ffd0b3f3cd01e4965b3944aaec3379ddb86",
+      "classHash": "0x5e6ad42a29fe5f8037e0b7daeb4168372a1bde74ccb8e21fc8e5336e0dd5ec2"
     },
     "AcceptDelivery": {
       "artifact": "target/dev/contract_AcceptDelivery.contract_class.json",
       "abi": "target/building-modules/AcceptDelivery.json",
-      "artifactSha256": "6f8d6ad661af8f1512ef356618ffb512003490806cf5e2992b5c5408e0cd2f49",
-      "classHash": "0x490f1d27f3b7f972b30b594d2028f88d0c30cff239a3a272da8389ae89ae6a8"
+      "artifactSha256": "f318558a72d24b9af34105945a690d35cd7fad455b39a2462891cfdc91777d22",
+      "classHash": "0x66b2743a303ad4e770d9d5d03c16492e56fa576b329b1d8602bbc2a6f442c39"
     },
     "DumpDelivery": {
       "artifact": "target/dev/contract_DumpDelivery.contract_class.json",
       "abi": "target/building-modules/DumpDelivery.json",
-      "artifactSha256": "5d869152ea4a7a7379c7d160894c4bf6317c9fe615d3483d0ad0f9820039706d",
-      "classHash": "0x1846115f4e7373b4fc59cca224bac46c0b570f3c6fde06b386039fdee2fb509"
+      "artifactSha256": "bc16b36fe0bc61c1fa65fe7ad6fb19db56edfe83b7ab40910f3f8296e891b153",
+      "classHash": "0x3302b0d8f2006f61c0076618b7254c5355ff2dfecac998bec594793500bd85f"
     },
     "CancelDelivery": {
       "artifact": "target/dev/contract_CancelDelivery.contract_class.json",
       "abi": "target/building-modules/CancelDelivery.json",
-      "artifactSha256": "d5229152b4f259ac7ad9286ba7368a039a3f9bd749c36be1cc08bccb374e0ee4",
-      "classHash": "0x809e08f261e8d4bde322290d0323a2d4e8c8701526b604b133366523b135b5"
+      "artifactSha256": "b2432f1537ac95264d7bd8bd33d284575337e02ca9f740723a8bc27f421cfdb9",
+      "classHash": "0x50f62751228d2f34e90488e70eddc4d1017e3fadc4ed0c0cdc5044d2791cf9"
     },
     "PackageDelivery": {
       "artifact": "target/dev/contract_PackageDelivery.contract_class.json",
       "abi": "target/building-modules/PackageDelivery.json",
-      "artifactSha256": "f2e68c9005434d29003c998edd72d19fcfb68a7f5b5d7e2e8c5abb2ab689ef90",
-      "classHash": "0x2d39bc9584161ea5d3c839476755131dc0e534ebb4f7bf0dc026e366b237013"
+      "artifactSha256": "3d1b9abbf1fe607b7a589ad9e2fc83a2639cc8af969ffcbbfa2a63c786a51362",
+      "classHash": "0x630df220e2dbe981ed3cbf28b56e3544681162bf0f6f95f7620002dd74f5ab2"
     },
     "ReceiveDelivery": {
       "artifact": "target/dev/contract_ReceiveDelivery.contract_class.json",
       "abi": "target/building-modules/ReceiveDelivery.json",
-      "artifactSha256": "4d5127e0e9841c0b5254fcc486491f336b51844762a274917005ace5f7855952",
-      "classHash": "0x2a66421012cbf6436855e12f7f71a8933677a8f9d70280b3bf1566834f734d2"
+      "artifactSha256": "736b7b48fc9eefc4acac95307b03cd58a4d89fe5c176f06a5c4421b2613edb7d",
+      "classHash": "0x5f4ff8dba114c2b3f754f2741eaf6c0ddceaad64705e6153f6dc7e0949c6ec5"
     },
     "SendDelivery": {
       "artifact": "target/dev/contract_SendDelivery.contract_class.json",
       "abi": "target/building-modules/SendDelivery.json",
-      "artifactSha256": "5b9b7192a0dd931bfdd8dc858b9aa72ed86c65d52bdeb67b409120d165d03fee",
-      "classHash": "0x708d292648aebb445f4656c13c407a2b0824c1f8801c3ac548b27826b4e159b"
+      "artifactSha256": "f8385ff8714f14340e265c1d54b413e04bf2e0e75111e1fd811e2aae11af859e",
+      "classHash": "0x390670b927bcdf58ebaa0ac7b08dd93ac48df744096a15282daff07330837e4"
     },
     "SampleDepositStart": {
       "artifact": "target/dev/contract_SampleDepositStart.contract_class.json",
       "abi": "target/building-modules/SampleDepositStart.json",
-      "artifactSha256": "b4b2e0bf68103ec4fe229679a7c7daad23f0a1e612c20b962fc38c658631c869",
-      "classHash": "0x6e255d7db0d1e13ec5e2b9f31b22e1f1a63736f0ada2852f2cccc941f3edb04"
+      "artifactSha256": "33eedde188790de2039dfdf4c85c72eac8a4c706b7860f9902090f0111de6c75",
+      "classHash": "0x25e72d8bf2af92d4f4ea1e7cd5f8da7e249178d2c6320b2addaf0f40cd53ba5"
     },
     "SampleDepositImprove": {
       "artifact": "target/dev/contract_SampleDepositImprove.contract_class.json",
       "abi": "target/building-modules/SampleDepositImprove.json",
-      "artifactSha256": "d5f390121cc3f00a9b9ff700746b903cf820291797597e108c108eb8812379c3",
-      "classHash": "0x601861d5bb7c1d664dc87ec2c985c93210ee324064c803e9a86b44f79cfdcd8"
+      "artifactSha256": "c0fb882bd291c9b811f7e2a7bb80367d3841d81bba7e29f41b3e8f90f2ada882",
+      "classHash": "0x46d3a9a1a457f871a46e446b1fbb3d516c8b8ba9c37546bcc5a1718d55e1cea"
     },
     "SampleDepositFinish": {
       "artifact": "target/dev/contract_SampleDepositFinish.contract_class.json",
       "abi": "target/building-modules/SampleDepositFinish.json",
-      "artifactSha256": "6227c8dd811588ac80fddec42a7eefc944af7e2804d3ae499cbc7c41dbc4dbe1",
-      "classHash": "0x2a330a7128fcdd2e2786ab5a4e63ca88780f2a3b12d9c231bf3bdbc0a53781f"
+      "artifactSha256": "d779296149a549033b507a5d7e772738d86f10d739f76ed68fd9a448af8b7c2a",
+      "classHash": "0x3f69f426eae24c934586aab135b54bce9e2687e902b35062ec592bebfee77a0"
     },
     "ListDepositForSale": {
       "artifact": "target/dev/contract_ListDepositForSale.contract_class.json",
       "abi": "target/building-modules/ListDepositForSale.json",
-      "artifactSha256": "881e6c553adb5ef62ad9131f8aaca35787d4e32ee6c244e26d929d5c4205a6c3",
-      "classHash": "0x63c0b2950012cd70d3936547c013fbc96b5d125dcc7ab73dca8d5d5bfcb3a70"
+      "artifactSha256": "9dfa315ab4d1fd4136eaf926cc18935d9772db01d4e1a737749f5c84ff2f2c0e",
+      "classHash": "0x959ecbeb1226ed3e742b5acf615e7dc97622a83ec306ee270787fbdaa2edd3"
     },
     "PurchaseDeposit": {
       "artifact": "target/dev/contract_PurchaseDeposit.contract_class.json",
       "abi": "target/building-modules/PurchaseDeposit.json",
-      "artifactSha256": "f1d558b2cad9e5623de7ec1015e99168490d61d8c5cc742c2f33e2914b1db47b",
-      "classHash": "0x70272de36560372a1a6b4aadbf57989b190d36c35142c756707cfd064436b10"
+      "artifactSha256": "b0bbf85a575caab63b7f9204162dc1a6ced476aeb0b55a1807e35c61ccaf1977",
+      "classHash": "0x2cd71b2d0611cd1617ca85629831c280fae6662f89a5394099f7e6178b9f2d1"
     },
     "UnlistDepositForSale": {
       "artifact": "target/dev/contract_UnlistDepositForSale.contract_class.json",
       "abi": "target/building-modules/UnlistDepositForSale.json",
-      "artifactSha256": "1ca87bf52981bff6d9adb6041c4c81b093717c805007e89aac4ff4577a7e48f2",
-      "classHash": "0x23ebbade82846e0217a30200dc67a87721ce2637296950a7fe37807e03cae11"
+      "artifactSha256": "f47dd8f25ddae8ff88bc3ceba1fdbfaba4e7d9f5aabf6e4646fd3f2dd2b41d65",
+      "classHash": "0x6ce253986411d54f2a3dab17a30826ac30574ecddddd54a68b54c360eb0b9ec"
     },
     "ActivateEmergency": {
       "artifact": "target/dev/contract_ActivateEmergency.contract_class.json",
       "abi": "target/building-modules/ActivateEmergency.json",
-      "artifactSha256": "bd5ec51cd3babb0047231a853680691df06ed76aed46bee815cbf678af99ef5a",
-      "classHash": "0x4a1ca9b64b6bc3465edbbdb581b9d3d09c52df0f8a530e0e7a1e940c4465ba9"
+      "artifactSha256": "3c25807650b35b3c399d759ee2159013f55d59810d16a3e013a418c4afaf9b31",
+      "classHash": "0x4e1269a5808441288b394de31d01ca97e477623599426b75562f643271aacfe"
     },
     "CollectEmergencyPropellant": {
       "artifact": "target/dev/contract_CollectEmergencyPropellant.contract_class.json",
       "abi": "target/building-modules/CollectEmergencyPropellant.json",
-      "artifactSha256": "ef11793a45154ef1416ef71164c57958d1ea2c9ef0ad8fd679c43aacd2d727b5",
-      "classHash": "0x69325f9c81a574ce3dcbc593c9da2d46a6c4b7373a5d5aaa7140a677101ef3"
+      "artifactSha256": "668c4bec58afdfca9160aa96e4e1b6ce44cee35820e7a614af6cf9daafd01070",
+      "classHash": "0x3d6b7baf54fa035422c1716ef46053b98ac80300fa29f1e40f0a495cdacf8c0"
     },
     "DeactivateEmergency": {
       "artifact": "target/dev/contract_DeactivateEmergency.contract_class.json",
       "abi": "target/building-modules/DeactivateEmergency.json",
-      "artifactSha256": "4b18fbb39e359a13e03d96268aa6a20b8d5fbcbb1e38d71d0ee288642c03776f",
-      "classHash": "0x3ab3fa73aad7eda30d7ec0f70f5a13e3cfa13d5853102c2359ff68823fa0df2"
+      "artifactSha256": "e1913dfc75bb5d9efae66eb55058b60d9f9f43fa14e5d8e6469b63a70deafc64",
+      "classHash": "0x25e92746f62aba2828fc875fb77f12ced2ba31a6a93d3bb8428b732dfe6e26a"
     },
     "CreateSellOrder": {
       "artifact": "target/dev/contract_CreateSellOrder.contract_class.json",
       "abi": "target/building-modules/CreateSellOrder.json",
-      "artifactSha256": "a7fbfb0b57114c8f564567856cdb914e2ea300cc1f8ab4e68b8a12eea43b07ba",
-      "classHash": "0x6a0c555e0a7382505c7bb1e4c3253add5edfaeeb9ede45a1d9fea922911f1b4"
+      "artifactSha256": "f622e83332a6fb03379a1c3fa17df68a7c3f3b1695bd67c4a169f5a91f75c085",
+      "classHash": "0x2324054e54f3665b329d46c4692219116d4597182b3c874ba56e2928f117dd1"
     },
     "FillSellOrder": {
       "artifact": "target/dev/contract_FillSellOrder.contract_class.json",
       "abi": "target/building-modules/FillSellOrder.json",
-      "artifactSha256": "3378da47cc53957f5e4bd0c7df0aecf9bcbc83dee65a95594747dcc063580652",
-      "classHash": "0x6fb33e074c9fc35f6dcdbbda82327bb8282feb0969d170aa1c8b831cee173b0"
+      "artifactSha256": "44819b9c5c65c8c202e4250e9267bbf7f6659f0d6c89ce37e92bdce43f0c7a6f",
+      "classHash": "0x4f6f1b96b62c52547746ee48290f8450ba054347815c47ca4c7d97635b6d67f"
     },
     "CancelSellOrder": {
       "artifact": "target/dev/contract_CancelSellOrder.contract_class.json",
       "abi": "target/building-modules/CancelSellOrder.json",
-      "artifactSha256": "988304847ce654bf357c3bb91f82393c3083ea253ac49b30558d202fc968fb59",
-      "classHash": "0x5744e6469e80e99a6e56c6a5ddc42382adcf9a8ca1279b06aed47b1b91ef1fd"
+      "artifactSha256": "3270b43f3c224ff4402189ae7f2bfe1fa7a55656d9f9a24b81e15ccf90daedc8",
+      "classHash": "0x7fd3272eb24a4ee8affa1bc322f50ebe7fe916e1ec7d0ddf41d7bbdafac05f9"
     },
     "CreateBuyOrder": {
       "artifact": "target/dev/contract_CreateBuyOrder.contract_class.json",
       "abi": "target/building-modules/CreateBuyOrder.json",
-      "artifactSha256": "2d1e6abc9f331a431c0acea814b9a3a68f40c6c960ebe36559c69fc68d7e94e7",
-      "classHash": "0x2330072d08e6a3b6021e12d163684bb023896ca700d7edca83a3f2582dd77e7"
+      "artifactSha256": "b47257b5951832399c41ccb2ab156e1cad4162c21782dc71c81879a3cc5996e3",
+      "classHash": "0x46475c4c9e04430b85c103c4d300cfec90a59e46ee19cacce4981cd408e5186"
     },
     "FillBuyOrder": {
       "artifact": "target/dev/contract_FillBuyOrder.contract_class.json",
       "abi": "target/building-modules/FillBuyOrder.json",
-      "artifactSha256": "0c56c845f77fb88f16e4123a31a1194c7991922743a680212a1ebd6c98052298",
-      "classHash": "0x729006dc3c715f3673074a64ce6d830763d3c90fec119c8973391f196aa77df"
+      "artifactSha256": "242c17da5ef611d64843ac7d6b8b6795e3b2eac415516ceb6f9c1e68b0004984",
+      "classHash": "0x2ee915d2704bbc68699bb50b61d918f50b51b574b6c50541fd739c64304f611"
     },
     "AssignContractPolicy": {
       "artifact": "target/dev/contract_AssignContractPolicy.contract_class.json",
       "abi": "target/building-modules/AssignContractPolicy.json",
-      "artifactSha256": "c7433fe5456d720a123a3eb01353b9bc8a8f529488f68e5be084b78ba45284bd",
-      "classHash": "0x7c2f7bb0f8fe8c2e3d13444524ba6836d0c7bb0c00d9000be12fe10903c5710"
+      "artifactSha256": "6ed1a8e0601347b7c93593df7a5816e9e3911688e41b15ec42edc4a3bdb320a3",
+      "classHash": "0x61cdd7c3001f9ec393e55f079e4c4478a2c11eb5a4cb56eb915f35394d1cdaf"
     },
     "AssignPrepaidMerklePolicy": {
       "artifact": "target/dev/contract_AssignPrepaidMerklePolicy.contract_class.json",
       "abi": "target/building-modules/AssignPrepaidMerklePolicy.json",
-      "artifactSha256": "29a9a8c29e8a5bdaa6b9bd7680bdf1943e235ae44189188d604dbbbfc5e6c7bd",
-      "classHash": "0x3bfc6794aa3541a4597f80aabbdd1ce26f6073924da83823540fc22dff90d06"
+      "artifactSha256": "6045cc4e28a3859559a9c97ef78a5d84119be42d58bb0592e14c53eda095e03e",
+      "classHash": "0x60002552447f3638016f2429609eed39079c4671057ea92ffd01201ca1e79d2"
     },
     "AssignPrepaidPolicy": {
       "artifact": "target/dev/contract_AssignPrepaidPolicy.contract_class.json",
       "abi": "target/building-modules/AssignPrepaidPolicy.json",
-      "artifactSha256": "c9d56378634a16e614460507a216976afc10b9783dd1251f5c7d305e617ab531",
-      "classHash": "0x12ee71be24630d5054e062c54e22da6e5aa7b87619717ccc88b01de8308fa9e"
+      "artifactSha256": "e369ef33b7809c6835daa69f682af0482dc5d13fdf633003cc8005f3f2694150",
+      "classHash": "0x7cba243fee6d4ae1783deb8afa06066bcd17286d85718b2dfe935a2b287f12c"
     },
     "AssignPublicPolicy": {
       "artifact": "target/dev/contract_AssignPublicPolicy.contract_class.json",
       "abi": "target/building-modules/AssignPublicPolicy.json",
-      "artifactSha256": "f04c5df4281810b875abf56e8d46a0762912fe1148f367528e0c83c7f5ba7102",
-      "classHash": "0x18bc4f730753a3bb7ea27e23c7b342e25e2209f19bae1179f4a8fa2ecc1b0ea"
+      "artifactSha256": "df9597b882b32dde5e559b89716fee181d8bd2a83cfcc39e609b48c698b06ae5",
+      "classHash": "0x443e76b07554a26d9051fdd68f5822071e1473bc85f16cea43aae6e65f24cc7"
     },
     "RemoveContractPolicy": {
       "artifact": "target/dev/contract_RemoveContractPolicy.contract_class.json",
       "abi": "target/building-modules/RemoveContractPolicy.json",
-      "artifactSha256": "567e4880096b15678d70d031dcce4beb1e03beb96c2278cef2f46ac2d29f6a5d",
-      "classHash": "0x10f8eb985efdccf0b688b1742dac3f945799c7dcd983139fc6d6635e3afdaa4"
+      "artifactSha256": "961013688029414747a1bdec537b5abef515e4442a7fb0ba99d581b350affdf9",
+      "classHash": "0x636f52281d5d6b71aca46273ac4d87d2677c4a609bb5d654857dc3b5ef5d796"
     },
     "RemovePrepaidPolicy": {
       "artifact": "target/dev/contract_RemovePrepaidPolicy.contract_class.json",
       "abi": "target/building-modules/RemovePrepaidPolicy.json",
-      "artifactSha256": "c455c3bf6c3f370c9e7971a6f35d1622a951a848b3ad00774a0a90af97feac32",
-      "classHash": "0x75bc00ecb76ff343abb4c0de6b5025b72c54ddccdd12e5d918e0bc33c42af4"
+      "artifactSha256": "600a8b8425202e2a8bbf2b7147e372e6791b3773d19f07e464b1a1bbbb4ea468",
+      "classHash": "0x7ed5009db96b0d96c355f8b870728cc7e5c3eb804332000b73f5be605fb649e"
     },
     "RemovePrepaidMerklePolicy": {
       "artifact": "target/dev/contract_RemovePrepaidMerklePolicy.contract_class.json",
       "abi": "target/building-modules/RemovePrepaidMerklePolicy.json",
-      "artifactSha256": "422f78a018fd71abfe6159fb3d9616927d1c0c4a0de780acd4df8f65be2b5572",
-      "classHash": "0x3b571e8e0605d6919bff2d65fe57f09fce75078666730e80041a5165e265c3c"
+      "artifactSha256": "dbc95c254a397a11cf8e940559b12fd72df85ff9d93fb95669a7fb517ac0d446",
+      "classHash": "0x7886edf225ee0e356c9fa127c1a404a2d5009e7db90d833434ab87acd6c2ef"
     },
     "RemovePublicPolicy": {
       "artifact": "target/dev/contract_RemovePublicPolicy.contract_class.json",
       "abi": "target/building-modules/RemovePublicPolicy.json",
-      "artifactSha256": "786ae8a6a7c1ea90d042bb5ab27d2ced464a2c5b12fd4f795b6291cefd47c543",
-      "classHash": "0x29160846c5e68e34ce7ec93048fd9f3a1a2a660dfbcf6b6146047a814945fc"
+      "artifactSha256": "826690658621dc6c5eb6c32f3e97032df875bd2fcf6166035853d4677a781764",
+      "classHash": "0x131622db727ee9c7e206d7667fbb52f7d7a312efc7c3bc16d64b556e24ab05b"
     },
     "AssembleShipFinish": {
       "artifact": "target/dev/contract_AssembleShipFinish.contract_class.json",
       "abi": "target/building-modules/AssembleShipFinish.json",
-      "artifactSha256": "506d6fdba7ff137e7fa72d16a570b472c6b04068da9315ab5df657cd945fd613",
-      "classHash": "0x33a8571cc0c507aaef329273e05083884a63e8cc14c97ea33a4c243398cdc84"
+      "artifactSha256": "bb17717d22759ba38eedf35db05f0998a0f5db16847d4a6e68acf5b582631c37",
+      "classHash": "0x362fa11fb6af869aafc9c2c35b46d205066f998e4c39b3aebaaaae006327f61"
     },
     "AssembleShipStart": {
       "artifact": "target/dev/contract_AssembleShipStart.contract_class.json",
       "abi": "target/building-modules/AssembleShipStart.json",
-      "artifactSha256": "42f0df7fa7948017a9a28ce3274a4657d31daed79decd30a0f3474d66ac20c63",
-      "classHash": "0x793638fe57349205a0e33769a818f5fd182bc45846eed746d3b905774ad0321"
+      "artifactSha256": "525f3adda47090199350207d289a86e30c08e8df5ddd1cb12c62d4fc13a3f6eb",
+      "classHash": "0x6040522c53939d96f80a6994743cde97c5bbf7f728c0ef53f720e3e73838b13"
     },
     "ExtractResourceFinish": {
       "artifact": "target/dev/contract_ExtractResourceFinish.contract_class.json",
       "abi": "target/building-modules/ExtractResourceFinish.json",
-      "artifactSha256": "f09f693f1dbdfe948d180a414d5df03993cbc98939d20715be085dd1429cfd50",
-      "classHash": "0x5cc9dd9a66d9f54fdec8009cdfd09c5f284bf8f1f7ec93ad78eb74406978265"
+      "artifactSha256": "c256ea82162fb4b198a6852b38a819181c68b709c4dc9e1507539b20f32cf19f",
+      "classHash": "0x37ae780e27877854a16463886d62d3a522499734a92a76b03bbc44655fb222f"
     },
     "ExtractResourceStart": {
       "artifact": "target/dev/contract_ExtractResourceStart.contract_class.json",
       "abi": "target/building-modules/ExtractResourceStart.json",
-      "artifactSha256": "42381edc6d363edfa452b898ef908bfe7d78bfa599d6ae595c28c28388588e4a",
-      "classHash": "0xc8615c65b29e07eab8fd4da4b5a5367b12ea24393951619372e4d956eb3da7"
+      "artifactSha256": "519c1085e65e02bcc3464d968af49eeb008ffc9cbc2790c3f0123d8bc08b9205",
+      "classHash": "0x36981c93f9fe7065ed212c8932ce153e2711e770a4fb7d3d2e62e2171df647"
     },
     "ProcessProductsFinish": {
       "artifact": "target/dev/contract_ProcessProductsFinish.contract_class.json",
       "abi": "target/building-modules/ProcessProductsFinish.json",
-      "artifactSha256": "ad8eef3ee7449f0e930f10cd273b4f8d72c949090b13017d67144d551843fcb4",
-      "classHash": "0x47afc8f643208b744ff20615c24a99479300e960850bd77950e4e8db6c9385"
+      "artifactSha256": "7a6d7da0c7093882a39022ea7a5cc09cca795effa7f6cae309d57953b4720a72",
+      "classHash": "0x6fb15f38c0ebf2cf106d4fef28c3e10bdce8e46c67d10732eabee60dbcbfc24"
     },
     "ProcessProductsStart": {
       "artifact": "target/dev/contract_ProcessProductsStart.contract_class.json",
       "abi": "target/building-modules/ProcessProductsStart.json",
-      "artifactSha256": "9481ad012b57645c6d9bd2b736d4cbedaf64325f5b74050d18af72aa6d129c22",
-      "classHash": "0x5c7d1e668c12e6794cb89fd442f0fb127b1ee87b0b56a09e7edfb49acf0611d"
+      "artifactSha256": "f4b1fc7d12c4e80264f95924563d0e1060ff6600f693ab5974a9d33414dd328c",
+      "classHash": "0x6aa3b6f4ff86bedeb8f2adfa5b7b6740896dfa4dd37c844d366cc1bd34834bc"
     },
     "ResolveRandomEvent": {
       "artifact": "target/dev/contract_ResolveRandomEvent.contract_class.json",
       "abi": "target/building-modules/ResolveRandomEvent.json",
-      "artifactSha256": "294bdcb76bd4f297951d275aa21447a107207e85abe0d63d69cf1140882ce6b6",
-      "classHash": "0x21dc3c5b4b35e0936e386eab474eab90597a273e358f60a0e68455dcca9c925"
+      "artifactSha256": "b92b699261864dee6d4e5f57744ab13132d553b911964da5d573509ffb273698",
+      "classHash": "0x33012743657847c2e1883ae97a920f568cd6d782de58e1c0dcf0ddb90816b68"
     },
     "CheckForRandomEvent": {
       "artifact": "target/dev/contract_CheckForRandomEvent.contract_class.json",
       "abi": "target/building-modules/CheckForRandomEvent.json",
-      "artifactSha256": "a9430120c6de53bd27c5fa6a6902b96a379ff0922eacd653482c4e9677ab6c62",
-      "classHash": "0x6562c0138c52580a239b487f1b3ab363a30a6ae27dbb910ac0b821ede34e67d"
+      "artifactSha256": "8678a9929111fb9f99f194cf00cc2c6e673f5c665e8b699bbf337215d6e6528e",
+      "classHash": "0x3fae303e5764e86dd833fd137a66f28c3df85b800fbcef72f28075f0576684f"
     },
     "ClaimArrivalReward": {
       "artifact": "target/dev/contract_ClaimArrivalReward.contract_class.json",
       "abi": "target/building-modules/ClaimArrivalReward.json",
-      "artifactSha256": "930ffe8ff2d8a7a48116581f58c14d7f99f65c7933677036fba99e328fab4536",
-      "classHash": "0x5a75d1794105d3800265425e6267df9278c985f5aaa941b4a9de0321d0a54ad"
+      "artifactSha256": "fc1879375e3b9acacf3e18a40fac4c149ef5de6133f5f0a1314a7935f586f3bb",
+      "classHash": "0x530f07cd62c2a3d274659a050816233c5400ba8a0454ad0d55ea2791cc0a3d1"
     },
     "ClaimPrepareForLaunchReward": {
       "artifact": "target/dev/contract_ClaimPrepareForLaunchReward.contract_class.json",
       "abi": "target/building-modules/ClaimPrepareForLaunchReward.json",
-      "artifactSha256": "ff6ca144f3424f2ba63abc0a4717c6458ad04dfa43de9474a1b9eaa384596bfd",
-      "classHash": "0x3b8708cb15848fbcf8013d04bf3e9b55ec87fb848d496d56cf2b272ae30bd96"
+      "artifactSha256": "42f6c86de05971d4adce1219947f6fa3621247279fbad2546e709bffd9bbc21b",
+      "classHash": "0x278f6c4024cadf7d04712cbd589dd7adad27bbd24c183d38a7c292f91588d14"
     },
     "ClaimTestnetSway": {
       "artifact": "target/dev/contract_ClaimTestnetSway.contract_class.json",
       "abi": "target/building-modules/ClaimTestnetSway.json",
-      "artifactSha256": "a833fe1a785cf5adf2b8696027daf917a55cfd2da48b56a8eb868866b0ce2e7c",
-      "classHash": "0x4dba361d956a50a8730dba1643d3c538edae9200e69c08c4477cc8552145739"
+      "artifactSha256": "6ebe6467bc811bc212b613aa22318e12873189edb1170e99b0f36534f2b1e7f1",
+      "classHash": "0x721876883f7fa23f9c4383671cd2e5438bc3555a62679c791fd9d684a918b9e"
     },
     "GrantAdalians": {
       "artifact": "target/dev/contract_GrantAdalians.contract_class.json",
       "abi": "target/building-modules/GrantAdalians.json",
-      "artifactSha256": "ec134e9581f9ee373e6e6a8715f630f7d73b2fb19f8933a41941fa130b74b140",
-      "classHash": "0xb7858569743714dc6b653f3eb4e6947ecba17ab0dc4df223c7ac5995199f97"
+      "artifactSha256": "06ef81e6760246f4b945e064d40e65713bac5e689ca5aff4d87a0686d84137f9",
+      "classHash": "0x5821211c75d7934cb14c89eed0054c1cf88f30d1b37d25694769bf7cd490ef2"
     },
     "GrantOffchainCrewmate": {
       "artifact": "target/dev/contract_GrantOffchainCrewmate.contract_class.json",
       "abi": "target/building-modules/GrantOffchainCrewmate.json",
-      "artifactSha256": "5876171b0d40a8e4df514ac4db39cbfdffefa9eaf651701d7039b4018fe57c84",
-      "classHash": "0x4882e3ecd2203d5f21ce45ca6ce7dd31c89d6fc1b77a43b7914ab9b260238bd"
+      "artifactSha256": "9ebce02950b339908ab3bebfb9ffb44e8e1d9e374e6a8dc7e4f71fc6e616cee2",
+      "classHash": "0x50fb6c68552488d8f7780232994ed9f1ac877e62911fe41042191b6d3775409"
     },
     "GrantOffchainStarterPack": {
       "artifact": "target/dev/contract_GrantOffchainStarterPack.contract_class.json",
       "abi": "target/building-modules/GrantOffchainStarterPack.json",
-      "artifactSha256": "6b1d26cb3b8f08c91c1486b9136d291cbb792d7b0e286e33118ca177554cd41b",
-      "classHash": "0x10a782c826350865c573d57a149fbc25472e467805419cf2b29993f4a6bf431"
+      "artifactSha256": "6abba89c11b96f4426ea7780bb07e5008dd0b6418712e792718174817110ddf3",
+      "classHash": "0x60299c008fcef55eef881e17c5d32b1c9f7e80a070e0fe239279d3f83e133ba"
     },
     "GrantStarterPack": {
       "artifact": "target/dev/contract_GrantStarterPack.contract_class.json",
       "abi": "target/building-modules/GrantStarterPack.json",
-      "artifactSha256": "dd15db114eda168b2e35fd076dec785003f8e63efc9ed325f3fe1404c17801e7",
-      "classHash": "0x5fb77b339dff62a5e0b1c80c1fa56043afff8ec11f74ae2b9c41029cb5c99f3"
+      "artifactSha256": "4fe2e31acdee9f7da6ef9a095eddbfc4715df6245e51e9edcacb55a602153dd5",
+      "classHash": "0x42ebbd5f911db060cd212aff696e5119abd9f40e3e4a8da4e7435b4a3d287ac"
     },
     "PurchaseAdalian": {
       "artifact": "target/dev/contract_PurchaseAdalian.contract_class.json",
       "abi": "target/building-modules/PurchaseAdalian.json",
-      "artifactSha256": "26143fd546267fb68403a240d6888eae2383d3fc560784cc30bd52d179d63eb3",
-      "classHash": "0x22a97042f26885f0bd1f610f085e5af1705c78e6d3604da0b51db339305c67f"
+      "artifactSha256": "8e8d02cd68524b24bbe0da4bafb3acf5d396657927626c0874f5578478c40b75",
+      "classHash": "0x5a6e3d1fe4f97db8a9ad4be3989e49395ee61136ec657efd3982612c70c2484"
     },
     "PurchaseAsteroid": {
       "artifact": "target/dev/contract_PurchaseAsteroid.contract_class.json",
       "abi": "target/building-modules/PurchaseAsteroid.json",
-      "artifactSha256": "571f9ee380c387f97fe8f24c89585de8e0746d3d7ccac2e45062629fe8d70645",
-      "classHash": "0x4c51657add9804187d2e4aa1e400a7cb165285479845cff78e8e04e096a280f"
+      "artifactSha256": "a5e7e2d5ad77812ea5e38062894aa8b1a7f9f42b1a00a7e7deb6d3ac41476d73",
+      "classHash": "0x2ceb49b4c5c1527f4288bd59fb636bcdf43a8cff99e8fa676a917c807e570f8"
     },
     "ScanResourcesFinish": {
       "artifact": "target/dev/contract_ScanResourcesFinish.contract_class.json",
       "abi": "target/building-modules/ScanResourcesFinish.json",
-      "artifactSha256": "73a943daae2b7abd04282117cc4839662a7237691b87d9fb22160efa54f7f0a0",
-      "classHash": "0x34ee53d00f5d9c238ee580fe7d8203d0803521149ed1a71ec5b298692a81bf3"
+      "artifactSha256": "c8d69a96bcf32cb59942d96cccabcccf5d18fa4e76692917aa1efaf0a617e538",
+      "classHash": "0x71f1a5a3181ca73175566fcb4f151a97a14ac7fc35f643051477b71e21d4704"
     },
     "ScanResourcesStart": {
       "artifact": "target/dev/contract_ScanResourcesStart.contract_class.json",
       "abi": "target/building-modules/ScanResourcesStart.json",
-      "artifactSha256": "b3c5140ec1041e00b43333433520f202f4ef9f50c72ecd08fb5e2fe8ca5bea1d",
-      "classHash": "0x463f84c960dfce7da89f3717b916c15f45d80bcffe481d14692500f4bdaeef"
+      "artifactSha256": "f9358f26a836a3c72d5eb974669a2903ea8c567b79c95edd1900b30186712751",
+      "classHash": "0x6c2d7149817d297fc91b4f15679f8586caacac528d961509b5033315427d276"
     },
     "ScanSurfaceFinish": {
       "artifact": "target/dev/contract_ScanSurfaceFinish.contract_class.json",
       "abi": "target/building-modules/ScanSurfaceFinish.json",
-      "artifactSha256": "180154f43f21973a556f6a3bef91a7a4eb0ba8cfea7fe01ba74b38b437bf2e94",
-      "classHash": "0x527b9cc7d21295cb64dea1b8d20ffec6947036673f0968db4d34cab07854297"
+      "artifactSha256": "5ac00a612b68d0b866e187316f237f2bbdc120e49137ee58077822fc8a51e046",
+      "classHash": "0x596298374aa665b15962366a3f10f815e3eba7cb4e6906b473cd50236c5d585"
     },
     "ScanSurfaceStart": {
       "artifact": "target/dev/contract_ScanSurfaceStart.contract_class.json",
       "abi": "target/building-modules/ScanSurfaceStart.json",
-      "artifactSha256": "dc4fc7f42ff71f5d75c7f8e7fbecfbc8f423fe9b22f6e050620a454b624cd3c2",
-      "classHash": "0x44137f84e1f20484cf684a9033850eb0afa4f3cae4519a5ac792678384cfb91"
+      "artifactSha256": "9f40914982ec6f6920ce16e35ffbcc3c6273a9c70088e3a98fa2cdc87f8e6e79",
+      "classHash": "0xce7fcd0dda0f28cbf353682c56df676f13ebec1cba5fc9025002bf4641ec24"
     },
     "InitializeAsteroid": {
       "artifact": "target/dev/contract_InitializeAsteroid.contract_class.json",
       "abi": "target/building-modules/InitializeAsteroid.json",
-      "artifactSha256": "a2c811b56e83992d71df7344c7ec0fc89c257efe0aae9dd0c0f71857daf2983c",
-      "classHash": "0x79043fe6839ad97be7feb8989c92516a744d0e322c48875582583a7ee9d9ccb"
+      "artifactSha256": "0e25b94a74d83ca1e4b642ddef8a4c6cd52881211887cf1397afebab4b801959",
+      "classHash": "0x5a77dd6629a6c003ef12dfb2cae832414235009d93116ea7a4be02a2738516c"
     },
     "SeedAsteroids": {
       "artifact": "target/dev/contract_SeedAsteroids.contract_class.json",
       "abi": "target/building-modules/SeedAsteroids.json",
-      "artifactSha256": "9937da09665ce0f127dabb7aa0ebe2e58a2e31fbf89363af400abb20672d7c72",
-      "classHash": "0x1bcd828d9c0d8a0003b0a4ad74a3292ec2038011918c1518c58ef86552e1e9f"
+      "artifactSha256": "f2a747e5774203831a1bff37e6f58d6ace06610aa1bfc90a18ce88e76847e71e",
+      "classHash": "0x3f0f3464032a0e3f18494c33a6a0e45e6d5725c624106b0258c7df7b9e30e32"
     },
     "SeedCrewmates": {
       "artifact": "target/dev/contract_SeedCrewmates.contract_class.json",
       "abi": "target/building-modules/SeedCrewmates.json",
-      "artifactSha256": "f3b74a2907b3fe1e8e6ae52601c4c8ecb35947ba938bff4d397a0449fad6d8b2",
-      "classHash": "0x5ad1b820d0673210256e082543bcfff29dc17fcbfd5a3481eea4e2b1e7e094a"
+      "artifactSha256": "12312cd1784bcba6145cbd29af20de6b93ab240747613820af2bb1fe8b610cc1",
+      "classHash": "0x4340262686db7196be1c17805c4efcc40f27307de9f9d2ae4f93e83cb4073bd"
     },
     "SeedColony": {
       "artifact": "target/dev/contract_SeedColony.contract_class.json",
       "abi": "target/building-modules/SeedColony.json",
-      "artifactSha256": "919d009998c80734ea0ac731a86127f7e8a07042e4fed8d6c9fa2e444335ec3c",
-      "classHash": "0x6123e3dca9589d50f57c4bfe6e223e44f936a441de5f1b63fd79dc69491fad1"
+      "artifactSha256": "e44c242b4144629defd3c3ed00707231f701b4059a9e2ba72604eb625f38c9bd",
+      "classHash": "0x273927b56a656741dd9fdb344daa91ad77f498cbc33adf1b6226d1d7f48e72"
     },
     "SeedHabitat": {
       "artifact": "target/dev/contract_SeedHabitat.contract_class.json",
       "abi": "target/building-modules/SeedHabitat.json",
-      "artifactSha256": "1fb86eedaed3a84fc38ab848d8b1691dfed95c89f8fc2291890eb8aff5b6bb25",
-      "classHash": "0x5bd409ce86ec6ce6f0a66011a2e5e35ab15691cf81c2433b1b02a68ba4c5f58"
+      "artifactSha256": "b1788d653f600cc634a31df8e9f9d871b868a6d6965641efc8586f22f80d5965",
+      "classHash": "0x49fd79fe19df30e3936d53e2f8a179def7df3774f2fac660a047f9fc546c1ad"
     },
     "SeedOrders": {
       "artifact": "target/dev/contract_SeedOrders.contract_class.json",
       "abi": "target/building-modules/SeedOrders.json",
-      "artifactSha256": "3e07712048adaf4c5533a4db9ec53a0cb8fd13d931c9891c76cc555aa8252c7c",
-      "classHash": "0x5748a319b97ccaad862c5b4a976f90184e0c50755d3acc32a7559563fc79cc2"
+      "artifactSha256": "8ed8e8cdeaccdf699ec78c436e51f09d6ab1c3b189c3c8633c67d9307b643acf",
+      "classHash": "0xe43eb46a7c0e0a404ec88e11d2fdb2865bbe270d651c4140bddbc022a42ff7"
     },
     "DockShip": {
       "artifact": "target/dev/contract_DockShip.contract_class.json",
       "abi": "target/building-modules/DockShip.json",
-      "artifactSha256": "63b6a744b05fc4e6ca503f9f1eda0c2b33fad92ebe9651c29e761054783073a9",
-      "classHash": "0x1fe51738699f46337e72944698ce9034dbc8b911b5081592d1889f508779640"
+      "artifactSha256": "2bec1f6005eaa8972b7fe81d63709826f7d7a8004a826db80e05bd8ea5521a36",
+      "classHash": "0x6521855bb9b95f23e35b565aed73768197783d12f5f4eb8e430ce2e7b18479"
     },
     "TransitBetweenFinish": {
       "artifact": "target/dev/contract_TransitBetweenFinish.contract_class.json",
       "abi": "target/building-modules/TransitBetweenFinish.json",
-      "artifactSha256": "a606107e7d43af8cf88a1b6ecaca4f7d9b72cafdc576bd0e8440cac05c70f608",
-      "classHash": "0x2406a3aa27c5739be53bb1e7748ac1eff212ee3d4df4dfff66b5f822fa0f6ed"
+      "artifactSha256": "e85ba4973497d8fd21b57897d45173449f137e3616d2636422805c773ea0053d",
+      "classHash": "0x56bb2f6bc825eddf5081b5efa7594987d11855b86252bc7474a87a21fc471c8"
     },
     "TransitBetweenStart": {
       "artifact": "target/dev/contract_TransitBetweenStart.contract_class.json",
       "abi": "target/building-modules/TransitBetweenStart.json",
-      "artifactSha256": "a9c92a70a4abb966608381b89690d4e17187630a3d859a9b342c78edbab19e6a",
-      "classHash": "0x5baf84a370940ee1374682bd883dd989a96b4340f36e322f28d7376954e6660"
+      "artifactSha256": "e190020554f99ac6dddef236aa2a6b4e274c5a3b390880817737c599518d1d11",
+      "classHash": "0x5962d1f6ad90281e015e356ce21e7e070765b263a4e681be0aa44b3588c128"
     },
     "UndockShip": {
       "artifact": "target/dev/contract_UndockShip.contract_class.json",
       "abi": "target/building-modules/UndockShip.json",
-      "artifactSha256": "93ad7f1b99b3fce5d33bb568d02451cafa47114a1d58da923c68f4ff2d187f54",
-      "classHash": "0x786bde7d176a3c0d438ba9612658791e839d0ff509b9308c415408d6fb2bd51"
+      "artifactSha256": "06e3a64b807dfd64950840b0d9132ff01dad23be981140e8bf2cb1f219cbd43b",
+      "classHash": "0xca5f70a8bca5fe33252f414b451566cd6868bb7d4b143a203661a50c569876"
     },
     "DirectMessage": {
       "artifact": "target/dev/contract_DirectMessage.contract_class.json",
       "abi": "target/building-modules/DirectMessage.json",
-      "artifactSha256": "067e941f733790bc0b5ca1a2d8bbbf93964b3d9cd600ecb6127263b4cf162691",
-      "classHash": "0x618bf5e5b5e1c46a212ec485312c852906219e3e169b4da64335281cda15e7c"
+      "artifactSha256": "ba3c1be79f1c42093e0bba869059dc56ff16a2082df7901db0955e655effc9b5",
+      "classHash": "0x523f1a43af0e5ae7075d6368c8ca0d37f96c9b6027ec6e45b67427da934749c"
     },
     "RekeyInbox": {
       "artifact": "target/dev/contract_RekeyInbox.contract_class.json",
       "abi": "target/building-modules/RekeyInbox.json",
-      "artifactSha256": "8ee2cdda245ed4eaa0d49c9d52052f7405dfd9f791e0f67591da9e1a7202415b",
-      "classHash": "0x4bd0b7b52d805ec80f65e0b7a374cb7ce43a83f8b7ad1a77ed1946af5583bf0"
+      "artifactSha256": "2e467ab7780024d53f5adf90943bdef45f811c0796f0d44fb74d5f1cb4828d79",
+      "classHash": "0x3a38bbd37ca1afbddad57767e8bb5364441585e93c1bed026824a759cad0ee7"
     },
     "AnnotateEvent": {
       "artifact": "target/dev/contract_AnnotateEvent.contract_class.json",
       "abi": "target/building-modules/AnnotateEvent.json",
-      "artifactSha256": "d9cf5264ccfa0652aa908d74acd0b5b78c94d7e34250bdb0c818855f45511870",
-      "classHash": "0x112a7a977a2b297ca65376f8c9a0c77847e0e9eadb86be0571c0eb6daa19d"
+      "artifactSha256": "3fa907e997aa2ca40186197736eb2a177c3168e4b781684feb19f16d9f285879",
+      "classHash": "0x1d1820f1b8f0dc1300777a0a9e2c484612ea5fa826ecc5756ea0317d07d1d22"
     },
     "ChangeName": {
       "artifact": "target/dev/contract_ChangeName.contract_class.json",
       "abi": "target/building-modules/ChangeName.json",
-      "artifactSha256": "68ae89148f8f707c7c2913444731e1c74d1df53515c596f6fa0660340a8ba2f5",
-      "classHash": "0x34a08f874fe4d733344fd624750680173371591ee1e26e4a8c0906fd106b9c3"
+      "artifactSha256": "685778feea0406736f9a3663658c32f635b227b35ac80d765b179db1aaab29f6",
+      "classHash": "0x6982c01870f557debd919156bf4bbd9eed294b440856a12e0580755888949d5"
     },
     "ConfigureExchange": {
       "artifact": "target/dev/contract_ConfigureExchange.contract_class.json",
       "abi": "target/building-modules/ConfigureExchange.json",
-      "artifactSha256": "e25a830262ac6099537667f8c414de6598c111d9b686cfdf73bdda780f8cccda",
-      "classHash": "0x677acd9ecbc126edb4ffc8b726b1f08bf4e789fe891fd83e1c5d36bda84de3b"
+      "artifactSha256": "ccca1341060657cee0eb72fc4a9482e298d1acf4c7ab7e2828e116f1ddce47e1",
+      "classHash": "0x541305d35e7837252e960dac758f108134d72fdb6d9d6d746cb61c2e14f3bfc"
     },
     "ReadComponent": {
       "artifact": "target/dev/contract_ReadComponent.contract_class.json",
       "abi": "target/building-modules/ReadComponent.json",
-      "artifactSha256": "6958c83208823bf49762496561acd45f9e6aed0f88a36ce56a9c742a17444da5",
-      "classHash": "0x3911908ab2a092658ddf1eaa57faae326f7137dca75f04bd922f312543be169"
+      "artifactSha256": "96d8c066143da34ad9bddf0361edf74846c9be335dbb6c1225790e1b1ac0ca17",
+      "classHash": "0x1eec2eeb439fd40dd2432cc8f02f4f924a27babb40d70316bf52baf31bb544b"
     },
     "WriteComponent": {
       "artifact": "target/dev/contract_WriteComponent.contract_class.json",
       "abi": "target/building-modules/WriteComponent.json",
-      "artifactSha256": "03fa91c8f222118599317e527da2eb0ef8e4a7c22f605df38d5cf470595a1303",
-      "classHash": "0x24016b737d2ec70dce522844c19647892d0f518db46ae7b792786738bbbb448"
+      "artifactSha256": "adfd821a45f8dd45432a667777d22d2b14b86eacd1c356c5d77c11448fa5aa5c",
+      "classHash": "0x36419c6e7c70171496e6a8aa8def134620a120c4e53f83ab5e27f1cd1342741"
     }
   }
 }

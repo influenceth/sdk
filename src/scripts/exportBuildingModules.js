@@ -49,7 +49,7 @@ for (const [manifestFile, abiFile] of [
   const sharedManifest = await read(resolve(sdk, 'src/contracts', manifestFile));
   const sharedAbis = await read(resolve(sdk, 'src/contracts', abiFile));
   for (const name of Object.keys(sharedManifest.contracts)) {
-    // The verifier is built by the separate Cairo 2.16 proof package.
+    // The verifier is built by the separate proof package.
     if (name === 'ProspectingVerifier') continue;
     const current = manifest.contracts[name];
     if (!current) throw new Error(`Incomplete coordinated gameplay bundle: ${name}`);
