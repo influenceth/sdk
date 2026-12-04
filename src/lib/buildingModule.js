@@ -6,9 +6,10 @@ import Process from './process.js';
 import Processor from './processor.js';
 import { Fixed64ONE as Q } from '../utils/fixed.js';
 import { toUnsignedBigInt } from '../utils/integer.js';
-import { buildings, modules, RECIPE_VERSION } from './buildingModules/v1.js';
+import { buildings, modules } from './buildingModules/config.js';
 
 const LAYOUT_VERSION = 1;
+const KINDS = Object.freeze({ CAPACITY: 1, EFFICIENCY: 2, LINE: 3, ASSEMBLY_LINE: 4, DRY_DOCK: 5, CHANGEOVER: 6, TRAFFIC_CONTROL: 7, COMMUNAL_FACILITIES: 8 });
 const DECONSTRUCTION_PENALTY_FIXED64 = Q / 4n;
 const ceilDiv = (a, b) => (a + b - 1n) / b;
 const positive = (value, bits = 64) => {
@@ -23,21 +24,31 @@ const freeze = (value) => {
   return Object.freeze(value);
 };
 const BUILDINGS = freeze(buildings);
-const TYPES = freeze(modules);
+const TYPES = freeze(Object.fromEntries(Object.entries(modules).map(([name, type]) => [name, {
+  ...type,
+  get inputs () { return Process.TYPES[type.processType].inputs; },
+  get installationTime () { return Process.TYPES[type.processType].setupTime; }
+}])));
+const MATERIALS_SLOT_OFFSET = 16;
+const isMaterialsSlot = slot => Number.isInteger(slot) && slot > MATERIALS_SLOT_OFFSET && slot <= MATERIALS_SLOT_OFFSET + 5;
+const getMaterialsSlot = slot => {
+  const value = Number(positive(slot, 32));
+  if (value > 5) throw new RangeError('Invalid module slot');
+  return MATERIALS_SLOT_OFFSET + value;
+};
 
 const getBuilding = (buildingType) => {
   const type = Number(toUnsignedBigInt(buildingType, 32));
   if (!BUILDINGS[type]) throw new RangeError('Invalid modular building type');
   return BUILDINGS[type];
 };
-const getType = (type, recipeVersion = RECIPE_VERSION) => {
-  if (recipeVersion !== RECIPE_VERSION) throw new RangeError('Unsupported module recipe version');
+const getType = (type) => {
   if (!Object.hasOwn(TYPES, type)) throw new RangeError('Invalid building module type');
   return TYPES[type];
 };
 const getConstructionType = (buildingType) => {
-  const { inputs, constructionTime } = getBuilding(buildingType);
-  return { requirements: inputs, constructionTime };
+  getBuilding(buildingType);
+  return Building.getConstructionType(buildingType);
 };
 
 // Eligibility comes from cutover provenance, not the building's current status.
@@ -49,7 +60,7 @@ const getInitialLayout = (buildingType, { legacyEligible } = {}) => {
     buildingType: Number(buildingType),
     modules: legacyEligible
       ? Array.from({ length: building.restorationCount }, (_, i) => ({
-        slot: i + 1, type: building.restorationModule, recipeVersion: RECIPE_VERSION, virtual: true
+        slot: i + 1, type: building.restorationModule, virtual: true
       }))
       : []
   };
@@ -71,8 +82,7 @@ const getLayout = ({ buildingType, layout, legacyEligible }) => {
     const slot = Number(positive(module.slot, 32));
     if (slot > building.slots || slots.has(slot)) throw new RangeError('Invalid or duplicate module slot');
     slots.add(slot);
-    if (module.recipeVersion === undefined) throw new TypeError('Installed module recipe version is required');
-    const type = getType(module.type, module.recipeVersion);
+    const type = getType(module.type);
     if (!type.buildingTypes.includes(Number(buildingType))) throw new RangeError('Module is incompatible with this building');
     const count = (counts.get(module.type) ?? 0) + 1;
     if (count > type.max) throw new RangeError('Module copy limit exceeded');
@@ -84,7 +94,7 @@ const getLayout = ({ buildingType, layout, legacyEligible }) => {
         throw new RangeError('Invalid virtual restoration module');
       }
     }
-    return { slot, type: module.type, recipeVersion: module.recipeVersion, virtual: module.virtual };
+    return { slot, type: module.type, virtual: module.virtual, ...(module.materials && { materials: { ...module.materials } }) };
   });
   return { version: LAYOUT_VERSION, buildingType: Number(buildingType), modules: installed.sort((a, b) => a.slot - b.slot) };
 };
@@ -100,7 +110,7 @@ const getCapabilities = (options) => {
   const building = getBuilding(layout.buildingType);
   const counts = {};
   for (const module of layout.modules) {
-    const { kind } = getType(module.type, module.recipeVersion);
+    const { kind } = getType(module.type);
     counts[kind] = (counts[kind] ?? 0) + 1;
   }
   const rate = building.rates[counts.EFFICIENCY ?? 0];
@@ -115,7 +125,7 @@ const getCapabilities = (options) => {
     inventories: {}
   };
   for (const module of layout.modules) {
-    const { kind } = getType(module.type, module.recipeVersion);
+    const { kind } = getType(module.type);
     // Slot-derived equipment IDs preserve gaps when another module is removed.
     const equipmentSlot = module.slot + 1;
     if (kind === 'LINE') {
@@ -128,7 +138,7 @@ const getCapabilities = (options) => {
   if (storageTypes[layout.buildingType]) {
     const increments = { [layout.buildingType]: 1 };
     for (const module of layout.modules) {
-      const { hostType } = getType(module.type, module.recipeVersion);
+      const { hostType } = getType(module.type);
       increments[hostType] = (increments[hostType] ?? 0) + 1;
     }
     for (const [host, count] of Object.entries(increments)) {
@@ -181,22 +191,23 @@ const getProductionTime = ({ processId, recipesFixed64 = Q, bonusFixed64 = Q, ti
 
 const getInstallationQuote = ({ moduleType, slot, bonusFixed64 = Q, timeAcceleration = 24, ...options }) => {
   const layout = getLayout(options);
-  const module = { type: moduleType, slot: Number(positive(slot, 32)), recipeVersion: RECIPE_VERSION, virtual: false };
+  const module = { type: moduleType, slot: Number(positive(slot, 32)), virtual: false };
   getLayout({ buildingType: layout.buildingType, layout: { ...layout, modules: [...layout.modules, module] } });
   const recipe = getType(moduleType);
   const duration = ceilDiv(BigInt(recipe.installationTime) * Q, positive(bonusFixed64) * positive(timeAcceleration, 32));
-  return { module, requirements: recipe.inputs, duration };
+  return { module: { ...module, materials: { ...recipe.inputs } }, requirements: recipe.inputs, duration };
 };
 
-/** Uses the installed recipe version; never substitute today's recipe for paid provenance. */
+/** Recovery uses the actual contents of the locked material inventory, never the current recipe. */
 const getRecovery = (module, { bonusFixed64 = Q } = {}) => {
-  if (typeof module.virtual !== 'boolean' || module.recipeVersion === undefined) throw new TypeError('Installed module provenance is required');
-  const recipe = getType(module.type, module.recipeVersion);
+  if (typeof module.virtual !== 'boolean') throw new TypeError('Installed module provenance is required');
+  if (module.virtual) return {};
+  if (!module.materials || typeof module.materials !== 'object') throw new TypeError('Stored module materials are required');
   const lossFraction = DECONSTRUCTION_PENALTY_FIXED64 * Q / positive(bonusFixed64);
   if (lossFraction > Q) throw new RangeError('Recovery penalty exceeds paid materials');
-  if (module.virtual) return {};
-  return Object.fromEntries(Object.entries(recipe.inputs).map(([id, amount]) => {
-    const paid = BigInt(amount);
+  return Object.fromEntries(Object.entries(module.materials).map(([id, amount]) => {
+    positive(id, 32);
+    const paid = positive(amount, 32);
     return [id, Number(paid - ceilDiv(paid * lossFraction, Q))];
   }));
 };
@@ -217,28 +228,39 @@ function decodeState (response, buildingType) {
   const count = Number(take());
   if (count !== getBuilding(buildingType).slots) throw new RangeError('Invalid module slot count');
   const modules = [];
+  const materialSlots = {};
   for (let slot = 1; slot <= count; slot++) {
-    const id = take(); const version = take(); const virtual = take();
+    const id = take(); const virtual = take();
+    const itemCount = Number(take());
+    const materials = {};
+    if (itemCount > 12) throw new RangeError('Invalid module material count');
+    for (let i = 0; i < itemCount; i++) {
+      const product = Number(positive(take(), 32));
+      const amount = Number(positive(take(), 32));
+      if (Object.hasOwn(materials, product)) throw new RangeError('Duplicate module material');
+      materials[product] = amount;
+    }
+    materialSlots[slot] = materials;
     if (virtual > 1n) throw new RangeError('Invalid module provenance');
     if (id === 0n) {
-      if (version !== 0n || virtual !== 0n) throw new RangeError('Invalid empty module');
+      if (virtual !== 0n) throw new RangeError('Invalid empty module');
       continue;
     }
     const type = Object.keys(IDS).find(key => BigInt(IDS[key]) === id);
-    if (!type || version !== 1n) throw new RangeError('Unsupported module recipe');
-    modules.push({ slot, type, recipeVersion: RECIPE_VERSION, virtual: virtual === 1n });
+    if (!type) throw new RangeError('Unsupported module type');
+    modules.push({ slot, type, virtual: virtual === 1n, materials });
   }
   const option = take();
   let pending = null;
   if (option === 0n) {
-    const operationId = take(); const slot = take(); const id = take(); const version = take();
+    const operationId = take(); const slot = take(); const id = take();
     const type = Object.keys(IDS).find(key => BigInt(IDS[key]) === id);
-    if (!type || version !== 1n || operationId === 0n || slot === 0n || slot > BigInt(count)) throw new RangeError('Invalid pending module');
+    if (!type || operationId === 0n || slot === 0n || slot > BigInt(count)) throw new RangeError('Invalid pending module');
     pending = {
       operationId,
       slot: Number(slot),
       type,
-      recipeVersion: RECIPE_VERSION,
+      materials: materialSlots[Number(slot)],
       finishTime: take(),
       arrivalTime: take(),
       asteroid: take(),
@@ -251,11 +273,13 @@ function decodeState (response, buildingType) {
 
 export default {
   IDS: Object.freeze(IDS),
+  KINDS,
   getTypeId,
   getReadCall,
   decodeState,
   LAYOUT_VERSION,
-  RECIPE_VERSION,
+  getMaterialsSlot,
+  isMaterialsSlot,
   DECONSTRUCTION_PENALTY_FIXED64,
   BUILDINGS,
   TYPES,

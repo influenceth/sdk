@@ -1146,10 +1146,6 @@
         "type": "core::integer::u64"
       },
       {
-        "name": "recipe_version",
-        "type": "core::integer::u64"
-      },
-      {
         "name": "virtual",
         "type": "core::bool"
       }
@@ -1172,10 +1168,6 @@
         "type": "core::integer::u64"
       },
       {
-        "name": "recipe_version",
-        "type": "core::integer::u64"
-      },
-      {
         "name": "finish_time",
         "type": "core::integer::u64"
       },
@@ -1189,6 +1181,28 @@
       },
       {
         "name": "lot",
+        "type": "core::integer::u64"
+      }
+    ]
+  },
+  "influence::components::module_type::ModuleType": {
+    "type": "struct",
+    "name": "influence::components::module_type::ModuleType",
+    "members": [
+      {
+        "name": "host",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "kind",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "max",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "process_type",
         "type": "core::integer::u64"
       }
     ]

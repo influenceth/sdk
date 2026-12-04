@@ -1,4 +1,3 @@
-import Process from './process.js';
 import Product from './product.js';
 
 const IDS = {
@@ -20,7 +19,8 @@ const IDS = {
   CARGO_MEDIUM: 16,
   CARGO_LARGE: 17,
   TANK_FARM_SITE: 18,
-  TANK_FARM_PRIMARY: 19
+  TANK_FARM_PRIMARY: 19,
+  MODULE_MATERIALS: 20
 };
 
 const STATUSES = {
@@ -34,18 +34,28 @@ const CATEGORIES = {
   PROPELLANT: 'PROPELLANT'
 };
 
+// Construction-site product ceilings retain their existing limits so recipe changes do not strand deliveries.
 // if massConstraint and volumeConstraint are Infinity, productConstraints should not be unconstrained
 // productConstraints specifies constraints on which products (and how much of each) can be stored in inventory
 //  - if product constraint is specified with a quantity of 0, then product amount is unconstrained (up to inventory capacity)
 // (mass is in g, volume is in mL)
 const TYPES = {
+  [IDS.MODULE_MATERIALS]: {
+    i: IDS.MODULE_MATERIALS, name: 'Module Materials',
+    massConstraint: 1125899906842623, volumeConstraint: 1125899906842623,
+    modifiable: false, productConstraints: null
+  },
   [IDS.WAREHOUSE_SITE]: {
     i: IDS.WAREHOUSE_SITE,
     name: 'Warehouse Site',
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.WAREHOUSE_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 400000,
+      [Product.IDS.STEEL_BEAM]: 350000,
+      [Product.IDS.STEEL_SHEET]: 200000
+    },
     category: CATEGORIES.SITE
   },
   [IDS.EXTRACTOR_SITE]: {
@@ -54,7 +64,13 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.EXTRACTOR_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 250000,
+      [Product.IDS.STEEL_BEAM]: 300000,
+      [Product.IDS.POLYACRYLONITRILE_FABRIC]: 3000,
+      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 1,
+      [Product.IDS.POWER_MODULE]: 6
+    },
     category: CATEGORIES.SITE
   },
   [IDS.REFINERY_SITE]: {
@@ -63,7 +79,17 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.REFINERY_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 600000,
+      [Product.IDS.STEEL_BEAM]: 300000,
+      [Product.IDS.STEEL_SHEET]: 200000,
+      [Product.IDS.PLATINUM]: 2,
+      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 12,
+      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 2,
+      [Product.IDS.AVIONICS_MODULE]: 2,
+      [Product.IDS.POWER_MODULE]: 16,
+      [Product.IDS.THERMAL_MODULE]: 4
+    },
     category: CATEGORIES.SITE
   },
   [IDS.BIOREACTOR_SITE]: {
@@ -72,7 +98,20 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.BIOREACTOR_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.DEIONIZED_WATER]: 1400000,
+      [Product.IDS.FUSED_QUARTZ]: 300000,
+      [Product.IDS.CEMENT]: 500000,
+      [Product.IDS.SOIL]: 300000,
+      [Product.IDS.STEEL_BEAM]: 100000,
+      [Product.IDS.STEEL_SHEET]: 300000,
+      [Product.IDS.POLYPROPYLENE]: 25000,
+      [Product.IDS.PURE_NITROGEN]: 125000,
+      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 16,
+      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 12,
+      [Product.IDS.AVIONICS_MODULE]: 3,
+      [Product.IDS.POWER_MODULE]: 8
+    },
     category: CATEGORIES.SITE
   },
   [IDS.FACTORY_SITE]: {
@@ -81,7 +120,16 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.FACTORY_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 900000,
+      [Product.IDS.STEEL_BEAM]: 1100000,
+      [Product.IDS.STEEL_SHEET]: 700000,
+      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 4,
+      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 40,
+      [Product.IDS.AVIONICS_MODULE]: 8,
+      [Product.IDS.POWER_MODULE]: 20,
+      [Product.IDS.THERMAL_MODULE]: 6
+    },
     category: CATEGORIES.SITE
   },
   [IDS.SHIPYARD_SITE]: {
@@ -90,7 +138,16 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.SHIPYARD_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 1500000,
+      [Product.IDS.STEEL_BEAM]: 2000000,
+      [Product.IDS.STEEL_SHEET]: 1000000,
+      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 8,
+      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 60,
+      [Product.IDS.AVIONICS_MODULE]: 10,
+      [Product.IDS.POWER_MODULE]: 24,
+      [Product.IDS.THERMAL_MODULE]: 6
+    },
     category: CATEGORIES.SITE
   },
   [IDS.SPACEPORT_SITE]: {
@@ -99,7 +156,17 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.SPACEPORT_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 3000000,
+      [Product.IDS.STEEL_BEAM]: 1600000,
+      [Product.IDS.STEEL_SHEET]: 2500000,
+      [Product.IDS.STEEL_CABLE]: 200000,
+      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 50,
+      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 180,
+      [Product.IDS.AVIONICS_MODULE]: 40,
+      [Product.IDS.POWER_MODULE]: 150,
+      [Product.IDS.THERMAL_MODULE]: 60
+    },
     category: CATEGORIES.SITE
   },
   [IDS.MARKETPLACE_SITE]: {
@@ -108,7 +175,17 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.MARKETPLACE_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 3000000,
+      [Product.IDS.STEEL_BEAM]: 2500000,
+      [Product.IDS.STEEL_SHEET]: 3000000,
+      [Product.IDS.STEEL_CABLE]: 500000,
+      [Product.IDS.LARGE_THRUST_BEARING]: 6,
+      [Product.IDS.HABITATION_MODULE]: 80,
+      [Product.IDS.AVIONICS_MODULE]: 160,
+      [Product.IDS.POWER_MODULE]: 60,
+      [Product.IDS.THERMAL_MODULE]: 40
+    },
     category: CATEGORIES.SITE
   },
   [IDS.HABITAT_SITE]: {
@@ -117,7 +194,19 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.HABITAT_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.DEIONIZED_WATER]: 300000,
+      [Product.IDS.CEMENT]: 5000000,
+      [Product.IDS.SOIL]: 200000,
+      [Product.IDS.STEEL_BEAM]: 4000000,
+      [Product.IDS.STEEL_SHEET]: 5000000,
+      [Product.IDS.STEEL_CABLE]: 1000000,
+      [Product.IDS.LARGE_THRUST_BEARING]: 12,
+      [Product.IDS.HABITATION_MODULE]: 240,
+      [Product.IDS.AVIONICS_MODULE]: 200,
+      [Product.IDS.POWER_MODULE]: 240,
+      [Product.IDS.THERMAL_MODULE]: 320
+    },
     category: CATEGORIES.SITE
   },
   [IDS.WAREHOUSE_PRIMARY]: {
@@ -198,7 +287,13 @@ const TYPES = {
     massConstraint: Infinity,
     volumeConstraint: Infinity,
     modifiable: false,
-    productConstraints: Process.TYPES[Process.IDS.TANK_FARM_CONSTRUCTION].inputs,
+    productConstraints: {
+      [Product.IDS.CEMENT]: 200000,
+      [Product.IDS.STEEL_BEAM]: 50000,
+      [Product.IDS.STEEL_SHEET]: 50000,
+      [Product.IDS.STAINLESS_STEEL_SHEET]: 200000,
+      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 2
+    },
     category: CATEGORIES.SITE
   },
   [IDS.TANK_FARM_PRIMARY]: {

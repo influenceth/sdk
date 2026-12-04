@@ -1,6 +1,6 @@
 {
   "name": "@influenceth/sdk",
-  "version": "2.9.0-rc.6",
+  "version": "2.9.0-rc.7",
   "description": "Influence SDK",
   "type": "module",
   "engines": {

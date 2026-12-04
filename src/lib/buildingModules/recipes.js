@@ -1,30 +1,17 @@
-// Version 1 is the calibrated 2026-11-26 design. Never reprice an installed recipe.
-import Building from '../building.js';
 import Product from '../product.js';
 
-export const RECIPE_VERSION = 'modules-v1-calibrated-2026-11-26';
-
-export const buildings = {
-  [Building.IDS.WAREHOUSE]: {
-    slots: 2,
-    restorationCount: 1,
-    restorationModule: 'WAREHOUSE_CAPACITY',
-    rates: [[1, 1]],
-    processorTypes: [],
-    constructionTime: 864000,
+// Current recipe configuration, published through ProcessType by the deployment tooling.
+export const constructionRecipes = {
+  WAREHOUSE: {
+    time: 864000,
     inputs: {
       [Product.IDS.CEMENT]: 200000,
       [Product.IDS.STEEL_BEAM]: 175000,
       [Product.IDS.STEEL_SHEET]: 100000
     }
   },
-  [Building.IDS.EXTRACTOR]: {
-    slots: 2,
-    restorationCount: 1,
-    restorationModule: 'EXTRACTOR_EFFICIENCY',
-    rates: [[2, 3], [1, 1], [7, 6]],
-    processorTypes: [],
-    constructionTime: 1347840,
+  EXTRACTOR: {
+    time: 1347840,
     inputs: {
       [Product.IDS.CEMENT]: 162500,
       [Product.IDS.STEEL_BEAM]: 195000,
@@ -33,13 +20,8 @@ export const buildings = {
       [Product.IDS.POWER_MODULE]: 4
     }
   },
-  [Building.IDS.REFINERY]: {
-    slots: 2,
-    restorationCount: 1,
-    restorationModule: 'REFINERY_EFFICIENCY',
-    rates: [[2, 3], [1, 1], [7, 6]],
-    processorTypes: [1],
-    constructionTime: 2488320,
+  REFINERY: {
+    time: 2488320,
     inputs: {
       [Product.IDS.CEMENT]: 360000,
       [Product.IDS.STEEL_BEAM]: 180000,
@@ -52,13 +34,8 @@ export const buildings = {
       [Product.IDS.THERMAL_MODULE]: 2
     }
   },
-  [Building.IDS.BIOREACTOR]: {
-    slots: 2,
-    restorationCount: 1,
-    restorationModule: 'BIOREACTOR_EFFICIENCY',
-    rates: [[2, 3], [1, 1], [7, 6]],
-    processorTypes: [3],
-    constructionTime: 2073600,
+  BIOREACTOR: {
+    time: 2073600,
     inputs: {
       [Product.IDS.DEIONIZED_WATER]: 840000,
       [Product.IDS.FUSED_QUARTZ]: 180000,
@@ -74,13 +51,8 @@ export const buildings = {
       [Product.IDS.POWER_MODULE]: 5
     }
   },
-  [Building.IDS.FACTORY]: {
-    slots: 2,
-    restorationCount: 1,
-    restorationModule: 'FACTORY_EFFICIENCY',
-    rates: [[1, 2], [1, 1], [5, 4]],
-    processorTypes: [2],
-    constructionTime: 2592000,
+  FACTORY: {
+    time: 2592000,
     inputs: {
       [Product.IDS.CEMENT]: 450000,
       [Product.IDS.STEEL_BEAM]: 550000,
@@ -92,13 +64,8 @@ export const buildings = {
       [Product.IDS.THERMAL_MODULE]: 3
     }
   },
-  [Building.IDS.SHIPYARD]: {
-    slots: 2,
-    restorationCount: 1,
-    restorationModule: 'SHIPYARD_EFFICIENCY',
-    rates: [[1, 2], [1, 1], [5, 4]],
-    processorTypes: [4, 5],
-    constructionTime: 4665600,
+  SHIPYARD: {
+    time: 4665600,
     inputs: {
       [Product.IDS.CEMENT]: 750000,
       [Product.IDS.STEEL_BEAM]: 1000000,
@@ -110,13 +77,8 @@ export const buildings = {
       [Product.IDS.THERMAL_MODULE]: 3
     }
   },
-  [Building.IDS.SPACEPORT]: {
-    slots: 5,
-    restorationCount: 4,
-    restorationModule: 'SPACEPORT_CAPACITY',
-    rates: [[1, 1]],
-    processorTypes: [],
-    constructionTime: 1866240,
+  SPACEPORT: {
+    time: 1866240,
     inputs: {
       [Product.IDS.CEMENT]: 600000,
       [Product.IDS.STEEL_BEAM]: 320000,
@@ -129,13 +91,8 @@ export const buildings = {
       [Product.IDS.THERMAL_MODULE]: 12
     }
   },
-  [Building.IDS.MARKETPLACE]: {
-    slots: 4,
-    restorationCount: 3,
-    restorationModule: 'MARKETPLACE_CAPACITY',
-    rates: [[1, 1]],
-    processorTypes: [],
-    constructionTime: 2592000,
+  MARKETPLACE: {
+    time: 2592000,
     inputs: {
       [Product.IDS.CEMENT]: 750000,
       [Product.IDS.STEEL_BEAM]: 625000,
@@ -148,13 +105,8 @@ export const buildings = {
       [Product.IDS.THERMAL_MODULE]: 10
     }
   },
-  [Building.IDS.HABITAT]: {
-    slots: 4,
-    restorationCount: 3,
-    restorationModule: 'HABITAT_CAPACITY',
-    rates: [[1, 1]],
-    processorTypes: [],
-    constructionTime: 3628800,
+  HABITAT: {
+    time: 3628800,
     inputs: {
       [Product.IDS.DEIONIZED_WATER]: 75000,
       [Product.IDS.CEMENT]: 1250000,
@@ -169,13 +121,8 @@ export const buildings = {
       [Product.IDS.THERMAL_MODULE]: 80
     }
   },
-  [Building.IDS.TANK_FARM]: {
-    slots: 2,
-    restorationCount: 1,
-    restorationModule: 'TANK_FARM_CAPACITY',
-    rates: [[1, 1]],
-    processorTypes: [],
-    constructionTime: 1555200,
+  TANK_FARM: {
+    time: 1555200,
     inputs: {
       [Product.IDS.CEMENT]: 100000,
       [Product.IDS.STEEL_BEAM]: 25000,
@@ -186,13 +133,9 @@ export const buildings = {
   }
 };
 
-export const modules = {
+export const moduleRecipes = {
   WAREHOUSE_CAPACITY: {
-    buildingTypes: [Building.IDS.WAREHOUSE, Building.IDS.TANK_FARM],
-    hostType: Building.IDS.WAREHOUSE,
-    kind: 'CAPACITY',
-    max: 2,
-    installationTime: 864000,
+    time: 864000,
     inputs: {
       [Product.IDS.CEMENT]: 200000,
       [Product.IDS.STEEL_BEAM]: 175000,
@@ -200,11 +143,7 @@ export const modules = {
     }
   },
   EXTRACTOR_EFFICIENCY: {
-    buildingTypes: [Building.IDS.EXTRACTOR],
-    hostType: Building.IDS.EXTRACTOR,
-    kind: 'EFFICIENCY',
-    max: 2,
-    installationTime: 725760,
+    time: 725760,
     inputs: {
       [Product.IDS.CEMENT]: 87500,
       [Product.IDS.STEEL_BEAM]: 105000,
@@ -213,11 +152,7 @@ export const modules = {
     }
   },
   EXTRACTOR_LINE: {
-    buildingTypes: [Building.IDS.EXTRACTOR],
-    hostType: Building.IDS.EXTRACTOR,
-    kind: 'LINE',
-    max: 2,
-    installationTime: 1244160,
+    time: 1244160,
     inputs: {
       [Product.IDS.CEMENT]: 300000,
       [Product.IDS.STEEL_BEAM]: 220000,
@@ -234,11 +169,7 @@ export const modules = {
     }
   },
   REFINERY_EFFICIENCY: {
-    buildingTypes: [Building.IDS.REFINERY],
-    hostType: Building.IDS.REFINERY,
-    kind: 'EFFICIENCY',
-    max: 2,
-    installationTime: 1658880,
+    time: 1658880,
     inputs: {
       [Product.IDS.CEMENT]: 240000,
       [Product.IDS.STEEL_BEAM]: 120000,
@@ -252,11 +183,7 @@ export const modules = {
     }
   },
   REFINERY_LINE: {
-    buildingTypes: [Building.IDS.REFINERY],
-    hostType: Building.IDS.REFINERY,
-    kind: 'LINE',
-    max: 2,
-    installationTime: 2488320,
+    time: 2488320,
     inputs: {
       [Product.IDS.CEMENT]: 800000,
       [Product.IDS.STEEL_BEAM]: 320000,
@@ -273,11 +200,7 @@ export const modules = {
     }
   },
   REFINERY_CHANGEOVER: {
-    buildingTypes: [Building.IDS.REFINERY],
-    hostType: Building.IDS.REFINERY,
-    kind: 'CHANGEOVER',
-    max: 1,
-    installationTime: 622080,
+    time: 622080,
     inputs: {
       [Product.IDS.FIBER_OPTIC_CABLE]: 800,
       [Product.IDS.ALUMINA_CERAMIC]: 4000,
@@ -290,11 +213,7 @@ export const modules = {
     }
   },
   BIOREACTOR_EFFICIENCY: {
-    buildingTypes: [Building.IDS.BIOREACTOR],
-    hostType: Building.IDS.BIOREACTOR,
-    kind: 'EFFICIENCY',
-    max: 2,
-    installationTime: 1382400,
+    time: 1382400,
     inputs: {
       [Product.IDS.DEIONIZED_WATER]: 560000,
       [Product.IDS.FUSED_QUARTZ]: 120000,
@@ -311,11 +230,7 @@ export const modules = {
     }
   },
   BIOREACTOR_LINE: {
-    buildingTypes: [Building.IDS.BIOREACTOR],
-    hostType: Building.IDS.BIOREACTOR,
-    kind: 'LINE',
-    max: 2,
-    installationTime: 2073600,
+    time: 2073600,
     inputs: {
       [Product.IDS.DEIONIZED_WATER]: 1680000,
       [Product.IDS.FUSED_QUARTZ]: 300000,
@@ -332,11 +247,7 @@ export const modules = {
     }
   },
   BIOREACTOR_CHANGEOVER: {
-    buildingTypes: [Building.IDS.BIOREACTOR],
-    hostType: Building.IDS.BIOREACTOR,
-    kind: 'CHANGEOVER',
-    max: 1,
-    installationTime: 518400,
+    time: 518400,
     inputs: {
       [Product.IDS.DEIONIZED_WATER]: 6000,
       [Product.IDS.FIBERGLASS]: 2000,
@@ -349,11 +260,7 @@ export const modules = {
     }
   },
   FACTORY_EFFICIENCY: {
-    buildingTypes: [Building.IDS.FACTORY],
-    hostType: Building.IDS.FACTORY,
-    kind: 'EFFICIENCY',
-    max: 2,
-    installationTime: 2592000,
+    time: 2592000,
     inputs: {
       [Product.IDS.CEMENT]: 450000,
       [Product.IDS.STEEL_BEAM]: 550000,
@@ -366,11 +273,7 @@ export const modules = {
     }
   },
   FACTORY_LINE: {
-    buildingTypes: [Building.IDS.FACTORY],
-    hostType: Building.IDS.FACTORY,
-    kind: 'LINE',
-    max: 2,
-    installationTime: 3110400,
+    time: 3110400,
     inputs: {
       [Product.IDS.CEMENT]: 1080000,
       [Product.IDS.FIBER_OPTIC_CABLE]: 2000,
@@ -387,11 +290,7 @@ export const modules = {
     }
   },
   FACTORY_CHANGEOVER: {
-    buildingTypes: [Building.IDS.FACTORY],
-    hostType: Building.IDS.FACTORY,
-    kind: 'CHANGEOVER',
-    max: 1,
-    installationTime: 777600,
+    time: 777600,
     inputs: {
       [Product.IDS.FIBER_OPTIC_CABLE]: 500,
       [Product.IDS.ALUMINIUM_BEAM]: 8000,
@@ -405,11 +304,7 @@ export const modules = {
     }
   },
   SHIPYARD_EFFICIENCY: {
-    buildingTypes: [Building.IDS.SHIPYARD],
-    hostType: Building.IDS.SHIPYARD,
-    kind: 'EFFICIENCY',
-    max: 2,
-    installationTime: 4665600,
+    time: 4665600,
     inputs: {
       [Product.IDS.CEMENT]: 750000,
       [Product.IDS.STEEL_BEAM]: 1000000,
@@ -422,11 +317,7 @@ export const modules = {
     }
   },
   SHIPYARD_ASSEMBLY_LINE: {
-    buildingTypes: [Building.IDS.SHIPYARD],
-    hostType: Building.IDS.SHIPYARD,
-    kind: 'ASSEMBLY_LINE',
-    max: 2,
-    installationTime: 5598720,
+    time: 5598720,
     inputs: {
       [Product.IDS.CEMENT]: 1800000,
       [Product.IDS.STEEL_BEAM]: 2050000,
@@ -443,11 +334,7 @@ export const modules = {
     }
   },
   SHIPYARD_DRY_DOCK: {
-    buildingTypes: [Building.IDS.SHIPYARD],
-    hostType: Building.IDS.SHIPYARD,
-    kind: 'DRY_DOCK',
-    max: 2,
-    installationTime: 5598720,
+    time: 5598720,
     inputs: {
       [Product.IDS.CEMENT]: 1800000,
       [Product.IDS.FIBER_OPTIC_CABLE]: 4000,
@@ -464,11 +351,7 @@ export const modules = {
     }
   },
   SHIPYARD_CHANGEOVER: {
-    buildingTypes: [Building.IDS.SHIPYARD],
-    hostType: Building.IDS.SHIPYARD,
-    kind: 'CHANGEOVER',
-    max: 1,
-    installationTime: 2332800,
+    time: 2332800,
     inputs: {
       [Product.IDS.FIBER_OPTIC_CABLE]: 1000,
       [Product.IDS.STEEL_CABLE]: 8000,
@@ -482,11 +365,7 @@ export const modules = {
     }
   },
   SPACEPORT_CAPACITY: {
-    buildingTypes: [Building.IDS.SPACEPORT],
-    hostType: Building.IDS.SPACEPORT,
-    kind: 'CAPACITY',
-    max: 5,
-    installationTime: 1866240,
+    time: 1866240,
     inputs: {
       [Product.IDS.CEMENT]: 600000,
       [Product.IDS.STEEL_BEAM]: 320000,
@@ -500,11 +379,7 @@ export const modules = {
     }
   },
   SPACEPORT_TRAFFIC_CONTROL: {
-    buildingTypes: [Building.IDS.SPACEPORT],
-    hostType: Building.IDS.SPACEPORT,
-    kind: 'TRAFFIC_CONTROL',
-    max: 1,
-    installationTime: 933120,
+    time: 933120,
     inputs: {
       [Product.IDS.FIBER_OPTIC_CABLE]: 3000,
       [Product.IDS.ALUMINIUM_TRUSS]: 60,
@@ -516,11 +391,7 @@ export const modules = {
     }
   },
   MARKETPLACE_CAPACITY: {
-    buildingTypes: [Building.IDS.MARKETPLACE],
-    hostType: Building.IDS.MARKETPLACE,
-    kind: 'CAPACITY',
-    max: 4,
-    installationTime: 2592000,
+    time: 2592000,
     inputs: {
       [Product.IDS.CEMENT]: 750000,
       [Product.IDS.STEEL_BEAM]: 625000,
@@ -534,11 +405,7 @@ export const modules = {
     }
   },
   HABITAT_CAPACITY: {
-    buildingTypes: [Building.IDS.HABITAT],
-    hostType: Building.IDS.HABITAT,
-    kind: 'CAPACITY',
-    max: 4,
-    installationTime: 3628800,
+    time: 3628800,
     inputs: {
       [Product.IDS.DEIONIZED_WATER]: 75000,
       [Product.IDS.CEMENT]: 1250000,
@@ -554,11 +421,7 @@ export const modules = {
     }
   },
   HABITAT_COMMUNAL_FACILITIES: {
-    buildingTypes: [Building.IDS.HABITAT],
-    hostType: Building.IDS.HABITAT,
-    kind: 'COMMUNAL_FACILITIES',
-    max: 1,
-    installationTime: 1451520,
+    time: 1451520,
     inputs: {
       [Product.IDS.DEIONIZED_WATER]: 80000,
       [Product.IDS.FIBERGLASS]: 20000,
@@ -573,11 +436,7 @@ export const modules = {
     }
   },
   TANK_FARM_CAPACITY: {
-    buildingTypes: [Building.IDS.WAREHOUSE, Building.IDS.TANK_FARM],
-    hostType: Building.IDS.TANK_FARM,
-    kind: 'CAPACITY',
-    max: 2,
-    installationTime: 1555200,
+    time: 1555200,
     inputs: {
       [Product.IDS.CEMENT]: 100000,
       [Product.IDS.STEEL_BEAM]: 25000,

@@ -10,7 +10,7 @@ import { Fixed64ONE as Q } from '../../src/utils/fixed.js';
 
 const fixture = JSON.parse(fs.readFileSync(new URL('../fixtures/buildingModules.v1.json', import.meta.url)));
 const options = (buildingType, legacyEligible = false) => ({ buildingType, legacyEligible });
-const paid = (type, slot) => ({ type, slot, recipeVersion: BuildingModule.RECIPE_VERSION, virtual: false });
+const paid = (type, slot) => ({ type, slot, virtual: false, materials: { ...BuildingModule.getType(type).inputs } });
 const configured = (buildingType, modules) => ({
   buildingType,
   layout: { version: BuildingModule.LAYOUT_VERSION, buildingType, modules }
@@ -28,18 +28,17 @@ const invalid = [
   ['virtual line', [{ ...paid('FACTORY_LINE', 1), virtual: true }]],
   ['extra virtual efficiency', [1, 2].map(slot => ({ ...paid('FACTORY_EFFICIENCY', slot), virtual: true }))],
   ['missing provenance', [{ type: 'FACTORY_LINE', slot: 1 }]],
-  ['unknown recipe', [{ ...paid('FACTORY_LINE', 1), recipeVersion: 'unknown' }]]
 ];
 
 describe('BuildingModule', function () {
-  describe('versioned catalog', function () {
+  describe('configurable catalog', function () {
     for (const { baseline, type } of catalogCases) {
-      it(`matches the finalized ${baseline.key} recipes without changing live defaults`, function () {
+      it(`matches the finalized ${baseline.key} recipes through the shared process configuration`, function () {
         const construction = BuildingModule.getConstructionType(type);
         expect(construction.requirements).to.deep.equal(baseline.base);
         expect(construction.constructionTime).to.equal(baseline.baseGameSeconds);
-        expect(Building.getConstructionType(type).requirements).to.deep.equal(baseline.original.inputs);
-        expect(Building.getConstructionType(type).constructionTime).to.equal(baseline.original.setupTime);
+        expect(Building.getConstructionType(type).requirements).to.deep.equal(baseline.base);
+        expect(Building.getConstructionType(type).constructionTime).to.equal(baseline.baseGameSeconds);
         const definition = BuildingModule.BUILDINGS[type];
         expect(definition.slots).to.equal(baseline.slots);
         for (const module of baseline.modules) {
@@ -58,14 +57,13 @@ describe('BuildingModule', function () {
       });
     }
 
-    it('does not allow callers to mutate current or historical recipe inputs', function () {
+    it('does not allow callers to mutate published recipe defaults', function () {
       const recipe = BuildingModule.getType('FACTORY_LINE');
       expect(() => { recipe.inputs[Product.IDS.CEMENT] = 1; }).to.throw(TypeError);
       expect(() => { BuildingModule.BUILDINGS[Building.IDS.FACTORY].rates[0][0] = 100; }).to.throw(TypeError);
     });
 
-    it('rejects unknown types and versions rather than selecting a replacement recipe', function () {
-      expect(() => BuildingModule.getType('FACTORY_LINE', 'future')).to.throw();
+    it('rejects unknown module types', function () {
       expect(() => BuildingModule.getType('toString')).to.throw();
       expect(() => BuildingModule.getConstructionType(Building.IDS.EMPTY_LOT)).to.throw();
       expect(() => BuildingModule.getConstructionType(1.5)).to.throw();
@@ -208,7 +206,8 @@ describe('BuildingModule', function () {
           expect(output[id]).to.equal(amount - Number(ceil(BigInt(amount) * lossFraction, Q)));
         }
       }
-      expect(() => BuildingModule.getRecovery({ ...record, recipeVersion: 'future' })).to.throw();
+      expect(() => BuildingModule.getRecovery({ type: record.type, virtual: false })).to.throw('Stored module materials');
+      expect(BuildingModule.getRecovery({ ...record, materials: { [Product.IDS.COMPUTER]: 7 } })).to.deep.equal({ [Product.IDS.COMPUTER]: 5 });
       expect(() => BuildingModule.getRecovery(record, { bonusFixed64: 0n })).to.throw();
       expect(() => BuildingModule.getRecovery(record, { bonusFixed64: Q / 8n })).to.throw();
     });
@@ -222,5 +221,23 @@ describe('BuildingModule', function () {
         expect(() => BuildingModule.getProductionTime({ ...config, processId, ...invalid })).to.throw();
       }
     });
+  });
+});
+
+describe('Module material inventories', function () {
+  it('uses shared configurable processes for every module, without exposing a production processor', function () {
+    for (const type of Object.values(BuildingModule.TYPES)) {
+      const recipe = Process.TYPES[type.processType];
+      expect(recipe.processorType).to.equal(0);
+      expect(recipe.inputs).to.deep.equal(type.inputs);
+      expect(recipe.setupTime).to.equal(type.installationTime);
+    }
+  });
+
+  it('keeps construction-site ceilings sufficient for already supplied legacy buildings', function () {
+    for (const baseline of fixture.catalog) {
+      const buildingType = Building.TYPES[Building.IDS[baseline.key]];
+      expect(Inventory.TYPES[buildingType.siteType].productConstraints).to.deep.equal(baseline.original.inputs);
+    }
   });
 });

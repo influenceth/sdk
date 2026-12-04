@@ -9,7 +9,7 @@ if (!process.argv[2]) throw new Error('Pass the compiled influence-starknet chec
 const source = resolve(process.argv[2]);
 const read = async file => JSON.parse(await readFile(file, 'utf8'));
 const manifest = await read(resolve(source, 'target/building-modules/manifest.json'));
-if (manifest.version !== 1 || manifest.recipeVersion !== 1 || manifest.layoutVersion !== 1) throw new Error('Unsupported building module bundle');
+if (manifest.version !== 2 || manifest.configuration?.moduleType !== 'ModuleType' || manifest.layoutVersion !== 1) throw new Error('Unsupported building module bundle');
 const ids = await read(resolve(sdk, 'src/lib/buildingModules/ids.json'));
 if (JSON.stringify(ids) !== JSON.stringify(manifest.moduleIds)) throw new Error('Module ID catalog differs from contracts');
 const registries = {};

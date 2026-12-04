@@ -1,6 +1,8 @@
 import Time from '../utils/Time.js';
 import Processor from './processor.js';
 import Product from './product.js';
+import MODULE_IDS from './buildingModules/ids.json' with { type: 'json' };
+import { constructionRecipes, moduleRecipes } from './buildingModules/recipes.js';
 
 const MAX_PROCESS_TIME = 63072000; // in-game seconds
 
@@ -3952,183 +3954,101 @@ const TYPES = {
   [IDS.WAREHOUSE_CONSTRUCTION]: {
     i: IDS.WAREHOUSE_CONSTRUCTION,
     name: 'Warehouse Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 1728000,
+    processorType: 0,
+    setupTime: constructionRecipes.WAREHOUSE.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 400000,
-      [Product.IDS.STEEL_BEAM]: 350000,
-      [Product.IDS.STEEL_SHEET]: 200000
-    },
+    inputs: constructionRecipes.WAREHOUSE.inputs,
     outputs: {}
   },
   [IDS.EXTRACTOR_CONSTRUCTION]: {
     i: IDS.EXTRACTOR_CONSTRUCTION,
     name: 'Extractor Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 2073600,
+    processorType: 0,
+    setupTime: constructionRecipes.EXTRACTOR.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 250000,
-      [Product.IDS.STEEL_BEAM]: 300000,
-      [Product.IDS.POLYACRYLONITRILE_FABRIC]: 3000,
-      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 1,
-      [Product.IDS.POWER_MODULE]: 6
-    },
+    inputs: constructionRecipes.EXTRACTOR.inputs,
     outputs: {}
   },
   [IDS.REFINERY_CONSTRUCTION]: {
     i: IDS.REFINERY_CONSTRUCTION,
     name: 'Refinery Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 4147200,
+    processorType: 0,
+    setupTime: constructionRecipes.REFINERY.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 600000,
-      [Product.IDS.STEEL_BEAM]: 300000,
-      [Product.IDS.STEEL_SHEET]: 200000,
-      [Product.IDS.PLATINUM]: 2,
-      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 12,
-      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 2,
-      [Product.IDS.AVIONICS_MODULE]: 2,
-      [Product.IDS.POWER_MODULE]: 16,
-      [Product.IDS.THERMAL_MODULE]: 4
-    },
+    inputs: constructionRecipes.REFINERY.inputs,
     outputs: {}
   },
   [IDS.BIOREACTOR_CONSTRUCTION]: {
     i: IDS.BIOREACTOR_CONSTRUCTION,
     name: 'Bioreactor Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 3456000,
+    processorType: 0,
+    setupTime: constructionRecipes.BIOREACTOR.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.DEIONIZED_WATER]: 1400000,
-      [Product.IDS.FUSED_QUARTZ]: 300000,
-      [Product.IDS.CEMENT]: 500000,
-      [Product.IDS.SOIL]: 300000,
-      [Product.IDS.STEEL_BEAM]: 100000,
-      [Product.IDS.STEEL_SHEET]: 300000,
-      [Product.IDS.POLYPROPYLENE]: 25000,
-      [Product.IDS.PURE_NITROGEN]: 125000,
-      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 16,
-      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 12,
-      [Product.IDS.AVIONICS_MODULE]: 3,
-      [Product.IDS.POWER_MODULE]: 8
-    },
+    inputs: constructionRecipes.BIOREACTOR.inputs,
     outputs: {}
   },
   [IDS.FACTORY_CONSTRUCTION]: {
     i: IDS.FACTORY_CONSTRUCTION,
     name: 'Factory Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 5184000,
+    processorType: 0,
+    setupTime: constructionRecipes.FACTORY.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 900000,
-      [Product.IDS.STEEL_BEAM]: 1100000,
-      [Product.IDS.STEEL_SHEET]: 700000,
-      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 4,
-      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 40,
-      [Product.IDS.AVIONICS_MODULE]: 8,
-      [Product.IDS.POWER_MODULE]: 20,
-      [Product.IDS.THERMAL_MODULE]: 6
-    },
+    inputs: constructionRecipes.FACTORY.inputs,
     outputs: {}
   },
   [IDS.SHIPYARD_CONSTRUCTION]: {
     i: IDS.SHIPYARD_CONSTRUCTION,
     name: 'Shipyard Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 9331200,
+    processorType: 0,
+    setupTime: constructionRecipes.SHIPYARD.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 1500000,
-      [Product.IDS.STEEL_BEAM]: 2000000,
-      [Product.IDS.STEEL_SHEET]: 1000000,
-      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 8,
-      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 60,
-      [Product.IDS.AVIONICS_MODULE]: 10,
-      [Product.IDS.POWER_MODULE]: 24,
-      [Product.IDS.THERMAL_MODULE]: 6
-    },
+    inputs: constructionRecipes.SHIPYARD.inputs,
     outputs: {}
   },
   [IDS.SPACEPORT_CONSTRUCTION]: {
     i: IDS.SPACEPORT_CONSTRUCTION,
     name: 'Spaceport Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 9331200,
+    processorType: 0,
+    setupTime: constructionRecipes.SPACEPORT.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 3000000,
-      [Product.IDS.STEEL_BEAM]: 1600000,
-      [Product.IDS.STEEL_SHEET]: 2500000,
-      [Product.IDS.STEEL_CABLE]: 200000,
-      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 50,
-      [Product.IDS.SOLIDS_AUTOMATION_MODULE]: 180,
-      [Product.IDS.AVIONICS_MODULE]: 40,
-      [Product.IDS.POWER_MODULE]: 150,
-      [Product.IDS.THERMAL_MODULE]: 60
-    },
+    inputs: constructionRecipes.SPACEPORT.inputs,
     outputs: {}
   },
   [IDS.MARKETPLACE_CONSTRUCTION]: {
     i: IDS.MARKETPLACE_CONSTRUCTION,
     name: 'Marketplace Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 10368000,
+    processorType: 0,
+    setupTime: constructionRecipes.MARKETPLACE.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 3000000,
-      [Product.IDS.STEEL_BEAM]: 2500000,
-      [Product.IDS.STEEL_SHEET]: 3000000,
-      [Product.IDS.STEEL_CABLE]: 500000,
-      [Product.IDS.LARGE_THRUST_BEARING]: 6,
-      [Product.IDS.HABITATION_MODULE]: 80,
-      [Product.IDS.AVIONICS_MODULE]: 160,
-      [Product.IDS.POWER_MODULE]: 60,
-      [Product.IDS.THERMAL_MODULE]: 40
-    },
+    inputs: constructionRecipes.MARKETPLACE.inputs,
     outputs: {}
   },
   [IDS.HABITAT_CONSTRUCTION]: {
     i: IDS.HABITAT_CONSTRUCTION,
     name: 'Habitat Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 14515200,
+    processorType: 0,
+    setupTime: constructionRecipes.HABITAT.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.DEIONIZED_WATER]: 300000,
-      [Product.IDS.CEMENT]: 5000000,
-      [Product.IDS.SOIL]: 200000,
-      [Product.IDS.STEEL_BEAM]: 4000000,
-      [Product.IDS.STEEL_SHEET]: 5000000,
-      [Product.IDS.STEEL_CABLE]: 1000000,
-      [Product.IDS.LARGE_THRUST_BEARING]: 12,
-      [Product.IDS.HABITATION_MODULE]: 240,
-      [Product.IDS.AVIONICS_MODULE]: 200,
-      [Product.IDS.POWER_MODULE]: 240,
-      [Product.IDS.THERMAL_MODULE]: 320
-    },
+    inputs: constructionRecipes.HABITAT.inputs,
     outputs: {}
   },
   [IDS.TANK_FARM_CONSTRUCTION]: {
     i: IDS.TANK_FARM_CONSTRUCTION,
     name: 'Tank Farm Construction',
-    processorType: Processor.IDS.CONSTRUCTION,
-    setupTime: 3110400,
+    processorType: 0,
+    setupTime: constructionRecipes.TANK_FARM.time,
     recipeTime: 0,
-    inputs: {
-      [Product.IDS.CEMENT]: 200000,
-      [Product.IDS.STEEL_BEAM]: 50000,
-      [Product.IDS.STEEL_SHEET]: 50000,
-      [Product.IDS.STAINLESS_STEEL_SHEET]: 200000,
-      [Product.IDS.FLUIDS_AUTOMATION_MODULE]: 2
-    },
+    inputs: constructionRecipes.TANK_FARM.inputs,
     outputs: {}
   }
 };
+
+for (const [name, recipe] of Object.entries(moduleRecipes)) {
+  const id = 10000 + MODULE_IDS[name];
+  IDS[`MODULE_${name}`] = id;
+  TYPES[id] = { i: id, name: name.toLowerCase().replaceAll('_', ' '), processorType: 0, setupTime: recipe.time,
+    recipeTime: 0, batched: false, inputs: recipe.inputs, outputs: {} };
+}
 
 const getType = (type) => TYPES[type] ? { ...TYPES[type] } : null;
 

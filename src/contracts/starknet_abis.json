@@ -5140,6 +5140,44 @@
     },
     {
       "type": "struct",
+      "name": "influence::components::module_type::ModuleType",
+      "members": [
+        {
+          "name": "host",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "kind",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "max",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "process_type",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getModuleType",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::module_type::ModuleType"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "struct",
       "name": "influence::components::building_modules::BuildingModules",
       "members": [
         {
@@ -5191,10 +5229,6 @@
           "type": "core::integer::u64"
         },
         {
-          "name": "recipe_version",
-          "type": "core::integer::u64"
-        },
-        {
           "name": "virtual",
           "type": "core::bool"
         }
@@ -5230,10 +5264,6 @@
         },
         {
           "name": "module_type",
-          "type": "core::integer::u64"
-        },
-        {
-          "name": "recipe_version",
           "type": "core::integer::u64"
         },
         {

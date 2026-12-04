@@ -50,17 +50,20 @@ describe('Building module and multi-source contract bindings', () => {
     expect(result).to.deep.equal({ actionStart: 150n, lastArrival: 210n, workStart: 220n, travelDelay: 70n, approvalDelay: 70n });
   });
   it('decodes effective virtual slots and pending installation without inventing paid credit', () => {
-    const state = BuildingModule.decodeState([17, 1, 2, 302, 1, 1, 0, 0, 0, 0, 7, 2, 306, 1, 1000, 500, 250000, 1], 3);
+    const state = BuildingModule.decodeState([18, 1, 2, 302, 1, 0, 0, 0, 1, 213, 11, 0, 7, 2, 306, 1000, 500, 250000, 1], 3);
     expect(state.enabled).to.equal(true);
     expect(state.layout.modules[0]).to.include({ type: 'REFINERY_EFFICIENCY', virtual: true, slot: 1 });
     expect(BuildingModule.getRecovery(state.layout.modules[0])).to.deep.equal({});
     expect(state.pending).to.include({ operationId: 7n, type: 'REFINERY_CHANGEOVER', arrivalTime: 500n });
+    expect(state.pending.materials).to.deep.equal({ 213: 11 });
+    expect(BuildingModule.getRecovery({ ...state.pending, virtual: false })).to.deep.equal({ 213: 8 });
+    expect(BuildingModule.getMaterialsSlot(2)).to.equal(18);
     expect(BuildingModule.getCapabilities({ buildingType: 3, layout: state.layout }).setupDivisor).to.equal(1);
     expect(BuildingModule.decodeState([9, 1, 2, 0, 0, 0, 0, 0, 0, 1], 3).layout.modules).to.have.length(0);
   });
-  it('rejects unsupported on-chain module IDs and recipe versions', () => {
-    expect(() => BuildingModule.decodeState([9, 1, 2, 9999, 1, 0, 0, 0, 0, 1], 3)).to.throw('Unsupported');
-    expect(() => BuildingModule.decodeState([9, 1, 2, 302, 2, 1, 0, 0, 0, 1], 3)).to.throw('Unsupported');
+  it('rejects unsupported module IDs and invalid material inventories', () => {
+    expect(() => BuildingModule.decodeState([9, 1, 2, 9999, 0, 0, 0, 0, 0, 1], 3)).to.throw('Unsupported');
+    expect(() => BuildingModule.decodeState([9, 1, 2, 302, 2, 0, 0, 0, 0, 1], 3)).to.throw('provenance');
     expect(Object.keys(BuildingModule.IDS)).to.have.length(22);
     for (const key of Object.keys(BuildingModule.TYPES)) expect(BuildingModule.getTypeId(key)).to.be.a('number');
   });

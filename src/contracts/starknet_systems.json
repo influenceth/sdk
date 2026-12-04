@@ -2931,7 +2931,7 @@
     ],
     "outputs": [
       {
-        "type": "(core::bool, core::array::Span::<influence::components::building_module::BuildingModule>, core::option::Option::<influence::components::module_installation::ModuleInstallation>)"
+        "type": "(core::bool, core::array::Span::<influence::systems::building_modules::ModuleSlot>, core::option::Option::<influence::components::module_installation::ModuleInstallation>)"
       }
     ],
     "state_mutability": "view"

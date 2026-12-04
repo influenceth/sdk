@@ -1426,6 +1426,44 @@
     },
     {
       "type": "struct",
+      "name": "influence::components::module_type::ModuleType",
+      "members": [
+        {
+          "name": "host",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "kind",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "max",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "process_type",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getModuleType",
+      "inputs": [
+        {
+          "name": "path",
+          "type": "core::array::Span::<core::felt252>"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "influence::components::module_type::ModuleType"
+        }
+      ],
+      "state_mutability": "view"
+    },
+    {
+      "type": "struct",
       "name": "influence::components::building_modules::BuildingModules",
       "members": [
         {
@@ -1477,10 +1515,6 @@
           "type": "core::integer::u64"
         },
         {
-          "name": "recipe_version",
-          "type": "core::integer::u64"
-        },
-        {
           "name": "virtual",
           "type": "core::bool"
         }
@@ -1516,10 +1550,6 @@
         },
         {
           "name": "module_type",
-          "type": "core::integer::u64"
-        },
-        {
-          "name": "recipe_version",
           "type": "core::integer::u64"
         },
         {
@@ -4209,10 +4239,6 @@
           "type": "core::integer::u64"
         },
         {
-          "name": "recipe_version",
-          "type": "core::integer::u64"
-        },
-        {
           "name": "finish_time",
           "type": "core::integer::u64"
         },
@@ -4361,10 +4387,6 @@
         },
         {
           "name": "module_type",
-          "type": "core::integer::u64"
-        },
-        {
-          "name": "recipe_version",
           "type": "core::integer::u64"
         },
         {
@@ -4890,29 +4912,53 @@
     },
     {
       "type": "struct",
-      "name": "influence::components::building_module::BuildingModule",
+      "name": "influence::common::types::inventory_item::InventoryItem",
+      "members": [
+        {
+          "name": "product",
+          "type": "core::integer::u64"
+        },
+        {
+          "name": "amount",
+          "type": "core::integer::u64"
+        }
+      ]
+    },
+    {
+      "type": "struct",
+      "name": "core::array::Span::<influence::common::types::inventory_item::InventoryItem>",
+      "members": [
+        {
+          "name": "snapshot",
+          "type": "@core::array::Array::<influence::common::types::inventory_item::InventoryItem>"
+        }
+      ]
+    },
+    {
+      "type": "struct",
+      "name": "influence::systems::building_modules::ModuleSlot",
       "members": [
         {
           "name": "module_type",
           "type": "core::integer::u64"
         },
         {
-          "name": "recipe_version",
-          "type": "core::integer::u64"
-        },
-        {
           "name": "virtual",
           "type": "core::bool"
+        },
+        {
+          "name": "materials",
+          "type": "core::array::Span::<influence::common::types::inventory_item::InventoryItem>"
         }
       ]
     },
     {
       "type": "struct",
-      "name": "core::array::Span::<influence::components::building_module::BuildingModule>",
+      "name": "core::array::Span::<influence::systems::building_modules::ModuleSlot>",
       "members": [
         {
           "name": "snapshot",
-          "type": "@core::array::Array::<influence::components::building_module::BuildingModule>"
+          "type": "@core::array::Array::<influence::systems::building_modules::ModuleSlot>"
         }
       ]
     },
@@ -4930,10 +4976,6 @@
         },
         {
           "name": "module_type",
-          "type": "core::integer::u64"
-        },
-        {
-          "name": "recipe_version",
           "type": "core::integer::u64"
         },
         {
@@ -4983,7 +5025,7 @@
       ],
       "outputs": [
         {
-          "type": "(core::bool, core::array::Span::<influence::components::building_module::BuildingModule>, core::option::Option::<influence::components::module_installation::ModuleInstallation>)"
+          "type": "(core::bool, core::array::Span::<influence::systems::building_modules::ModuleSlot>, core::option::Option::<influence::components::module_installation::ModuleInstallation>)"
         }
       ],
       "state_mutability": "view"

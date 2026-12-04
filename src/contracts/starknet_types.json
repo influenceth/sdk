@@ -1436,10 +1436,6 @@
         "type": "core::integer::u64"
       },
       {
-        "name": "recipe_version",
-        "type": "core::integer::u64"
-      },
-      {
         "name": "virtual",
         "type": "core::bool"
       }
@@ -1459,10 +1455,6 @@
       },
       {
         "name": "module_type",
-        "type": "core::integer::u64"
-      },
-      {
-        "name": "recipe_version",
         "type": "core::integer::u64"
       },
       {
@@ -1532,6 +1524,56 @@
       {
         "name": "None",
         "type": "()"
+      }
+    ]
+  },
+  "influence::components::module_type::ModuleType": {
+    "type": "struct",
+    "name": "influence::components::module_type::ModuleType",
+    "members": [
+      {
+        "name": "host",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "kind",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "max",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "process_type",
+        "type": "core::integer::u64"
+      }
+    ]
+  },
+  "influence::systems::building_modules::ModuleSlot": {
+    "type": "struct",
+    "name": "influence::systems::building_modules::ModuleSlot",
+    "members": [
+      {
+        "name": "module_type",
+        "type": "core::integer::u64"
+      },
+      {
+        "name": "virtual",
+        "type": "core::bool"
+      },
+      {
+        "name": "materials",
+        "type": "core::array::Span::<influence::common::types::inventory_item::InventoryItem>"
+      }
+    ]
+  },
+  "core::array::Span::<influence::systems::building_modules::ModuleSlot>": {
+    "type": "struct",
+    "name": "core::array::Span::<influence::systems::building_modules::ModuleSlot>",
+    "members": [
+      {
+        "name": "snapshot",
+        "type": "@core::array::Array::<influence::systems::building_modules::ModuleSlot>"
       }
     ]
   }
